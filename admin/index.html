@@ -5,18 +5,128 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex" />
   <title>内容管理 | Dragonking的博客</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
 </head>
 <body>
-  <!-- 加载 Sveltia CMS -->
+  <!-- 加载 Sveltia CMS、KaTeX 与 Marked -->
   <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
   <script>
-    if (window.CMS) {
+    (function () {
+      if (!window.CMS) return;
+
       window.CMS.registerPreviewStyle('/assets/css/style.css');
+      window.CMS.registerPreviewStyle('https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css');
       window.CMS.registerPreviewStyle(
-        'html, body { background: var(--bg, #fbf9f5) !important; color: var(--text, #1a1a1a) !important; padding: 1.5rem 2rem !important; margin: 0 !important; }',
+        'html, body { background: var(--bg, #fbf9f5) !important; color: var(--text, #1a1a1a) !important; padding: 1.5rem 2rem !important; margin: 0 !important; } .katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.25rem 0; }',
         { raw: true }
       );
-    }
+
+      function renderMath(tex, displayMode) {
+        if (!window.katex) return tex;
+        try {
+          return window.katex.renderToString(tex, {
+            displayMode: displayMode,
+            throwOnError: false
+          });
+        } catch (e) {
+          return tex;
+        }
+      }
+
+      function renderMarkdownWithMath(source) {
+        if (!source) return '';
+        var codeBlocks = [];
+        var mathBlocks = [];
+
+        // 1. 保护围栏代码块与行内代码，避免其中的 $ 被当作公式解析
+        var text = String(source)
+          .replace(/(^|\n)((```+|~~~+)[^\n]*\n[\s\S]*?\n\3(?=\n|$))/g, function (_, lead, block) {
+            var idx = codeBlocks.length;
+            codeBlocks.push(block);
+            return lead + 'KATEXCODE' + idx + 'TOKEN';
+          })
+          .replace(/`+[^`\n]+`+/g, function (m) {
+            var idx = codeBlocks.length;
+            codeBlocks.push(m);
+            return 'KATEXCODE' + idx + 'TOKEN';
+          });
+
+        // 2. 提取并渲染块级公式 $$...$$ 与 \[...\]
+        text = text
+          .replace(/\$\$([\s\S]+?)\$\$/g, function (_, expr) {
+            var idx = mathBlocks.length;
+            mathBlocks.push(renderMath(expr.trim(), true));
+            return 'KATEXMATH' + idx + 'TOKEN';
+          })
+          .replace(/\\\[([\s\S]+?)\\\]/g, function (_, expr) {
+            var idx = mathBlocks.length;
+            mathBlocks.push(renderMath(expr.trim(), true));
+            return 'KATEXMATH' + idx + 'TOKEN';
+          });
+
+        // 3. 提取并渲染行内公式 $...$ 与 \(...\)
+        text = text
+          .replace(/(^|[^\\])\$(?!\s)([^$\n]+?)(?<!\s)\$/g, function (_, prefix, expr) {
+            var idx = mathBlocks.length;
+            mathBlocks.push(renderMath(expr, false));
+            return prefix + 'KATEXMATH' + idx + 'TOKEN';
+          })
+          .replace(/\\\((.+?)\\\)/g, function (_, expr) {
+            var idx = mathBlocks.length;
+            mathBlocks.push(renderMath(expr, false));
+            return 'KATEXMATH' + idx + 'TOKEN';
+          });
+
+        // 4. 恢复代码块后交由 marked 解析 Markdown（保留 SVG 等内联 HTML）
+        text = text.replace(/KATEXCODE(\d+)TOKEN/g, function (_, i) {
+          return codeBlocks[Number(i)];
+        });
+
+        var html = window.marked && typeof window.marked.parse === 'function'
+          ? window.marked.parse(text)
+          : text;
+
+        // 5. 回填已渲染的 KaTeX HTML
+        return html.replace(/KATEXMATH(\d+)TOKEN/g, function (_, i) {
+          return mathBlocks[Number(i)];
+        });
+      }
+
+      if (window.createClass && window.h) {
+        var PostPreview = window.createClass({
+          render: function () {
+            var entry = this.props.entry;
+            var title = entry.getIn(['data', 'title']) || '';
+            var dateVal = entry.getIn(['data', 'date']);
+            var dateStr = dateVal ? String(dateVal).slice(0, 10) : '';
+            var body = entry.getIn(['data', 'body']) || '';
+            var html = renderMarkdownWithMath(body);
+
+            return window.h(
+              'article',
+              { className: 'post' },
+              window.h(
+                'header',
+                { className: 'post-header' },
+                window.h('h1', null, title),
+                dateStr
+                  ? window.h('div', { className: 'post-meta' }, window.h('span', null, dateStr))
+                  : null
+              ),
+              window.h('div', {
+                className: 'post-content',
+                dangerouslySetInnerHTML: { __html: html }
+              })
+            );
+          }
+        });
+
+        window.CMS.registerPreviewTemplate('posts', PostPreview);
+        window.CMS.registerPreviewTemplate('diary', PostPreview);
+      }
+    })();
   </script>
 </body>
 </html>
