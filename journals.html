@@ -555,6 +555,42 @@ permalink: /journals/
     border-color: #a7f3d0;
     color: #047857 !important;
 }
+.author-list {
+    margin-top: 0.25rem;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: var(--text-mute, #a3a3a3);
+}
+.author-chip {
+    cursor: help;
+    border-bottom: 1px dotted var(--border-strong, #d6d3d1);
+    transition: color 0.15s ease, border-color 0.15s ease;
+}
+.author-chip:hover {
+    color: var(--accent, #c2410c);
+    border-bottom-color: var(--accent, #c2410c);
+}
+.author-aff-tooltip[hidden] { display: none; }
+.author-aff-tooltip {
+    position: fixed;
+    z-index: 220;
+    max-width: min(320px, calc(100vw - 24px));
+    padding: 0.5rem 0.75rem;
+    border-radius: var(--radius, 6px);
+    background: #1c1917;
+    color: #fafaf9;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    line-height: 1.5;
+    pointer-events: none;
+}
+.author-aff-tooltip .aff-name {
+    font-weight: 600;
+    color: #fdba74;
+    margin-bottom: 0.15rem;
+}
 .kw-hit {
     background: #fde68a;
     color: #78350f;
@@ -680,6 +716,8 @@ permalink: /journals/
         <div class="reader-body" id="reader-body"></div>
     </div>
 </div>
+
+<div class="author-aff-tooltip" id="author-aff-tooltip" hidden></div>
 
 <script>
 // ============== 配置 ==============
@@ -1186,6 +1224,25 @@ function renderBookshelf() {
     }).join('');
 }
 
+const AUTHOR_AFF_CACHE_KEY = 'journals_author_aff_v1';
+const ITEM_AFF_MAP = new Map();
+let AUTHOR_AFF_CACHE = {};
+try { AUTHOR_AFF_CACHE = JSON.parse(localStorage.getItem(AUTHOR_AFF_CACHE_KEY) || '{}'); } catch(e) {}
+
+function renderAuthorsHtml(authorsStr, affMap) {
+    if (!authorsStr) return '';
+    const hasMore = /\s*等$/.test(authorsStr);
+    const cleaned = authorsStr.replace(/\s*等$/, '');
+    const names = cleaned.split(/\s*,\s*/).filter(Boolean);
+    if (!names.length) return '';
+    const itemKey = String(ITEM_AFF_MAP.size);
+    if (affMap && typeof affMap === 'object') ITEM_AFF_MAP.set(itemKey, affMap);
+    const chips = names.map(name =>
+        `<span class="author-chip" data-author="${escapeHtml(name)}" data-aff-key="${affMap ? itemKey : ''}">${escapeHtml(name)}</span>`
+    ).join(', ');
+    return `<div class="author-list">${chips}${hasMore ? ' 等' : ''}</div>`;
+}
+
 function renderItemList(items, feedKey) {
     const sorted = sortItems(items);
     if (sorted.length === 0) return `<div class="feed-empty">暂无内容</div>`;
@@ -1202,6 +1259,7 @@ function renderItemList(items, feedKey) {
             filtered.filter(it => it._matched.length === 0).slice(0, DEFAULT_LIMIT)
         );
 
+    ITEM_AFF_MAP.clear();
     const html = visible.map(it => {
         const enriched = enrichItemLinks(it);
         const matched = it._matched.length > 0;
@@ -1223,7 +1281,7 @@ function renderItemList(items, feedKey) {
         return `<li class="${matched ? 'matched' : ''}">
             <a href="${escapeHtml(enriched.link || enriched.arxiv_url || '#')}" target="_blank" rel="noopener">${highlightKw(enriched.title)}</a>
             <span class="date">${formatDate(enriched.pubDate)}</span>
-            ${enriched.authors ? `<div class="date" style="margin-left:0">${escapeHtml(enriched.authors)}</div>` : ''}
+            ${renderAuthorsHtml(enriched.authors, enriched.author_affiliations)}
             ${pills.length ? `<div class="paper-links">${pills.join('')}</div>` : ''}
         </li>`;
     }).join('');
@@ -1316,6 +1374,7 @@ function closeBookModal() {
     openFeedName = null;
     modal.hidden = true;
     document.body.classList.remove('no-scroll');
+    hideAuthorTooltip();
 }
 
 // ============== 数据拉取 ==============
@@ -1355,9 +1414,17 @@ async function fetchOpenAlexPage(sourceId, page = 1) {
     }
     const results = data.results || [];
     return results.map(w => {
-        const authors = (w.authorships || [])
-            .map(a => a.author && a.author.display_name)
-            .filter(Boolean);
+        const authors = [];
+        const authorAffiliations = {};
+        (w.authorships || []).forEach(a => {
+            const name = a.author && a.author.display_name;
+            if (!name) return;
+            authors.push(name);
+            const insts = (a.institutions || [])
+                .map(inst => inst.display_name ? (inst.country_code ? `${inst.display_name} (${inst.country_code})` : inst.display_name) : '')
+                .filter(Boolean);
+            if (insts.length) authorAffiliations[name] = insts;
+        });
         const oaPdf = (w.best_oa_location && w.best_oa_location.pdf_url)
             || (w.open_access && w.open_access.oa_url)
             || '';
@@ -1366,6 +1433,7 @@ async function fetchOpenAlexPage(sourceId, page = 1) {
             link: w.doi || w.id || '',
             pdf_url: oaPdf,
             authors: authors.slice(0, 4).join(', ') + (authors.length > 4 ? ' 等' : ''),
+            author_affiliations: authorAffiliations,
             summary: reconstructAbstract(w.abstract_inverted_index),
             pubDate: w.publication_date || '',
         });
@@ -1779,6 +1847,105 @@ searchInput.addEventListener('input', (e) => {
     currentSearch = e.target.value.trim().toLowerCase();
     rerenderAllFromCache();
 });
+
+// ============== 作者所属机构悬浮提示 ==============
+const affTooltip = document.getElementById('author-aff-tooltip');
+let affHoverTimer = null;
+let affActiveChip = null;
+
+function hideAuthorTooltip() {
+    clearTimeout(affHoverTimer);
+    affActiveChip = null;
+    if (affTooltip) affTooltip.hidden = true;
+}
+
+function positionAuthorTooltip(chip) {
+    if (!affTooltip || affTooltip.hidden) return;
+    const rect = chip.getBoundingClientRect();
+    const pad = 10;
+    let left = rect.left;
+    let top = rect.bottom + 8;
+    const tipRect = affTooltip.getBoundingClientRect();
+    if (left + tipRect.width > window.innerWidth - pad) {
+        left = Math.max(pad, window.innerWidth - tipRect.width - pad);
+    }
+    if (top + tipRect.height > window.innerHeight - pad) {
+        top = Math.max(pad, rect.top - tipRect.height - 8);
+    }
+    affTooltip.style.left = left + 'px';
+    affTooltip.style.top = top + 'px';
+}
+
+function showAuthorTooltip(chip, name, text) {
+    if (!affTooltip) return;
+    affTooltip.innerHTML = `<div class="aff-name">${escapeHtml(name)}</div><div>${escapeHtml(text)}</div>`;
+    affTooltip.hidden = false;
+    positionAuthorTooltip(chip);
+}
+
+async function lookupAuthorAffiliations(name) {
+    if (AUTHOR_AFF_CACHE[name]) return AUTHOR_AFF_CACHE[name];
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 5000);
+    try {
+        const url = `https://api.openalex.org/authors?search=${encodeURIComponent(name)}&per-page=2&select=display_name,last_known_institutions`;
+        const res = await fetch(url, { signal: ctrl.signal });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        const first = (data.results || [])[0];
+        const insts = first && Array.isArray(first.last_known_institutions)
+            ? first.last_known_institutions
+                .map(i => i.display_name ? (i.country_code ? `${i.display_name} (${i.country_code})` : i.display_name) : '')
+                .filter(Boolean)
+            : [];
+        AUTHOR_AFF_CACHE[name] = insts;
+        try { localStorage.setItem(AUTHOR_AFF_CACHE_KEY, JSON.stringify(AUTHOR_AFF_CACHE)); } catch(e) {}
+        return insts;
+    } catch (e) {
+        return null;
+    } finally {
+        clearTimeout(timer);
+    }
+}
+
+readerBody.addEventListener('mouseover', (e) => {
+    const chip = e.target.closest('.author-chip');
+    if (!chip || chip === affActiveChip) return;
+    clearTimeout(affHoverTimer);
+    affActiveChip = chip;
+    const name = chip.dataset.author;
+    const affKey = chip.dataset.affKey;
+    const embedded = affKey && ITEM_AFF_MAP.get(affKey)?.[name];
+
+    affHoverTimer = setTimeout(async () => {
+        if (affActiveChip !== chip) return;
+        if (embedded && embedded.length) {
+            showAuthorTooltip(chip, name, '🏫 ' + embedded.join(' · '));
+            return;
+        }
+        if (AUTHOR_AFF_CACHE[name]) {
+            const cachedInsts = AUTHOR_AFF_CACHE[name];
+            showAuthorTooltip(chip, name, cachedInsts.length ? '🏫 ' + cachedInsts.join(' · ') : '暂无机构记录');
+            return;
+        }
+        showAuthorTooltip(chip, name, '正在查询所属机构…');
+        const insts = await lookupAuthorAffiliations(name);
+        if (affActiveChip !== chip) return;
+        if (insts === null) {
+            showAuthorTooltip(chip, name, '暂无机构记录');
+        } else {
+            showAuthorTooltip(chip, name, insts.length ? '🏫 ' + insts.join(' · ') : '暂无机构记录');
+        }
+    }, 150);
+});
+
+readerBody.addEventListener('mouseout', (e) => {
+    const chip = e.target.closest('.author-chip');
+    if (chip && (!e.relatedTarget || !chip.contains(e.relatedTarget))) {
+        hideAuthorTooltip();
+    }
+});
+readerBody.addEventListener('scroll', hideAuthorTooltip);
 
 loadAll();
 </script>

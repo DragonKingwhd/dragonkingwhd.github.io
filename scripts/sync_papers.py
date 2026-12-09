@@ -239,7 +239,7 @@ def enrich_item(item: dict[str, Any], allow_arxiv_lookup: bool = False) -> dict[
     pdf_url = item.get("pdf_url") or (arxiv_pdf_from_abs(arxiv_url) if arxiv_url else "")
     project_url = item.get("project_url") or extract_project_url(item.get("_raw_summary", ""))
 
-    return {
+    result = {
         "title": item.get("title", "").strip(),
         "link": item.get("link", "").strip(),
         "pubDate": item.get("pubDate", ""),
@@ -249,6 +249,9 @@ def enrich_item(item: dict[str, Any], allow_arxiv_lookup: bool = False) -> dict[
         "pdf_url": pdf_url,
         "project_url": project_url,
     }
+    if item.get("author_affiliations"):
+        result["author_affiliations"] = item["author_affiliations"]
+    return result
 
 
 def parse_rss_or_atom(xml_bytes: bytes) -> list[dict[str, Any]]:
@@ -413,11 +416,25 @@ def fetch_openalex(feed: dict[str, str]) -> dict[str, Any]:
         best_oa = work.get("best_oa_location") or {}
         oa_info = work.get("open_access") or {}
         pdf_url = best_oa.get("pdf_url") or oa_info.get("oa_url") or ""
-        authors = ", ".join(
-            (a.get("author") or {}).get("display_name", "")
-            for a in (work.get("authorships") or [])[:6]
-            if (a.get("author") or {}).get("display_name")
-        )
+        author_affiliations: dict[str, list[str]] = {}
+        author_names: list[str] = []
+        for authorship in (work.get("authorships") or [])[:6]:
+            author_name = ((authorship.get("author") or {}).get("display_name") or "").strip()
+            if not author_name:
+                continue
+            author_names.append(author_name)
+            insts: list[str] = []
+            for inst in authorship.get("institutions") or []:
+                inst_name = (inst.get("display_name") or "").strip()
+                if not inst_name:
+                    continue
+                cc = (inst.get("country_code") or "").strip()
+                label = f"{inst_name} ({cc})" if cc else inst_name
+                if label not in insts:
+                    insts.append(label)
+            if insts:
+                author_affiliations[author_name] = insts
+        authors = ", ".join(author_names)
         enriched.append(
             enrich_item(
                 {
@@ -426,6 +443,7 @@ def fetch_openalex(feed: dict[str, str]) -> dict[str, Any]:
                     "pubDate": pub_date,
                     "_raw_summary": abstract,
                     "authors": authors,
+                    "author_affiliations": author_affiliations,
                     "pdf_url": pdf_url,
                 },
                 allow_arxiv_lookup=(idx < 6),

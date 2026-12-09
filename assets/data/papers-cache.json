@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:43:45Z",
+  "generated_at": "2026-12-09T15:48:43Z",
   "feeds": {
     "Science Robotics": {
       "ok": true,
@@ -132,7 +132,24 @@
           "authors": "Jinyu Zhang, Lijun Han, Feng Xu Jian, Lingxi Zhang, Hesheng Wang",
           "arxiv_url": "https://arxiv.org/abs/2511.08912v2",
           "pdf_url": "https://arxiv.org/pdf/2511.08912",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Jinyu Zhang": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Lijun Han": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Feng Xu Jian": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Lingxi Zhang": [
+              "Huazhong University of Science and Technology (CN)"
+            ],
+            "Hesheng Wang": [
+              "Shanghai Jiao Tong University (CN)"
+            ]
+          }
         },
         {
           "title": "DeFM: Learning Foundation Representations From Depth for Robotics",
@@ -142,7 +159,27 @@
           "authors": "Manthan Patel, Jonas Frey, Mayank Mittal, Fan Yang, Alexander Hansson, Amir Bar",
           "arxiv_url": "https://arxiv.org/abs/2601.18923v3",
           "pdf_url": "https://arxiv.org/pdf/2601.18923",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Manthan Patel": [
+              "ETH Zurich (CH)"
+            ],
+            "Jonas Frey": [
+              "University of California, Berkeley (US)"
+            ],
+            "Mayank Mittal": [
+              "ETH Zurich (CH)"
+            ],
+            "Fan Yang": [
+              "ETH Zurich (CH)"
+            ],
+            "Alexander Hansson": [
+              "ETH Zurich (CH)"
+            ],
+            "Amir Bar": [
+              "Imperial College London (GB)"
+            ]
+          }
         },
         {
           "title": "RPT*: Global Planning With Probabilistic Terminals for Target Search in Complex Environments",
@@ -152,7 +189,24 @@
           "authors": "Yunpeng Lyu, Chao Cao, Ji Zhang, Howie Choset, Zhongqiang Ren",
           "arxiv_url": "https://arxiv.org/abs/2601.12701v2",
           "pdf_url": "https://arxiv.org/pdf/2601.12701",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Yunpeng Lyu": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Chao Cao": [
+              "Carnegie Mellon University (US)"
+            ],
+            "Ji Zhang": [
+              "Carnegie Mellon University (US)"
+            ],
+            "Howie Choset": [
+              "Carnegie Mellon University (US)"
+            ],
+            "Zhongqiang Ren": [
+              "Shanghai Jiao Tong University (CN)"
+            ]
+          }
         },
         {
           "title": "SCOPE: Surround-View Collision Prediction via Panoramic Oriented TTC Estimation",
@@ -162,7 +216,21 @@
           "authors": "Chunyu Feng, Yeqiang Qian, Changlin Li, Ming Yang",
           "arxiv_url": "",
           "pdf_url": "",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Chunyu Feng": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Yeqiang Qian": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Changlin Li": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Ming Yang": [
+              "Shanghai Jiao Tong University (CN)"
+            ]
+          }
         },
         {
           "title": "Multicopter Reinforcement Learning Control With Safety Guarantees",
@@ -172,7 +240,18 @@
           "authors": "Dafang Yu, Zhe Liu, Hesheng Wang",
           "arxiv_url": "",
           "pdf_url": "",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Dafang Yu": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Zhe Liu": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Hesheng Wang": [
+              "Shanghai Jiao Tong University (CN)"
+            ]
+          }
         },
         {
           "title": "VLingNav: Embodied Navigation With Adaptive Reasoning and Visual-Assisted Linguistic Memory",
@@ -182,7 +261,24 @@
           "authors": "Shaoan Wang, Yuanfei Luo, Xingyu Chen, Aocheng Luo, Dongyue Li, Chang Liu",
           "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2601.08665",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Shaoan Wang": [
+              "Peking University (CN)"
+            ],
+            "Yuanfei Luo": [
+              "ByteDance (China) (CN)"
+            ],
+            "Aocheng Luo": [
+              "Peking University (CN)"
+            ],
+            "Dongyue Li": [
+              "Peking University (CN)"
+            ],
+            "Chang Liu": [
+              "Peking University (CN)"
+            ]
+          }
         },
         {
           "title": "HD-SLAM: Hash-Grid-Assisted Photometric-Geometric-Decoupled Continuous Gaussian Splatting SLAM",
@@ -192,7 +288,21 @@
           "authors": "Xuyang Tang, Keyu Chen, Henry K. Chu, Yuxiang Sun",
           "arxiv_url": "",
           "pdf_url": "https://scholars.cityu.edu.hk/en/publications/1de74016-583f-41d5-992d-3e2baac7e346",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Xuyang Tang": [
+              "Hong Kong Polytechnic University (HK)"
+            ],
+            "Keyu Chen": [
+              "City University of Hong Kong (HK)"
+            ],
+            "Henry K. Chu": [
+              "Hong Kong Polytechnic University (HK)"
+            ],
+            "Yuxiang Sun": [
+              "City University of Hong Kong (HK)"
+            ]
+          }
         },
         {
           "title": "Design, Control, and Motion Strategy for DELTA: Transformable Multilink Multirotor for Air–Ground Hybrid Locomotion and Manipulation",
@@ -202,7 +312,24 @@
           "authors": "Kazuki Sugihara, Moju Zhao, Takuzumi Nishio, Kei Okada, Masayuki Inaba",
           "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2403.06636",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Kazuki Sugihara": [
+              "The University of Tokyo (JP)"
+            ],
+            "Moju Zhao": [
+              "The University of Tokyo (JP)"
+            ],
+            "Takuzumi Nishio": [
+              "The University of Tokyo (JP)"
+            ],
+            "Kei Okada": [
+              "The University of Tokyo (JP)"
+            ],
+            "Masayuki Inaba": [
+              "The University of Tokyo (JP)"
+            ]
+          }
         },
         {
           "title": "Human-in-the-Loop Multirobot Information Gathering With Inverse Submodular Maximization",
@@ -212,7 +339,27 @@
           "authors": "Guangyao Shi, Shipeng Liu, Ellen Novoseller, Jiazhen Liu, Feifei Qian, Gaurav S. Sukhatme",
           "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2403.10991",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Guangyao Shi": [
+              "University of Southern California (US)"
+            ],
+            "Shipeng Liu": [
+              "University of Southern California (US)"
+            ],
+            "Ellen Novoseller": [
+              "DEVCOM Army Research Laboratory (US)"
+            ],
+            "Jiazhen Liu": [
+              "Georgia Institute of Technology (US)"
+            ],
+            "Feifei Qian": [
+              "University of Southern California (US)"
+            ],
+            "Gaurav S. Sukhatme": [
+              "University of Southern California (US)"
+            ]
+          }
         },
         {
           "title": "Complete Autonomous Robotic Nasopharyngeal Swab System With Evaluation on a Stochastically Moving Phantom Head",
@@ -222,7 +369,18 @@
           "authors": "Peter Q. Lee, John Zelek, Katja Mombaur",
           "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2408.13100",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Peter Q. Lee": [
+              "University of Waterloo (CA)"
+            ],
+            "John Zelek": [
+              "University of Waterloo (CA)"
+            ],
+            "Katja Mombaur": [
+              "University of Waterloo (CA)"
+            ]
+          }
         },
         {
           "title": "Bundle Adjustment in the Eager Mode",
@@ -232,7 +390,27 @@
           "authors": "Zitong Zhan, Huan Xu, Zihang Fang, Xinpeng Wei, Yaoyu Hu, Chen Wang",
           "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2409.12190",
-          "project_url": "https://github.com/pypose/bae"
+          "project_url": "https://github.com/pypose/bae",
+          "author_affiliations": {
+            "Zitong Zhan": [
+              "University at Buffalo, State University of New York (US)"
+            ],
+            "Huan Xu": [
+              "Georgia Institute of Technology (US)"
+            ],
+            "Zihang Fang": [
+              "Purdue University West Lafayette (US)"
+            ],
+            "Xinpeng Wei": [
+              "Georgia Institute of Technology (US)"
+            ],
+            "Yaoyu Hu": [
+              "Carnegie Mellon University (US)"
+            ],
+            "Chen Wang": [
+              "University at Buffalo, State University of New York (US)"
+            ]
+          }
         },
         {
           "title": "DreamWaQ++: Obstacle-Aware Quadrupedal Locomotion With Resilient Multimodal Reinforcement Learning",
@@ -242,7 +420,24 @@
           "authors": "I Made Aswin Nahrendra, Byeongho Yu, Minho Oh, Dongkyu Lee, Seunghyun Lee, H. Lee",
           "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2409.19709",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "I Made Aswin Nahrendra": [
+              "Korea Advanced Institute of Science and Technology (KR)"
+            ],
+            "Minho Oh": [
+              "Korea Advanced Institute of Science and Technology (KR)"
+            ],
+            "Dongkyu Lee": [
+              "Korea Advanced Institute of Science and Technology (KR)"
+            ],
+            "Seunghyun Lee": [
+              "Korea Advanced Institute of Science and Technology (KR)"
+            ],
+            "H. Lee": [
+              "Korea Advanced Institute of Science and Technology (KR)"
+            ]
+          }
         },
         {
           "title": "Multirobot Target Monitoring and Encirclement via Triggered Distributed Feedback Optimization",
@@ -252,7 +447,21 @@
           "authors": "Lorenzo Pichierri, Guido Carnevale, Lorenzo Sforni, Giuseppe Notarstefano",
           "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2409.20399",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Lorenzo Pichierri": [
+              "University of Bologna (IT)"
+            ],
+            "Guido Carnevale": [
+              "University of Bologna (IT)"
+            ],
+            "Lorenzo Sforni": [
+              "University of Bologna (IT)"
+            ],
+            "Giuseppe Notarstefano": [
+              "University of Bologna (IT)"
+            ]
+          }
         },
         {
           "title": "FilMBot: A High-Speed Soft Parallel Robotic Micromanipulator",
@@ -262,7 +471,21 @@
           "authors": "Jiangkun Yu, Houari Bettahar, Hakan Kandemir, Quan Fa Zhou",
           "arxiv_url": "",
           "pdf_url": "https://doi.org/10.1109/tro.2026.3658292",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Jiangkun Yu": [
+              "Aalto University (FI)"
+            ],
+            "Houari Bettahar": [
+              "Aalto University (FI)"
+            ],
+            "Hakan Kandemir": [
+              "VTT Technical Research Centre of Finland (FI)"
+            ],
+            "Quan Fa Zhou": [
+              "Aalto University (FI)"
+            ]
+          }
         },
         {
           "title": "Biomechanics-Aware Trajectory Optimization for Online Navigation During Robotic Physiotherapy",
@@ -272,7 +495,27 @@
           "authors": "Italo Belli, Stijn Klevering, Florian van Melis, Joseph Micah Prendergast, Ajay Seth, Luka Peternel",
           "arxiv_url": "",
           "pdf_url": "https://doi.org/10.1109/tro.2026.3744512",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Italo Belli": [
+              "Delft University of Technology (NL)"
+            ],
+            "Stijn Klevering": [
+              "Delft University of Technology (NL)"
+            ],
+            "Florian van Melis": [
+              "Delft University of Technology (NL)"
+            ],
+            "Joseph Micah Prendergast": [
+              "Delft University of Technology (NL)"
+            ],
+            "Ajay Seth": [
+              "Delft University of Technology (NL)"
+            ],
+            "Luka Peternel": [
+              "Delft University of Technology (NL)"
+            ]
+          }
         },
         {
           "title": "EROAM: Event-Based Camera Rotational Odometry and Mapping in Real Time",
@@ -282,7 +525,27 @@
           "authors": "Wanli Xing, Shijie Lin, Linhan Yang, Zeqing Zhang, Yanjun Du, Maolin Lei",
           "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2411.11004",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Wanli Xing": [
+              "University of Hong Kong (HK)"
+            ],
+            "Shijie Lin": [
+              "University of Hong Kong (HK)"
+            ],
+            "Linhan Yang": [
+              "University of Hong Kong (HK)"
+            ],
+            "Zeqing Zhang": [
+              "University of Hong Kong (HK)"
+            ],
+            "Yanjun Du": [
+              "Chinese University of Hong Kong (HK)"
+            ],
+            "Maolin Lei": [
+              "Italian Institute of Technology (IT)"
+            ]
+          }
         },
         {
           "title": "A General Safety Framework for Autonomous Manipulation in Human Environments",
@@ -292,7 +555,24 @@
           "authors": "Jakob Thumm, Julian Balletshofer, Leonardo Maglanoc, Luis Muschal, Matthias Althoff",
           "arxiv_url": "",
           "pdf_url": "https://doi.org/10.1109/tro.2026.3706550",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Jakob Thumm": [
+              "Technical University of Munich (DE)"
+            ],
+            "Julian Balletshofer": [
+              "Technical University of Munich (DE)"
+            ],
+            "Leonardo Maglanoc": [
+              "Technical University of Munich (DE)"
+            ],
+            "Luis Muschal": [
+              "Technical University of Munich (DE)"
+            ],
+            "Matthias Althoff": [
+              "Technical University of Munich (DE)"
+            ]
+          }
         },
         {
           "title": "Allocation for Omnidirectional Aerial Robots: Incorporating Power Dynamics",
@@ -302,7 +582,27 @@
           "authors": "Eugenio Cuniato, Mike Allenspach, Thomas Stastny, Helen Oleynikova, Roland Siegwart, Michael Pantic",
           "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2412.16107",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Eugenio Cuniato": [
+              "ETH Zurich (CH)"
+            ],
+            "Mike Allenspach": [
+              "ETH Zurich (CH)"
+            ],
+            "Thomas Stastny": [
+              "ETH Zurich (CH)"
+            ],
+            "Helen Oleynikova": [
+              "ETH Zurich (CH)"
+            ],
+            "Roland Siegwart": [
+              "ETH Zurich (CH)"
+            ],
+            "Michael Pantic": [
+              "ETH Zurich (CH)"
+            ]
+          }
         },
         {
           "title": "Large-Scale Multirobot Task Planning Using Efficient Hierarchical Reinforcement Learning",
@@ -312,7 +612,21 @@
           "authors": "Xuan Zhou, Xiang Shi, Lele Zhang, Chen Chen, Hongbo Li, Lin Ma",
           "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2412.19538",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Xuan Zhou": [
+              "Beijing Institute of Technology (CN)"
+            ],
+            "Xiang Shi": [
+              "Tsinghua University (CN)"
+            ],
+            "Lele Zhang": [
+              "Beijing Institute of Technology (CN)"
+            ],
+            "Chen Chen": [
+              "Beijing Institute of Technology (CN)"
+            ]
+          }
         },
         {
           "title": "Learning Robot Safety From Sparse Human Feedback Using Conformal Prediction",
@@ -322,7 +636,24 @@
           "authors": "Aaron O. Feldman, Joseph A. Vincent, Maximilian Adang, Jun En Low, Mac Schwager",
           "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2501.04823",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Aaron O. Feldman": [
+              "Stanford University (US)"
+            ],
+            "Joseph A. Vincent": [
+              "Stanford University (US)"
+            ],
+            "Maximilian Adang": [
+              "Stanford University (US)"
+            ],
+            "Jun En Low": [
+              "Stanford University (US)"
+            ],
+            "Mac Schwager": [
+              "Stanford University (US)"
+            ]
+          }
         },
         {
           "title": "Constrained Articulated Body Algorithms for Closed-Loop Mechanisms",
@@ -332,7 +663,23 @@
           "authors": "Ajay Suresha Sathya, Justin Carpentier",
           "arxiv_url": "",
           "pdf_url": "https://hal.science/hal-04895583/document",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Ajay Suresha Sathya": [
+              "Institut national de recherche en sciences et technologies du numérique (FR)",
+              "Université Paris Sciences et Lettres (FR)",
+              "École Normale Supérieure - PSL (FR)",
+              "Département d'Informatique (FR)",
+              "WILLOW: Vision par ordinateur incarnée (FR)"
+            ],
+            "Justin Carpentier": [
+              "Institut national de recherche en sciences et technologies du numérique (FR)",
+              "Université Paris Sciences et Lettres (FR)",
+              "École Normale Supérieure - PSL (FR)",
+              "Département d'Informatique (FR)",
+              "WILLOW: Vision par ordinateur incarnée (FR)"
+            ]
+          }
         },
         {
           "title": "3-D Scene Graphs in Robotics: A Unified Representation Bridging Geometry, Semantics, and Action",
@@ -342,7 +689,27 @@
           "authors": "Iacopo Catalano, Carlos Cueto Zumaya, Julio A. Placed, Javier Civera, Wallace Moreira Bessa, Jorge Peña-Queralta",
           "arxiv_url": "",
           "pdf_url": "https://doi.org/10.1109/tro.2026.3731534",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Iacopo Catalano": [
+              "University of Turku (FI)"
+            ],
+            "Carlos Cueto Zumaya": [
+              "University of Turku (FI)"
+            ],
+            "Julio A. Placed": [
+              "Instituto Tecnológico de Aragón (ES)"
+            ],
+            "Javier Civera": [
+              "Universidad de Zaragoza (ES)"
+            ],
+            "Wallace Moreira Bessa": [
+              "University of Turku (FI)"
+            ],
+            "Jorge Peña-Queralta": [
+              "ZHAW Zurich University of Applied Sciences (CH)"
+            ]
+          }
         },
         {
           "title": "Optimal Energy Shaping and Force Amplification Framework for Task-Agnostic, Biomimetic Ankle Exoskeletons",
@@ -352,7 +719,18 @@
           "authors": "Katharine Walters, Gray C. Thomas, Robert D. Gregg",
           "arxiv_url": "",
           "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13344192/pdf/nihms-2177412.pdf",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Katharine Walters": [
+              "University of Michigan (US)"
+            ],
+            "Gray C. Thomas": [
+              "Texas A&M University (US)"
+            ],
+            "Robert D. Gregg": [
+              "University of Michigan (US)"
+            ]
+          }
         },
         {
           "title": "Online Camera-Pose-Free Stereo Endoscopic Tissue Deformation Recovery With Tissue-Invariant Vision–Biomechanics Consistency",
@@ -362,7 +740,21 @@
           "authors": "Jiahe Chen, Naoki Tomii, Ichiro Sakuma, Etsuko Kobayashi",
           "arxiv_url": "",
           "pdf_url": "https://doi.org/10.1109/tro.2026.3734035",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Jiahe Chen": [
+              "The University of Tokyo (JP)"
+            ],
+            "Naoki Tomii": [
+              "The University of Tokyo (JP)"
+            ],
+            "Ichiro Sakuma": [
+              "The University of Tokyo (JP)"
+            ],
+            "Etsuko Kobayashi": [
+              "The University of Tokyo (JP)"
+            ]
+          }
         },
         {
           "title": "Fault-Tolerant Multimodal Localization of Multirobots on Matrix Lie Groups",
@@ -372,7 +764,15 @@
           "authors": "Mahboubeh Zarei, Robin Chhabra",
           "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2505.00842",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Mahboubeh Zarei": [
+              "Carleton University (CA)"
+            ],
+            "Robin Chhabra": [
+              "Toronto Metropolitan University (CA)"
+            ]
+          }
         }
       ]
     },
@@ -427,7 +827,24 @@
           "authors": "Ha Sier, Jiaqiang Zhang, Zhuo Zou, Xianjia Yu, Tomi Westerlund",
           "arxiv_url": "",
           "pdf_url": "https://doi.org/10.1109/lra.2026.3756308",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Ha Sier": [
+              "University of Turku (FI)"
+            ],
+            "Jiaqiang Zhang": [
+              "University of Turku (FI)"
+            ],
+            "Zhuo Zou": [
+              "Fudan University (CN)"
+            ],
+            "Xianjia Yu": [
+              "University of Turku (FI)"
+            ],
+            "Tomi Westerlund": [
+              "University of Turku (FI)"
+            ]
+          }
         },
         {
           "title": "A Practical Causal Framework for Autonomous Mobile Robots: From Simulation to Real-World Human Environments",
@@ -437,7 +854,18 @@
           "authors": "Luca Castri, Gloria Beraldo, Nicola Bellotto",
           "arxiv_url": "",
           "pdf_url": "https://doi.org/10.1109/lra.2026.3756307",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Luca Castri": [
+              "University of Lincoln (GB)"
+            ],
+            "Gloria Beraldo": [
+              "University of Padua (IT)"
+            ],
+            "Nicola Bellotto": [
+              "University of Padua (IT)"
+            ]
+          }
         },
         {
           "title": "An Optimization Framework for Continuum Robot Parameter Design Based on Workspace Analysis and Simulation",
@@ -447,7 +875,20 @@
           "authors": "Yeman Fan, Tung D. Ta, Dikai Liu",
           "arxiv_url": "",
           "pdf_url": "",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Yeman Fan": [
+              "Keio University (JP)",
+              "Keio University Shonan Fujisawa (JP)"
+            ],
+            "Tung D. Ta": [
+              "Keio University (JP)",
+              "Keio University Shonan Fujisawa (JP)"
+            ],
+            "Dikai Liu": [
+              "University of Technology Sydney (AU)"
+            ]
+          }
         },
         {
           "title": "MetaCALVIN: Feedback-Conditioned Behavioral Distillation for Long-Horizon Manipulation",
@@ -457,7 +898,27 @@
           "authors": "Xiangtong Yao, Richard Bornemann, Yuan Meng, Zhihao Zhao, Zhenshan Bing, Alois Knoll",
           "arxiv_url": "",
           "pdf_url": "",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Xiangtong Yao": [
+              "Technical University of Munich (DE)"
+            ],
+            "Richard Bornemann": [
+              "Imperial College London (GB)"
+            ],
+            "Yuan Meng": [
+              "Technical University of Munich (DE)"
+            ],
+            "Zhihao Zhao": [
+              "Technical University of Munich (DE)"
+            ],
+            "Zhenshan Bing": [
+              "Nanjing University (CN)"
+            ],
+            "Alois Knoll": [
+              "Technical University of Munich (DE)"
+            ]
+          }
         },
         {
           "title": "LExUS: LiDAR Outlier Exposure for 3D Unknown Segmentation in Autonomous Driving",
@@ -467,7 +928,21 @@
           "authors": "Alessandro Marinai, Shyam Nandan Rai, Carlo Masone, Tatiana Tommasi",
           "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2612.07716",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Alessandro Marinai": [
+              "Politecnico di Torino (IT)"
+            ],
+            "Shyam Nandan Rai": [
+              "Politecnico di Torino (IT)"
+            ],
+            "Carlo Masone": [
+              "Politecnico di Torino (IT)"
+            ],
+            "Tatiana Tommasi": [
+              "Politecnico di Torino (IT)"
+            ]
+          }
         },
         {
           "title": "A Thin Surface Magnetic Actuator Using Commodity Magnetic Sheets for Interactive Applications",
@@ -477,7 +952,18 @@
           "authors": "Jiahe Li, Fuminobu KIMURA, Akio Yamamoto",
           "arxiv_url": "",
           "pdf_url": "",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Jiahe Li": [
+              "The University of Tokyo (JP)"
+            ],
+            "Fuminobu KIMURA": [
+              "The University of Tokyo (JP)"
+            ],
+            "Akio Yamamoto": [
+              "The University of Tokyo (JP)"
+            ]
+          }
         },
         {
           "title": "Neural LiDAR Bundle Adjustment",
@@ -487,7 +973,18 @@
           "authors": "Chin Yung Anson Hon, K Zhang, Sen Wang",
           "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2607.04169",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Chin Yung Anson Hon": [
+              "Imperial College London (GB)"
+            ],
+            "K Zhang": [
+              "Imperial College London (GB)"
+            ],
+            "Sen Wang": [
+              "Imperial College London (GB)"
+            ]
+          }
         },
         {
           "title": "A Bio-Inspired Tetrahedral Robot With Adaptive Feet for Multi-Modal Locomotion: Walking, Crawling, and Vertical Climbing",
@@ -497,7 +994,27 @@
           "authors": "Huan Li, Yixin Zhang, Yinan Miao, Ran Liu, Shaoze Yan, Yan-An Yao",
           "arxiv_url": "",
           "pdf_url": "",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Huan Li": [
+              "Beijing Jiaotong University (CN)"
+            ],
+            "Yixin Zhang": [
+              "Beihang University (CN)"
+            ],
+            "Yinan Miao": [
+              "Tsinghua University (CN)"
+            ],
+            "Ran Liu": [
+              "Beijing Jiaotong University (CN)"
+            ],
+            "Shaoze Yan": [
+              "Tsinghua University (CN)"
+            ],
+            "Yan-An Yao": [
+              "Beijing Jiaotong University (CN)"
+            ]
+          }
         },
         {
           "title": "A Methodology for Robotic Specification Synthesis",
@@ -507,7 +1024,18 @@
           "authors": "Maksym Figat, Ryan Mackey, Michel D. Ingham",
           "arxiv_url": "",
           "pdf_url": "https://doi.org/10.1109/lra.2026.3754636",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Maksym Figat": [
+              "Warsaw University of Technology (PL)"
+            ],
+            "Ryan Mackey": [
+              "California Institute of Technology (US)"
+            ],
+            "Michel D. Ingham": [
+              "California Institute of Technology (US)"
+            ]
+          }
         },
         {
           "title": "Static and Dynamic Representations for Tactile Contact-Angle Estimation With Event-Based Sensors",
@@ -517,7 +1045,18 @@
           "authors": "Yanhui Lu, Efi Psomopoulou, Benjamin Ward-Cherrier",
           "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2606.03545",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Yanhui Lu": [
+              "University of Bristol (GB)"
+            ],
+            "Efi Psomopoulou": [
+              "University of Bristol (GB)"
+            ],
+            "Benjamin Ward-Cherrier": [
+              "University of Bristol (GB)"
+            ]
+          }
         },
         {
           "title": "Meridian: Metric-Semantic Primitive Matching for Cross-View Geo-Localization Beyond Urban Environments",
@@ -527,7 +1066,27 @@
           "authors": "Mason B. Peterson, Qingyuan Li, Yixuan Jia, Fernando Cladera, Carlos Nieto-Granda, Camillo Jose Taylor",
           "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2606.06312",
-          "project_url": "https://acl.mit.edu/meridian"
+          "project_url": "https://acl.mit.edu/meridian",
+          "author_affiliations": {
+            "Mason B. Peterson": [
+              "Massachusetts Institute of Technology (US)"
+            ],
+            "Qingyuan Li": [
+              "Massachusetts Institute of Technology (US)"
+            ],
+            "Yixuan Jia": [
+              "Massachusetts Institute of Technology (US)"
+            ],
+            "Fernando Cladera": [
+              "University of Pennsylvania (US)"
+            ],
+            "Carlos Nieto-Granda": [
+              "DEVCOM Army Research Laboratory (US)"
+            ],
+            "Camillo Jose Taylor": [
+              "University of Pennsylvania (US)"
+            ]
+          }
         },
         {
           "title": "Covariance-Regulated Recursive Koopman Learning for Nonlinear Systems With Uncertain Time-Varying Dynamics",
@@ -537,7 +1096,21 @@
           "authors": "Weibin Gu, Chen Yang, Lu Shi, Chao Gao",
           "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2606.15317",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Weibin Gu": [
+              "Tsinghua University (CN)"
+            ],
+            "Chen Yang": [
+              "Tsinghua University (CN)"
+            ],
+            "Lu Shi": [
+              "Tsinghua University (CN)"
+            ],
+            "Chao Gao": [
+              "Tsinghua University (CN)"
+            ]
+          }
         },
         {
           "title": "VCS-SLAM: Visibility-Consistent Semantic Fusion for 3D Gaussian SLAM",
@@ -547,7 +1120,18 @@
           "authors": "Rahul Jha, Shuaihang Yuan, Y D Fang",
           "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2606.29494",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Rahul Jha": [
+              "New York University (US)"
+            ],
+            "Shuaihang Yuan": [
+              "New York University Abu Dhabi (AE)"
+            ],
+            "Y D Fang": [
+              "New York University (US)"
+            ]
+          }
         },
         {
           "title": "Ace! Motion Planning of Professional-Level Table Tennis Serves With a Robot Arm",
@@ -557,7 +1141,21 @@
           "authors": "Guillem Torrente, Guilherme Jorge Maeda, Divij Grover, Megumu TSUKAMOTO, Hamdi M. Sahloul, Peter Dürr",
           "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2607.06989",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Guillem Torrente": [
+              "Sony (Japan) (JP)"
+            ],
+            "Guilherme Jorge Maeda": [
+              "Sony (Japan) (JP)"
+            ],
+            "Megumu TSUKAMOTO": [
+              "Sony (Japan) (JP)"
+            ],
+            "Hamdi M. Sahloul": [
+              "Sony (Japan) (JP)"
+            ]
+          }
         },
         {
           "title": "Design and Control of a Fully Actuated Hexarotor With a Single Passively-Tilting Frame",
@@ -567,7 +1165,27 @@
           "authors": "Xiaorui Liu, Yiming Zhu, 邹和阳, Mingye Cao, Jiajun Liu, Lixian Zhang",
           "arxiv_url": "",
           "pdf_url": "",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Xiaorui Liu": [
+              "Harbin Institute of Technology (CN)"
+            ],
+            "Yiming Zhu": [
+              "Harbin Institute of Technology (CN)"
+            ],
+            "邹和阳": [
+              "National University of Singapore (SG)"
+            ],
+            "Mingye Cao": [
+              "Harbin Institute of Technology (CN)"
+            ],
+            "Jiajun Liu": [
+              "Harbin Institute of Technology (CN)"
+            ],
+            "Lixian Zhang": [
+              "Harbin Institute of Technology (CN)"
+            ]
+          }
         },
         {
           "title": "HOCBF-Informed Constrained Reinforcement Learning With Adversarial Training for Robust Autonomous Driving",
@@ -577,7 +1195,27 @@
           "authors": "Sunan Zhang, Yang Xiao, Jingchang Xu, Bingbing Li, Hao Sun, Yuxiang Sun",
           "arxiv_url": "",
           "pdf_url": "",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Sunan Zhang": [
+              "Southeast University (CN)"
+            ],
+            "Yang Xiao": [
+              "Southeast University (CN)"
+            ],
+            "Jingchang Xu": [
+              "Southeast University (CN)"
+            ],
+            "Bingbing Li": [
+              "Southeast University (CN)"
+            ],
+            "Hao Sun": [
+              "City University of Hong Kong (HK)"
+            ],
+            "Yuxiang Sun": [
+              "City University of Hong Kong (HK)"
+            ]
+          }
         },
         {
           "title": "Sparse-Contact Hypothesis Generation for Tactile 6D Object Pose Estimation via Correspondence Graph Optimization",
@@ -587,7 +1225,15 @@
           "authors": "Hyunho Hwang, Hyunsoo Shin, Jae‐Han Park",
           "arxiv_url": "",
           "pdf_url": "",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Hyunho Hwang": [
+              "Korea Institute of Industrial Technology (KR)"
+            ],
+            "Jae‐Han Park": [
+              "Korea Institute of Industrial Technology (KR)"
+            ]
+          }
         },
         {
           "title": "A Wearable Robot for Continuous Toe Motion Using Adjustable Pneumatic Relaxation Oscillators",
@@ -597,7 +1243,24 @@
           "authors": "Kiyohiro Araki, Modar Hassan, Yasuhiro Suzuki, Yohei Yanagisawa, Kenji Suzuki",
           "arxiv_url": "",
           "pdf_url": "",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Kiyohiro Araki": [
+              "University of Tsukuba (JP)"
+            ],
+            "Modar Hassan": [
+              "University of Tsukuba (JP)"
+            ],
+            "Yasuhiro Suzuki": [
+              "University of Tsukuba (JP)"
+            ],
+            "Yohei Yanagisawa": [
+              "University of Tsukuba (JP)"
+            ],
+            "Kenji Suzuki": [
+              "University of Tsukuba (JP)"
+            ]
+          }
         },
         {
           "title": "Seeing Through Sunlight: Single-Photon Avalanche Diode Cameras for Space Applications",
@@ -607,7 +1270,24 @@
           "authors": "Ziqi Gao, PRICE, ANDREW,LAWRENCE, David Rodríguez‐Martínez, Moncef Hafiz, Niki Sajjad, Rasmus Larsen",
           "arxiv_url": "",
           "pdf_url": "",
-          "project_url": "https://zenodo.org/records/19075296"
+          "project_url": "https://zenodo.org/records/19075296",
+          "author_affiliations": {
+            "PRICE, ANDREW,LAWRENCE": [
+              "École Polytechnique Fédérale de Lausanne (CH)"
+            ],
+            "David Rodríguez‐Martínez": [
+              "Universidad de Málaga (ES)"
+            ],
+            "Moncef Hafiz": [
+              "University of Luxembourg (LU)"
+            ],
+            "Niki Sajjad": [
+              "University of Luxembourg (LU)"
+            ],
+            "Rasmus Larsen": [
+              "Technical University of Denmark (DK)"
+            ]
+          }
         },
         {
           "title": "Robust Gravity Compensation for CDPR-Based Ground Validation of Space Manipulators via Actuation-Efficient Joint-Cable Allocation",
@@ -617,7 +1297,21 @@
           "authors": "Junsik Kim, Gwangyeol Cha, Youngjun Joo, Youngjin Choi",
           "arxiv_url": "",
           "pdf_url": "",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Junsik Kim": [
+              "Hanyang University (KR)"
+            ],
+            "Gwangyeol Cha": [
+              "Korea Institute of Industrial Technology (KR)"
+            ],
+            "Youngjun Joo": [
+              "Sookmyung Women's University (KR)"
+            ],
+            "Youngjin Choi": [
+              "Hanyang University (KR)"
+            ]
+          }
         },
         {
           "title": "Flex-VO: Robust Visual Odometry for Flexible Auxiliary-Camera Setups",
@@ -627,7 +1321,21 @@
           "authors": "Quanxiang Liu, Bosen Hou, Qi Liu, Yuchao Dai",
           "arxiv_url": "",
           "pdf_url": "",
-          "project_url": ""
+          "project_url": "",
+          "author_affiliations": {
+            "Quanxiang Liu": [
+              "Northwestern Polytechnical University (CN)"
+            ],
+            "Bosen Hou": [
+              "Northwestern Polytechnical University (CN)"
+            ],
+            "Qi Liu": [
+              "Northwestern Polytechnical University (CN)"
+            ],
+            "Yuchao Dai": [
+              "Northwestern Polytechnical University (CN)"
+            ]
+          }
         }
       ]
     },
