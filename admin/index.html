@@ -9,5 +9,14 @@
 <body>
   <!-- 加载 Sveltia CMS -->
   <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
+  <script>
+    if (window.CMS) {
+      window.CMS.registerPreviewStyle('/assets/css/style.css');
+      window.CMS.registerPreviewStyle(
+        'html, body { background: var(--bg, #fbf9f5) !important; color: var(--text, #1a1a1a) !important; padding: 1.5rem 2rem !important; margin: 0 !important; }',
+        { raw: true }
+      );
+    }
+  </script>
 </body>
 </html>
