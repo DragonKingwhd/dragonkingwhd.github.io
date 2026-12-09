@@ -1,0 +1,323 @@
+const ALLOWED_ORIGINS = new Set([
+  "https://dragonkingai.com",
+  "https://www.dragonkingai.com",
+]);
+
+const BLOCKED_UA_RE =
+  /curl|wget|python|httpx|aiohttp|scrapy|go-http-client|node-fetch|axios|postman|insomnia|headless|playwright|puppeteer/i;
+
+const MAX_QUESTION_CHARS = 800;
+const MAX_CONTEXT_CHARS = 3500;
+const MAX_HISTORY_ITEMS = 4;
+const MAX_HISTORY_ITEM_CHARS = 800;
+
+const RATE_LIMIT_PER_MIN = 5;
+const RATE_LIMIT_PER_DAY = 20;
+const GLOBAL_DAILY_CAP = 200;
+
+function corsHeaders(origin) {
+  if (!origin || !ALLOWED_ORIGINS.has(origin)) {
+    return { Vary: "Origin" };
+  }
+  return {
+    "Access-Control-Allow-Origin": origin,
+    "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+    "Access-Control-Allow-Headers": "Content-Type, Authorization, X-Blog-Client",
+    "Access-Control-Max-Age": "86400",
+    Vary: "Origin",
+  };
+}
+
+function jsonResponse(payload, status, origin) {
+  return new Response(JSON.stringify(payload), {
+    status,
+    headers: {
+      "Content-Type": "application/json; charset=utf-8",
+      ...corsHeaders(origin),
+    },
+  });
+}
+
+function timingSafeEqual(a, b) {
+  if (typeof a !== "string" || typeof b !== "string") {
+    return false;
+  }
+  const encoder = new TextEncoder();
+  const bufA = encoder.encode(a);
+  const bufB = encoder.encode(b);
+  const maxLen = Math.max(bufA.length, bufB.length);
+  let diff = bufA.length ^ bufB.length;
+  for (let i = 0; i < maxLen; i++) {
+    const byteA = i < bufA.length ? bufA[i] : 0;
+    const byteB = i < bufB.length ? bufB[i] : 0;
+    diff |= byteA ^ byteB;
+  }
+  return diff === 0;
+}
+
+async function handleChat(request, env) {
+  const origin = request.headers.get("Origin");
+  if (!origin || !ALLOWED_ORIGINS.has(origin)) {
+    return jsonResponse({ error: "Forbidden origin" }, 403, origin);
+  }
+
+  const ua = request.headers.get("User-Agent") || "";
+  if (!ua || BLOCKED_UA_RE.test(ua)) {
+    return jsonResponse({ error: "Forbidden client" }, 403, origin);
+  }
+
+  const blogClient = request.headers.get("X-Blog-Client");
+  if (blogClient !== "dragonkingai-web") {
+    return jsonResponse({ error: "Missing or invalid client header" }, 403, origin);
+  }
+
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return jsonResponse({ error: "Invalid JSON body" }, 400, origin);
+  }
+
+  if (!body || typeof body !== "object") {
+    return jsonResponse({ error: "Invalid request payload" }, 400, origin);
+  }
+
+  const question = typeof body.question === "string" ? body.question.trim() : "";
+  if (!question) {
+    return jsonResponse({ error: "问题不能为空" }, 400, origin);
+  }
+  if (question.length > MAX_QUESTION_CHARS) {
+    return jsonResponse(
+      { error: `问题长度不能超过 ${MAX_QUESTION_CHARS} 字` },
+      400,
+      origin
+    );
+  }
+
+  const rawContext = typeof body.context === "string" ? body.context : "";
+  if (rawContext.length > MAX_CONTEXT_CHARS) {
+    return jsonResponse(
+      { error: `上下文长度不能超过 ${MAX_CONTEXT_CHARS} 字` },
+      400,
+      origin
+    );
+  }
+  const context = rawContext.trim();
+
+  const sanitizedHistory = [];
+  if (body.history !== undefined) {
+    if (!Array.isArray(body.history)) {
+      return jsonResponse({ error: "Invalid history format" }, 400, origin);
+    }
+    if (body.history.length > MAX_HISTORY_ITEMS) {
+      return jsonResponse(
+        { error: `历史对话最多保留 ${MAX_HISTORY_ITEMS} 条` },
+        400,
+        origin
+      );
+    }
+    for (const item of body.history) {
+      if (
+        !item ||
+        typeof item !== "object" ||
+        (item.role !== "user" && item.role !== "assistant") ||
+        typeof item.content !== "string"
+      ) {
+        return jsonResponse({ error: "Invalid history entry" }, 400, origin);
+      }
+      const content = item.content.trim();
+      if (content.length > MAX_HISTORY_ITEM_CHARS) {
+        return jsonResponse(
+          { error: `单条历史消息不能超过 ${MAX_HISTORY_ITEM_CHARS} 字` },
+          400,
+          origin
+        );
+      }
+      if (content) {
+        sanitizedHistory.push({ role: item.role, content });
+      }
+    }
+  }
+
+  const pageUrl =
+    typeof body.page_url === "string" ? body.page_url.trim().slice(0, 500) : "";
+  const pageTitle =
+    typeof body.page_title === "string" ? body.page_title.trim().slice(0, 300) : "";
+
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  const now = new Date();
+  const nowIso = now.toISOString();
+  const oneMinAgoIso = new Date(now.getTime() - 60 * 1000).toISOString();
+  const dayStartIso = `${nowIso.slice(0, 10)}T00:00:00.000Z`;
+
+  const globalDailyRow = await env.DB.prepare(
+    "SELECT COUNT(*) AS cnt FROM chat_logs WHERE created_at >= ?"
+  )
+    .bind(dayStartIso)
+    .first();
+
+  if ((globalDailyRow?.cnt || 0) >= GLOBAL_DAILY_CAP) {
+    return jsonResponse(
+      { error: "今日全站 AI 助读额度已达上限，请明天再来。" },
+      429,
+      origin
+    );
+  }
+
+  const ipDailyRow = await env.DB.prepare(
+    "SELECT COUNT(*) AS cnt FROM chat_logs WHERE ip = ? AND created_at >= ?"
+  )
+    .bind(ip, dayStartIso)
+    .first();
+
+  if ((ipDailyRow?.cnt || 0) >= RATE_LIMIT_PER_DAY) {
+    return jsonResponse(
+      { error: `您今日的提问次数已达上限（${RATE_LIMIT_PER_DAY} 次/天），请明天再来。` },
+      429,
+      origin
+    );
+  }
+
+  const ipMinuteRow = await env.DB.prepare(
+    "SELECT COUNT(*) AS cnt FROM chat_logs WHERE ip = ? AND created_at >= ?"
+  )
+    .bind(ip, oneMinAgoIso)
+    .first();
+
+  if ((ipMinuteRow?.cnt || 0) >= RATE_LIMIT_PER_MIN) {
+    return jsonResponse(
+      { error: "提问过于频繁，请 1 分钟后再试。" },
+      429,
+      origin
+    );
+  }
+
+  if (!env.DEEPSEEK_API_KEY) {
+    return jsonResponse({ error: "AI service is not configured" }, 500, origin);
+  }
+
+  const systemPromptParts = [
+    "你是 Dragonking 个人技术博客（dragonkingai.com）的 AI 助读助手。",
+    "请基于当前页面内容，用清晰、准确、简洁的中文回答读者的问题；如果问题超出页面内容，可以结合通用技术知识补充，并明确说明哪些是文章原文内容、哪些是延伸解释。",
+  ];
+  if (pageTitle || pageUrl) {
+    systemPromptParts.push(`当前页面：${pageTitle || "未命名页面"} (${pageUrl || "/"})`);
+  }
+  if (context) {
+    systemPromptParts.push(`页面正文摘录：\n${context}`);
+  }
+
+  const messages = [
+    { role: "system", content: systemPromptParts.join("\n\n") },
+    ...sanitizedHistory,
+    { role: "user", content: question },
+  ];
+
+  let deepseekResp;
+  try {
+    deepseekResp = await fetch("https://api.deepseek.com/chat/completions", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${env.DEEPSEEK_API_KEY}`,
+      },
+      body: JSON.stringify({
+        model: "deepseek-chat",
+        messages,
+        max_tokens: 1000,
+        temperature: 0.7,
+      }),
+    });
+  } catch {
+    return jsonResponse({ error: "无法连接 DeepSeek 服务，请稍后重试" }, 502, origin);
+  }
+
+  if (!deepseekResp.ok) {
+    return jsonResponse(
+      { error: `DeepSeek 服务返回异常（${deepseekResp.status}）` },
+      502,
+      origin
+    );
+  }
+
+  const deepseekData = await deepseekResp.json();
+  const answer = deepseekData?.choices?.[0]?.message?.content?.trim() || "";
+  if (!answer) {
+    return jsonResponse({ error: "AI 未返回有效内容，请稍后重试" }, 502, origin);
+  }
+
+  const country = request.cf?.country || "";
+  await env.DB.prepare(
+    `INSERT INTO chat_logs (ip, country, page_url, page_title, question, answer, created_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?)`
+  )
+    .bind(ip, country, pageUrl, pageTitle, question, answer, nowIso)
+    .run();
+
+  return jsonResponse({ answer }, 200, origin);
+}
+
+async function handleLogs(request, env) {
+  const origin = request.headers.get("Origin");
+  if (!env.ADMIN_SECRET) {
+    return jsonResponse({ error: "Admin secret is not configured" }, 500, origin);
+  }
+
+  const authHeader = request.headers.get("Authorization") || "";
+  const prefix = "Bearer ";
+  const token = authHeader.startsWith(prefix) ? authHeader.slice(prefix.length) : "";
+  if (!token || !timingSafeEqual(token, env.ADMIN_SECRET)) {
+    return jsonResponse({ error: "Unauthorized" }, 401, origin);
+  }
+
+  const url = new URL(request.url);
+  const rawLimit = Number.parseInt(url.searchParams.get("limit") || "100", 10);
+  const limit = Number.isFinite(rawLimit) ? Math.min(Math.max(rawLimit, 1), 200) : 100;
+  const query = (url.searchParams.get("q") || "").trim();
+
+  let stmt;
+  if (query) {
+    const likePattern = `%${query}%`;
+    stmt = env.DB.prepare(
+      `SELECT id, ip, country, page_url, page_title, question, answer, created_at
+       FROM chat_logs
+       WHERE question LIKE ? OR answer LIKE ? OR page_title LIKE ? OR page_url LIKE ? OR ip LIKE ?
+       ORDER BY created_at DESC
+       LIMIT ?`
+    ).bind(likePattern, likePattern, likePattern, likePattern, likePattern, limit);
+  } else {
+    stmt = env.DB.prepare(
+      `SELECT id, ip, country, page_url, page_title, question, answer, created_at
+       FROM chat_logs
+       ORDER BY created_at DESC
+       LIMIT ?`
+    ).bind(limit);
+  }
+
+  const { results } = await stmt.all();
+  return jsonResponse({ logs: results || [] }, 200, origin);
+}
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    const origin = request.headers.get("Origin");
+
+    if (request.method === "OPTIONS") {
+      if (!origin || !ALLOWED_ORIGINS.has(origin)) {
+        return new Response(null, { status: 403, headers: { Vary: "Origin" } });
+      }
+      return new Response(null, { status: 204, headers: corsHeaders(origin) });
+    }
+
+    if (url.pathname === "/api/chat" && request.method === "POST") {
+      return handleChat(request, env);
+    }
+
+    if (url.pathname === "/api/logs" && request.method === "GET") {
+      return handleLogs(request, env);
+    }
+
+    return jsonResponse({ error: "Not found" }, 404, origin);
+  },
+};

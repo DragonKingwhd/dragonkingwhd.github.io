@@ -25,6 +25,7 @@ exclude:
   - Gemfile.lock
   - README.md
   - vendor/
+  - cloudflare-worker/
 
 # 静态原样输出（不经 Jekyll 处理），用于加密页面等
 include:
@@ -119,3 +120,7 @@ defaults:
     values:
       layout: "diary"
       author: "Dragonking"
+
+# DeepSeek AI 助读助手
+ai_assistant:
+  endpoint: "https://dragonking-ai-proxy.dragonkingwhd.workers.dev"
