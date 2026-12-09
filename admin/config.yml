@@ -15,7 +15,7 @@ collections:
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
     editor:
-      preview: false
+      preview: true
     fields:
       - {label: "Layout", name: "layout", widget: "hidden", default: "post"}
       - {label: "标题", name: "title", widget: "string"}
@@ -33,7 +33,7 @@ collections:
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
     editor:
-      preview: false
+      preview: true
     fields:
       - {label: "标题", name: "title", widget: "string"}
       - {label: "日期", name: "date", widget: "datetime", format: "YYYY-MM-DD"}
@@ -46,6 +46,8 @@ collections:
       - name: "status"
         label: "最近状态"
         file: "_data/status.yml"
+        editor:
+          preview: true
         fields:
           - {label: "状态内容", name: "text", widget: "text"}
           - {label: "当前心情", name: "mood", widget: "string", required: false}
@@ -55,7 +57,7 @@ collections:
         label: "关于我"
         file: "about.md"
         editor:
-          preview: false
+          preview: true
         fields:
           - {label: "Layout", name: "layout", widget: "hidden", default: "default"}
           - {label: "标题", name: "title", widget: "string", default: "关于我"}
