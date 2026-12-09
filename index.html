@@ -9,6 +9,22 @@ permalink: /
     <p class="home-motto" aria-label="热爱可抵岁月漫长">
         <span class="ch">热</span><span class="ch">爱</span><span class="ch">可</span><span class="ch">抵</span><span class="ch">岁</span><span class="ch">月</span><span class="ch">漫</span><span class="ch">长</span>
     </p>
+    {% assign st = site.data.status %}
+    {% if st %}
+    <aside class="home-status" aria-label="最近状态">
+        <div class="home-status-head">
+            <span class="home-status-label"><span class="home-status-dot" aria-hidden="true"></span>最近状态</span>
+            {% if st.updated_at %}<time class="home-status-date">{{ st.updated_at }}</time>{% endif %}
+        </div>
+        {% if st.text %}<p class="home-status-text">{{ st.text }}</p>{% endif %}
+        {% if st.mood or st.doing %}
+        <div class="home-status-meta">
+            {% if st.mood %}<span class="home-status-pill">{{ st.mood }}</span>{% endif %}
+            {% if st.doing %}<span class="home-status-doing">正在：{{ st.doing }}</span>{% endif %}
+        </div>
+        {% endif %}
+    </aside>
+    {% endif %}
 </div>
 
 <style>
@@ -63,6 +79,82 @@ permalink: /
 }
 @media (prefers-reduced-motion: reduce) {
     .home-motto .ch { animation: none; opacity: 1; transform: none; color: #1a1a1a; }
+    .home-status { animation: none; opacity: 1; transform: none; }
+}
+.home-status {
+    margin-top: 2.25rem;
+    width: min(460px, 100%);
+    background: var(--bg-soft, #fafaf9);
+    border: 1px solid var(--border, #e7e5e4);
+    border-radius: var(--radius, 6px);
+    padding: 0.95rem 1.2rem;
+    box-shadow: var(--shadow-sm, 0 1px 2px rgba(0, 0, 0, 0.04));
+    text-align: left;
+    opacity: 0;
+    transform: translateY(6px);
+    animation: statusFade 0.5s ease 1.2s forwards;
+}
+@keyframes statusFade {
+    to { opacity: 1; transform: translateY(0); }
+}
+.home-status-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.45rem;
+}
+.home-status-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.42rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: var(--text-mute, #a3a3a3);
+}
+.home-status-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent, #c2410c);
+    flex-shrink: 0;
+}
+.home-status-date {
+    font-family: var(--font-mono, monospace);
+    font-size: 0.74rem;
+    color: var(--text-mute, #a3a3a3);
+}
+.home-status-text {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.65;
+    color: var(--text, #1a1a1a);
+}
+.home-status-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    margin-top: 0.65rem;
+    padding-top: 0.55rem;
+    border-top: 1px dashed var(--border, #e7e5e4);
+    font-size: 0.8rem;
+    color: var(--text-soft, #525252);
+}
+.home-status-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.12rem 0.5rem;
+    border-radius: var(--radius-sm, 4px);
+    background: var(--accent-soft, #fff7ed);
+    border: 1px solid var(--accent-border, #fed7aa);
+    color: var(--accent, #c2410c);
+    font-size: 0.76rem;
+    font-weight: 500;
+}
+.home-status-doing {
+    color: var(--text-soft, #525252);
 }
 </style>
 

@@ -41,3 +41,25 @@ collections:
       - {label: "日期", name: "date", widget: "datetime", format: "YYYY-MM-DD"}
       - {label: "心情", name: "mood", widget: "string", default: "🌟", required: false}
       - {label: "正文", name: "body", widget: "markdown"}
+
+  - name: "site"
+    label: "站点状态与页面"
+    files:
+      - name: "status"
+        label: "最近状态"
+        file: "_data/status.yml"
+        fields:
+          - {label: "状态内容", name: "text", widget: "text"}
+          - {label: "当前心情", name: "mood", widget: "string", required: false}
+          - {label: "正在做的事", name: "doing", widget: "string", required: false}
+          - {label: "更新日期", name: "updated_at", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD"}
+      - name: "about"
+        label: "关于我"
+        file: "about.md"
+        editor:
+          preview: false
+        fields:
+          - {label: "Layout", name: "layout", widget: "hidden", default: "default"}
+          - {label: "标题", name: "title", widget: "string", default: "关于我"}
+          - {label: "固定链接", name: "permalink", widget: "hidden", default: "/about/"}
+          - {label: "页面内容", name: "body", widget: "markdown", modes: ["raw", "rich_text"]}
