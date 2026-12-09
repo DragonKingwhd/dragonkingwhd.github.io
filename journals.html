@@ -516,6 +516,45 @@ permalink: /journals/
     margin-left: 0.45rem;
     font-family: var(--font-mono);
 }
+.paper-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin-top: 0.35rem;
+}
+.paper-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    padding: 0.12rem 0.5rem;
+    border-radius: 999px;
+    border: 1px solid var(--border, #e7e5e4);
+    background: var(--bg-soft, #fafaf9);
+    color: var(--text-soft, #525252) !important;
+    text-decoration: none;
+}
+.paper-pill:hover {
+    border-color: var(--accent, #c2410c);
+    color: var(--accent, #c2410c) !important;
+}
+.paper-pill.arxiv {
+    background: #fef2f2;
+    border-color: #fecaca;
+    color: #b91c1c !important;
+}
+.paper-pill.pdf {
+    background: var(--accent-soft, #fff7ed);
+    border-color: var(--accent-border, #fed7aa);
+    color: var(--accent, #c2410c) !important;
+}
+.paper-pill.project {
+    background: #ecfdf5;
+    border-color: #a7f3d0;
+    color: #047857 !important;
+}
 .kw-hit {
     background: #fde68a;
     color: #78350f;
@@ -869,19 +908,40 @@ function saveCache(c) {
 function stripHtml(s) {
     return (s || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 }
+function enrichItemLinks(it) {
+    const item = { ...it };
+    const link = item.link || '';
+    const summary = item.summary || '';
+    const arxivMatch = (link + ' ' + summary).match(/https?:\/\/arxiv\.org\/(?:abs|pdf)\/([0-9]{4}\.[0-9]{4,5}(?:v\d+)?)/i);
+    if (!item.arxiv_url) {
+        if (link.includes('arxiv.org/abs/')) item.arxiv_url = link;
+        else if (arxivMatch) item.arxiv_url = `https://arxiv.org/abs/${arxivMatch[1]}`;
+    }
+    if (!item.pdf_url && item.arxiv_url) {
+        const m = item.arxiv_url.match(/arxiv\.org\/abs\/([^\s?#]+)/i);
+        if (m) item.pdf_url = `https://arxiv.org/pdf/${m[1]}.pdf`;
+    }
+    if (!item.project_url && summary) {
+        const urls = summary.match(/https?:\/\/[^\s<>"')\]]+/gi) || [];
+        const excluded = /(arxiv\.org|doi\.org|ieee\.org|sagepub\.com|science\.org|nature\.com|creativecommons\.org|w3\.org|openreview\.net)/i;
+        const candidates = urls.map(u => u.replace(/[.,;:!?]+$/, '')).filter(u => !excluded.test(u));
+        item.project_url = candidates.find(u => /(github\.io|sites\.google\.com|github\.com)/i.test(u)) || candidates[0] || '';
+    }
+    return item;
+}
 function parseXML(xmlText) {
     const doc = new DOMParser().parseFromString(xmlText, 'text/xml');
     if (doc.querySelector('parsererror')) throw new Error('XML 解析失败');
     const items = [];
     doc.querySelectorAll('item').forEach(node => {
-        items.push({
+        items.push(enrichItemLinks({
             title: (node.querySelector('title')?.textContent || '').trim(),
             link: (node.querySelector('link')?.textContent || '').trim(),
             pubDate: (node.querySelector('pubDate')?.textContent
                      || node.querySelector('dc\\:date, date')?.textContent || '').trim(),
             summary: stripHtml(node.querySelector('description')?.textContent
                      || node.querySelector('content\\:encoded')?.textContent || ''),
-        });
+        }));
     });
     if (items.length === 0) {
         doc.querySelectorAll('entry').forEach(node => {
@@ -891,13 +951,13 @@ function parseXML(xmlText) {
                 ? authorNames.slice(0, 4).join(', ') + (authorNames.length > 4 ? ' 等' : '')
                 : '';
             const linkEl = node.querySelector('link[rel="alternate"]') || node.querySelector('link');
-            items.push({
+            items.push(enrichItemLinks({
                 title: (node.querySelector('title')?.textContent || '').replace(/\s+/g, ' ').trim(),
                 link: linkEl?.getAttribute('href') || linkEl?.textContent?.trim() || '',
                 authors: authors,
                 pubDate: (node.querySelector('published, updated')?.textContent || '').trim(),
                 summary: stripHtml(node.querySelector('summary, content')?.textContent || ''),
-            });
+            }));
         });
     }
     return items;
@@ -1143,11 +1203,28 @@ function renderItemList(items, feedKey) {
         );
 
     const html = visible.map(it => {
+        const enriched = enrichItemLinks(it);
         const matched = it._matched.length > 0;
+        const pills = [];
+        if (enriched.arxiv_url) {
+            pills.push(`<a class="paper-pill arxiv" href="${escapeHtml(enriched.arxiv_url)}" target="_blank" rel="noopener">arXiv</a>`);
+        }
+        if (enriched.pdf_url) {
+            const pdfLabel = enriched.pdf_url.includes('arxiv.org') ? 'PDF' : 'Open Access';
+            pills.push(`<a class="paper-pill pdf" href="${escapeHtml(enriched.pdf_url)}" target="_blank" rel="noopener">${pdfLabel}</a>`);
+        }
+        if (enriched.project_url) {
+            const projLabel = enriched.project_url.includes('github.com') ? 'GitHub' : '项目主页';
+            pills.push(`<a class="paper-pill project" href="${escapeHtml(enriched.project_url)}" target="_blank" rel="noopener">${projLabel}</a>`);
+        }
+        if (enriched.link && enriched.link !== enriched.arxiv_url && enriched.link !== enriched.pdf_url) {
+            pills.push(`<a class="paper-pill" href="${escapeHtml(enriched.link)}" target="_blank" rel="noopener">原文</a>`);
+        }
         return `<li class="${matched ? 'matched' : ''}">
-            <a href="${escapeHtml(it.link)}" target="_blank" rel="noopener">${highlightKw(it.title)}</a>
-            <span class="date">${formatDate(it.pubDate)}</span>
-            ${it.authors ? `<div class="date" style="margin-left:0">${escapeHtml(it.authors)}</div>` : ''}
+            <a href="${escapeHtml(enriched.link || enriched.arxiv_url || '#')}" target="_blank" rel="noopener">${highlightKw(enriched.title)}</a>
+            <span class="date">${formatDate(enriched.pubDate)}</span>
+            ${enriched.authors ? `<div class="date" style="margin-left:0">${escapeHtml(enriched.authors)}</div>` : ''}
+            ${pills.length ? `<div class="paper-links">${pills.join('')}</div>` : ''}
         </li>`;
     }).join('');
 
@@ -1281,13 +1358,17 @@ async function fetchOpenAlexPage(sourceId, page = 1) {
         const authors = (w.authorships || [])
             .map(a => a.author && a.author.display_name)
             .filter(Boolean);
-        return {
+        const oaPdf = (w.best_oa_location && w.best_oa_location.pdf_url)
+            || (w.open_access && w.open_access.oa_url)
+            || '';
+        return enrichItemLinks({
             title: w.title || '(无标题)',
             link: w.doi || w.id || '',
+            pdf_url: oaPdf,
             authors: authors.slice(0, 4).join(', ') + (authors.length > 4 ? ' 等' : ''),
             summary: reconstructAbstract(w.abstract_inverted_index),
             pubDate: w.publication_date || '',
-        };
+        });
     });
 }
 
@@ -1474,12 +1555,66 @@ async function loadMoreForFeed(feed) {
     }
 }
 
+async function loadStaticPapersCache() {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 4000);
+    try {
+        const res = await fetch('/assets/data/papers-cache.json?t=' + Date.now(), { signal: ctrl.signal });
+        if (!res.ok) return null;
+        const data = await res.json();
+        if (!data || !data.feeds || !data.generated_at) return null;
+        const ageMs = Date.now() - new Date(data.generated_at).getTime();
+        if (isNaN(ageMs) || ageMs > 12 * 60 * 60 * 1000) return null;
+        return data;
+    } catch (e) {
+        return null;
+    } finally {
+        clearTimeout(timer);
+    }
+}
+
 async function loadAll(forceRefresh = false) {
     const cache = forceRefresh ? {} : loadCache();
     const now = Date.now();
     let done = 0, errs = 0;
     const total = FEEDS.length;
     statusText.textContent = `加载 0 / ${total}…`;
+
+    if (!forceRefresh) {
+        const staticData = await loadStaticPapersCache();
+        if (staticData) {
+            const genTs = new Date(staticData.generated_at).getTime() || now;
+            let okCount = 0;
+            FEEDS.forEach(f => {
+                const entry = staticData.feeds[f.name];
+                if (entry && Array.isArray(entry.items)) {
+                    okCount++;
+                    const state = {
+                        status: entry.ok === false && entry.items.length === 0 ? 'error' : 'ok',
+                        items: entry.items,
+                        fetchedAt: genTs,
+                        cached: false,
+                        page: 1,
+                        offset: entry.items.length,
+                        hasMore: entry.items.length >= 20,
+                    };
+                    FEED_STATES.set(f.name, state);
+                    if (f.type === 'corl') {
+                        cache[`corl_${CORL_DEFAULT_YEAR}`] = { items: entry.items, fetchedAt: genTs };
+                    } else {
+                        cache[f.name] = { items: entry.items, fetchedAt: genTs, page: 1, offset: entry.items.length, hasMore: state.hasMore };
+                    }
+                } else {
+                    FEED_STATES.set(f.name, { status: 'loading', items: [] });
+                }
+            });
+            saveCache(cache);
+            renderBookshelf();
+            if (openFeedName) renderReaderModal();
+            statusText.textContent = `极速加载 · ${okCount} / ${total} 源（静态预抓取）`;
+            return;
+        }
+    }
 
     FEEDS.forEach(f => {
         if (f.type !== 'corl') {
@@ -1516,7 +1651,7 @@ async function loadAll(forceRefresh = false) {
         }
     });
 
-    await Promise.all(tasks);
+    await Promise.allSettled(tasks);
     saveCache(cache);
     statusText.textContent = `完成 · 成功 ${total - errs} / ${total}` + (errs ? ` · 失败 ${errs}` : '');
 }
