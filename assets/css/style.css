@@ -326,8 +326,27 @@ button {
 /* ─────── Main content area ─────── */
 
 .main {
+    position: relative;
     min-width: 0;
     padding: 2.5rem clamp(1.5rem, 4vw, 3rem) 4rem;
+}
+
+.main::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: var(--sidebar-w, 272px);
+    background: url('/assets/img/bamboo-bg.jpg') center center / cover no-repeat;
+    opacity: 0.5;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.main > * {
+    position: relative;
+    z-index: 1;
 }
 
 .content-wrap {
@@ -699,6 +718,7 @@ img, video, iframe { border-radius: var(--radius); margin: 1.25rem 0; }
     }
     .sidebar-backdrop.show { opacity: 1; pointer-events: auto; }
     .main { padding: 1.5rem 1.25rem 3rem; }
+    .main::before { left: 0; }
 }
 
 @media (max-width: 600px) {
