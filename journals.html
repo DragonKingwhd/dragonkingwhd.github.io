@@ -1268,7 +1268,14 @@ function supportsInfinitePagination(feed) {
 
 async function fetchOpenAlexPage(sourceId, page = 1) {
     const apiUrl = `https://api.openalex.org/works?filter=primary_location.source.id:${encodeURIComponent(sourceId)}&sort=publication_date:desc&per-page=25&page=${page}`;
-    const data = await fetchJSONWithProxy(apiUrl);
+    let data;
+    try {
+        const res = await fetchT(apiUrl);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        data = await res.json();
+    } catch (e) {
+        data = await fetchJSONWithProxy(apiUrl);
+    }
     const results = data.results || [];
     return results.map(w => {
         const authors = (w.authorships || [])
