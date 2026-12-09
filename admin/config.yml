@@ -2,8 +2,6 @@ backend:
   name: github
   repo: DragonKingwhd/dragonkingwhd.github.io
   branch: main
-  auth_type: pkce
-  app_id: Ov23liSOpCFDo1ZkZGZD
 
 media_folder: "assets/images/uploads"
 public_folder: "/assets/images/uploads"
