@@ -3,6 +3,18 @@ const ALLOWED_ORIGINS = new Set([
   "https://www.dragonkingai.com",
 ]);
 
+const ALLOWED_RSS_HOSTS = new Set([
+  "www.science.org",
+  "www.nature.com",
+  "journals.sagepub.com",
+  "ieeexplore.ieee.org",
+  "rss.arxiv.org",
+  "export.arxiv.org",
+  "api.openreview.net",
+  "api.openalex.org",
+  "huggingface.co",
+]);
+
 const BLOCKED_UA_RE =
   /curl|wget|python|httpx|aiohttp|scrapy|go-http-client|node-fetch|axios|postman|insomnia|headless|playwright|puppeteer/i;
 
@@ -432,6 +444,79 @@ async function handleLogs(request, env) {
   return jsonResponse({ logs: results || [] }, 200, origin);
 }
 
+function getAllowedRssOrigin(request) {
+  const origin = request.headers.get("Origin");
+  if (origin && ALLOWED_ORIGINS.has(origin)) {
+    return origin;
+  }
+  const referer = request.headers.get("Referer");
+  if (referer) {
+    try {
+      const refOrigin = new URL(referer).origin;
+      if (ALLOWED_ORIGINS.has(refOrigin)) {
+        return refOrigin;
+      }
+    } catch {
+      return null;
+    }
+  }
+  return null;
+}
+
+async function handleRssProxy(request) {
+  const effectiveOrigin = getAllowedRssOrigin(request);
+  if (!effectiveOrigin) {
+    return jsonResponse({ error: "Forbidden origin" }, 403, request.headers.get("Origin"));
+  }
+
+  const reqUrl = new URL(request.url);
+  const rawTarget = (reqUrl.searchParams.get("url") || "").trim();
+  if (!rawTarget) {
+    return jsonResponse({ error: "Missing url parameter" }, 400, effectiveOrigin);
+  }
+
+  let targetUrl;
+  try {
+    targetUrl = new URL(rawTarget);
+  } catch {
+    return jsonResponse({ error: "Invalid url parameter" }, 400, effectiveOrigin);
+  }
+
+  if (targetUrl.protocol !== "https:" && targetUrl.protocol !== "http:") {
+    return jsonResponse({ error: "Unsupported URL protocol" }, 400, effectiveOrigin);
+  }
+
+  if (!ALLOWED_RSS_HOSTS.has(targetUrl.hostname.toLowerCase())) {
+    return jsonResponse({ error: "Forbidden upstream host" }, 403, effectiveOrigin);
+  }
+
+  let upstreamResp;
+  try {
+    upstreamResp = await fetch(targetUrl.toString(), {
+      headers: {
+        "User-Agent":
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        Accept:
+          "application/rss+xml, application/atom+xml, application/xml, application/json, */*",
+      },
+      cf: { cacheTtl: 600, cacheEverything: true },
+    });
+  } catch {
+    return jsonResponse({ error: "Failed to fetch upstream feed" }, 502, effectiveOrigin);
+  }
+
+  const contentType =
+    upstreamResp.headers.get("Content-Type") || "application/xml; charset=utf-8";
+  return new Response(upstreamResp.body, {
+    status: upstreamResp.status,
+    headers: {
+      "Content-Type": contentType,
+      "Cache-Control": "public, max-age=300",
+      ...corsHeaders(effectiveOrigin),
+    },
+  });
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -454,6 +539,10 @@ export default {
 
     if (url.pathname === "/api/logs" && request.method === "GET") {
       return handleLogs(request, env);
+    }
+
+    if (url.pathname === "/api/rss" && request.method === "GET") {
+      return handleRssProxy(request);
     }
 
     return jsonResponse({ error: "Not found" }, 404, origin);

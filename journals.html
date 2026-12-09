@@ -533,6 +533,32 @@ permalink: /journals/
     background: var(--accent-soft, #fff7ed);
     border-radius: var(--radius-sm, 4px);
 }
+.reader-load-more-wrap {
+    margin-top: 1.15rem;
+    padding-top: 0.9rem;
+    border-top: 1px dashed var(--border, #e7e5e4);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+.load-more-btn {
+    padding: 0.48rem 1.05rem;
+    border-radius: var(--radius, 6px);
+    border: 1px solid var(--accent, #c2410c);
+    background: var(--accent, #c2410c);
+    color: #ffffff;
+    font-size: 0.86rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+.load-more-btn:hover:not(:disabled) {
+    background: var(--accent-hover, #9a3412);
+}
+.load-more-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
 .feed-empty, .feed-loading {
     color: var(--text-mute, #a3a3a3);
     font-size: 0.92rem;
@@ -620,22 +646,24 @@ permalink: /journals/
 // ============== 配置 ==============
 const FEEDS = [
 {% for feed in site.data.feeds %}
-    { name: {{ feed.name | jsonify }}, url: {{ feed.url | default: "" | jsonify }}, category: {{ feed.category | default: "其他" | jsonify }}, type: {{ feed.type | default: "rss" | jsonify }} },
+    { name: {{ feed.name | jsonify }}, url: {{ feed.url | default: "" | jsonify }}, category: {{ feed.category | default: "其他" | jsonify }}, type: {{ feed.type | default: "rss" | jsonify }}, source_id: {{ feed.source_id | default: "" | jsonify }}, query: {{ feed.query | default: "" | jsonify }} },
 {% endfor %}
 ];
 
-const DEFAULT_LIMIT = 15;
+const DEFAULT_LIMIT = 25;
 const EXPANDED = new Set();
 const CACHE_TTL_MS = 6 * 60 * 60 * 1000;
 const CORL_TTL_MS  = 24 * 60 * 60 * 1000;
-const FETCH_TIMEOUT_MS = 9000;
-const CACHE_KEY = 'journals_cache_v2';
+const FETCH_TIMEOUT_MS = 10000;
+const CACHE_KEY = 'journals_cache_v3';
+const WORKER_RSS_PROXY = {{ site.ai_assistant.endpoint | default: "" | jsonify }}.replace(/\/+$/, '');
 
 const PROXIES = [
-    (url) => `https://corsproxy.io/?url=${encodeURIComponent(url)}`,
-    (url) => `https://api.codetabs.com/v1/proxy/?quest=${encodeURIComponent(url)}`,
-    (url) => `https://api.allorigins.win/get?url=${encodeURIComponent(url)}`,
-    (url) => `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(url)}`,
+    ...(WORKER_RSS_PROXY ? [{ type: 'raw', build: (url) => `${WORKER_RSS_PROXY}/api/rss?url=${encodeURIComponent(url)}` }] : []),
+    { type: 'raw', build: (url) => `https://corsproxy.io/?url=${encodeURIComponent(url)}` },
+    { type: 'raw', build: (url) => `https://api.codetabs.com/v1/proxy/?quest=${encodeURIComponent(url)}` },
+    { type: 'allorigins', build: (url) => `https://api.allorigins.win/get?url=${encodeURIComponent(url)}` },
+    { type: 'rss2json', build: (url) => `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(url)}` },
 ];
 
 // 11 本期刊/会议的专属封面设计（渐变 + SVG 插画）
@@ -756,6 +784,67 @@ function getCoverDesign(name) {
             </svg>`
         };
     }
+    if (n.includes('vla')) {
+        return {
+            bg: 'linear-gradient(155deg, #6b21a8 0%, #9333ea 52%, #1e1b4b 100%)',
+            kicker: 'TOPIC · EMBODIED VLA',
+            svg: `<svg viewBox="0 0 180 240" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <circle cx="90" cy="155" r="38" stroke="rgba(233,213,255,0.45)" stroke-width="2" fill="none"/>
+                <path d="M55 170 L90 130 L125 170" stroke="rgba(255,255,255,0.5)" stroke-width="2.5" fill="none"/>
+                <circle cx="90" cy="130" r="5" fill="#e9d5ff"/>
+            </svg>`
+        };
+    }
+    if (n.includes('wam') || n.includes('世界模型')) {
+        return {
+            bg: 'linear-gradient(155deg, #0f172a 0%, #312e81 55%, #065f46 100%)',
+            kicker: 'TOPIC · WORLD ACTION MODEL',
+            svg: `<svg viewBox="0 0 180 240" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <circle cx="90" cy="158" r="36" stroke="rgba(167,243,208,0.45)" stroke-width="1.8" fill="none"/>
+                <ellipse cx="90" cy="158" rx="36" ry="14" stroke="rgba(167,243,208,0.35)" stroke-width="1.4" fill="none"/>
+                <ellipse cx="90" cy="158" rx="14" ry="36" stroke="rgba(167,243,208,0.35)" stroke-width="1.4" fill="none"/>
+            </svg>`
+        };
+    }
+    if (n.includes('vlm') || n.includes('多模态')) {
+        return {
+            bg: 'linear-gradient(155deg, #831843 0%, #be185d 55%, #3b0764 100%)',
+            kicker: 'TOPIC · VISION-LANGUAGE',
+            svg: `<svg viewBox="0 0 180 240" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <rect x="42" y="132" width="52" height="52" rx="6" stroke="rgba(251,207,232,0.45)" stroke-width="2" fill="none"/>
+                <circle cx="114" cy="158" r="26" stroke="rgba(255,255,255,0.45)" stroke-width="2" fill="none"/>
+            </svg>`
+        };
+    }
+    if (n.includes('sim2real') || n.includes('强化学习')) {
+        return {
+            bg: 'linear-gradient(155deg, #065f46 0%, #0d9488 55%, #134e4a 100%)',
+            kicker: 'TOPIC · RL & SIM2REAL',
+            svg: `<svg viewBox="0 0 180 240" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <path d="M45 160 C45 128, 135 128, 135 160 C135 192, 45 192, 45 160 Z" stroke="rgba(153,246,228,0.48)" stroke-width="2.2" fill="none" stroke-dasharray="6 4"/>
+                <circle cx="90" cy="160" r="6" fill="rgba(255,255,255,0.65)"/>
+            </svg>`
+        };
+    }
+    if (n.includes('llm') || n.includes('大模型前沿')) {
+        return {
+            bg: 'linear-gradient(155deg, #1e293b 0%, #9a3412 58%, #451a03 100%)',
+            kicker: 'FRONTIER · LLM & REASONING',
+            svg: `<svg viewBox="0 0 180 240" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <path d="M35 140 H145 M35 160 H125 M35 180 H138" stroke="rgba(254,215,170,0.45)" stroke-width="3" stroke-linecap="round"/>
+            </svg>`
+        };
+    }
+    if (n.includes('edge') || n.includes('端到端小模型')) {
+        return {
+            bg: 'linear-gradient(155deg, #0c4a6e 0%, #0284c7 55%, #082f49 100%)',
+            kicker: 'FRONTIER · EDGE & SLM',
+            svg: `<svg viewBox="0 0 180 240" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <rect x="64" y="132" width="52" height="52" rx="6" stroke="rgba(186,230,253,0.5)" stroke-width="2" fill="none"/>
+                <path d="M76 124 V132 M104 124 V132 M76 184 V192 M104 184 V192 M56 148 H64 M56 168 H64 M116 148 H124 M116 168 H124" stroke="rgba(186,230,253,0.55)" stroke-width="2"/>
+            </svg>`
+        };
+    }
     return {
         bg: 'linear-gradient(155deg, #0f172a 0%, #0369a1 60%, #082f49 100%)',
         kicker: 'ARXIV · SYSTEMS & CONTROL',
@@ -796,10 +885,17 @@ function parseXML(xmlText) {
     });
     if (items.length === 0) {
         doc.querySelectorAll('entry').forEach(node => {
+            const authorNames = Array.from(node.querySelectorAll('author > name'))
+                .map(a => a.textContent.trim()).filter(Boolean);
+            const authors = authorNames.length
+                ? authorNames.slice(0, 4).join(', ') + (authorNames.length > 4 ? ' 等' : '')
+                : '';
+            const linkEl = node.querySelector('link[rel="alternate"]') || node.querySelector('link');
             items.push({
-                title: (node.querySelector('title')?.textContent || '').trim(),
-                link: node.querySelector('link')?.getAttribute('href') || '',
-                pubDate: (node.querySelector('updated, published')?.textContent || '').trim(),
+                title: (node.querySelector('title')?.textContent || '').replace(/\s+/g, ' ').trim(),
+                link: linkEl?.getAttribute('href') || linkEl?.textContent?.trim() || '',
+                authors: authors,
+                pubDate: (node.querySelector('published, updated')?.textContent || '').trim(),
                 summary: stripHtml(node.querySelector('summary, content')?.textContent || ''),
             });
         });
@@ -817,14 +913,17 @@ async function fetchDirect(url) {
     if (!res.ok) throw new Error('HTTP ' + res.status);
     return parseXML(await res.text());
 }
-async function fetchViaProxy(url, idx) {
-    const res = await fetchT(PROXIES[idx](url));
+async function fetchViaProxy(url, proxy, asJson = false) {
+    const res = await fetchT(proxy.build(url));
     if (!res.ok) throw new Error('HTTP ' + res.status);
-    if (idx === 0 || idx === 1) return parseXML(await res.text());
-    if (idx === 2) {
-        const data = await res.json();
-        return parseXML(data.contents);
+    if (proxy.type === 'raw') {
+        return asJson ? res.json() : parseXML(await res.text());
     }
+    if (proxy.type === 'allorigins') {
+        const data = await res.json();
+        return asJson ? JSON.parse(data.contents) : parseXML(data.contents);
+    }
+    if (asJson) throw new Error('rss2json does not support JSON');
     const data = await res.json();
     if (data.status !== 'ok') throw new Error(data.message || 'rss2json failed');
     return (data.items || []).map(it => ({
@@ -833,14 +932,40 @@ async function fetchViaProxy(url, idx) {
     }));
 }
 async function fetchFeed(feed) {
-    if (feed.url.includes('arxiv.org')) {
-        try { return await fetchDirect(feed.url); } catch(e) {}
-    }
     let lastErr;
-    for (let i = 0; i < PROXIES.length; i++) {
-        try { return await fetchViaProxy(feed.url, i); }
+    for (const proxy of PROXIES) {
+        try { return await fetchViaProxy(feed.url, proxy, false); }
         catch(e) { lastErr = e; }
     }
+    if (feed.url.includes('arxiv.org')) {
+        try { return await fetchDirect(feed.url); } catch(e) { lastErr = e; }
+    }
+    throw lastErr || new Error('全部代理失败');
+}
+async function fetchJSONWithProxy(url) {
+    let lastErr;
+    for (const proxy of PROXIES) {
+        if (proxy.type === 'rss2json') continue;
+        try { return await fetchViaProxy(url, proxy, true); }
+        catch(e) { lastErr = e; }
+    }
+    try {
+        const r = await fetchT(url);
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+    } catch (e) {
+        lastErr = e;
+    }
+    throw lastErr || new Error('全部代理失败');
+}
+async function fetchXMLWithProxy(url) {
+    let lastErr;
+    for (const proxy of PROXIES) {
+        if (proxy.type === 'rss2json') continue;
+        try { return await fetchViaProxy(url, proxy, false); }
+        catch(e) { lastErr = e; }
+    }
+    try { return await fetchDirect(url); } catch(e) { lastErr = e; }
     throw lastErr || new Error('全部代理失败');
 }
 
@@ -883,10 +1008,9 @@ function formatDate(s) {
 // ============== 关键词 ==============
 const KW_STORAGE = 'journals_keywords_v1';
 const KW_PRESET = [
-    'legged robot','quadruped','humanoid','parkour','locomotion',
-    'reinforcement learning','sim-to-real','sim2real','isaac lab','isaac gym',
-    'PPO','depth perception','perceptive locomotion','foothold','terrain',
-    'biped','BLDC','domain randomization','distillation','imitation learning','world model'
+    'VLA', 'VLM', 'World Model', 'WAM',
+    'Reinforcement Learning', 'Sim2Real', 'Diffusion Policy', 'Flow Matching',
+    'End-to-End', 'Small Language Model', 'LLM', 'Humanoid'
 ];
 let KEYWORDS = [];
 try { KEYWORDS = JSON.parse(localStorage.getItem(KW_STORAGE) || '[]'); } catch(e){}
@@ -954,12 +1078,8 @@ function sortItems(items) {
         _matched: matchKeywords(it),
         _ts: it.pubDate ? new Date(it.pubDate).getTime() || 0 : 0,
     }));
-    withMeta.sort((a, b) => {
-        const am = a._matched.length > 0 ? 1 : 0;
-        const bm = b._matched.length > 0 ? 1 : 0;
-        if (am !== bm) return bm - am;
-        return b._ts - a._ts;
-    });
+    // 严格按时间从新到旧排序（最新论文始终在最前面）
+    withMeta.sort((a, b) => b._ts - a._ts);
     return withMeta;
 }
 
@@ -1084,7 +1204,20 @@ function renderReaderModal() {
         listHtml = renderItemList(st.items || [], key);
     }
 
-    readerBody.innerHTML = yearHtml + listHtml;
+    let loadMoreHtml = '';
+    if (st.status === 'ok' && supportsInfinitePagination(feed)) {
+        const disabled = st.loadingMore || st.hasMore === false;
+        const label = st.loadingMore
+            ? '正在加载更多论文…'
+            : (st.hasMore === false ? '已加载全部可用论文' : '加载更多论文 (无限书库)');
+        loadMoreHtml = `
+            <div class="reader-load-more-wrap">
+                <button type="button" class="load-more-btn" id="reader-load-more-btn" ${disabled ? 'disabled' : ''}>${label}</button>
+                <span style="font-size:0.78rem;color:var(--text-mute);font-family:var(--font-mono);">已载入 ${(st.items || []).length} 篇 · 严格按时间从新到旧排列</span>
+            </div>`;
+    }
+
+    readerBody.innerHTML = yearHtml + listHtml + loadMoreHtml;
     if (feed.type === 'corl') {
         readerBody.querySelectorAll('.year-chip:not(.disabled)').forEach(chip => {
             chip.addEventListener('click', () => {
@@ -1114,16 +1247,55 @@ const CORL_API = (year) => {
     return `https://${base}/notes?content.venueid=robot-learning.org/CoRL/${year}/Conference&limit=1000&offset=0`;
 };
 async function fetchOpenReviewJSON(apiUrl) {
-    const attempts = [
-        async () => { const r = await fetchT(`https://corsproxy.io/?url=${encodeURIComponent(apiUrl)}`); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); },
-        async () => { const r = await fetchT(`https://api.codetabs.com/v1/proxy/?quest=${encodeURIComponent(apiUrl)}`); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); },
-        async () => { const r = await fetchT(`https://api.allorigins.win/get?url=${encodeURIComponent(apiUrl)}`); if (!r.ok) throw new Error('HTTP ' + r.status); return JSON.parse((await r.json()).contents); },
-    ];
-    let lastErr;
-    for (const attempt of attempts) {
-        try { return await attempt(); } catch (e) { lastErr = e; }
+    return fetchJSONWithProxy(apiUrl);
+}
+
+function reconstructAbstract(inv) {
+    if (!inv || typeof inv !== 'object') return '';
+    const words = [];
+    for (const [word, positions] of Object.entries(inv)) {
+        if (!Array.isArray(positions)) continue;
+        for (const pos of positions) words[pos] = word;
     }
-    throw lastErr || new Error('全部代理失败');
+    return words.filter(Boolean).join(' ');
+}
+
+function supportsInfinitePagination(feed) {
+    return feed.type === 'openalex'
+        || feed.type === 'arxiv_topic'
+        || (feed.url && feed.url.includes('rss.arxiv.org/rss/'));
+}
+
+async function fetchOpenAlexPage(sourceId, page = 1) {
+    const apiUrl = `https://api.openalex.org/works?filter=primary_location.source.id:${encodeURIComponent(sourceId)}&sort=publication_date:desc&per-page=25&page=${page}`;
+    const data = await fetchJSONWithProxy(apiUrl);
+    const results = data.results || [];
+    return results.map(w => {
+        const authors = (w.authorships || [])
+            .map(a => a.author && a.author.display_name)
+            .filter(Boolean);
+        return {
+            title: w.title || '(无标题)',
+            link: w.doi || w.id || '',
+            authors: authors.slice(0, 4).join(', ') + (authors.length > 4 ? ' 等' : ''),
+            summary: reconstructAbstract(w.abstract_inverted_index),
+            pubDate: w.publication_date || '',
+        };
+    });
+}
+
+async function fetchArxivApiPage(query, start = 0) {
+    const apiUrl = `https://export.arxiv.org/api/query?search_query=${encodeURIComponent(query)}&sortBy=submittedDate&sortOrder=descending&start=${start}&max_results=25`;
+    return fetchXMLWithProxy(apiUrl);
+}
+
+function getArxivQueryForFeed(feed) {
+    if (feed.type === 'arxiv_topic') return feed.query;
+    if (feed.url && feed.url.includes('rss.arxiv.org/rss/')) {
+        const cat = feed.url.split('/rss/')[1].trim();
+        return `cat:${cat}`;
+    }
+    return '';
 }
 async function fetchCorlYear(year) {
     const data = await fetchOpenReviewJSON(CORL_API(year));
@@ -1182,31 +1354,116 @@ async function loadCorlYear(feed, year, force) {
     }
 }
 
-async function loadOneRss(feed, forceRefresh, cache) {
-    const c = cache[feed.url];
+async function loadOneFeed(feed, forceRefresh, cache) {
+    const cacheKey = feed.name;
+    const c = cache[cacheKey];
     const now = Date.now();
     if (c && !forceRefresh && (now - c.fetchedAt) < CACHE_TTL_MS) {
-        FEED_STATES.set(feed.name, { status: 'ok', items: c.items, fetchedAt: c.fetchedAt, cached: false });
+        FEED_STATES.set(feed.name, {
+            status: 'ok',
+            items: c.items,
+            fetchedAt: c.fetchedAt,
+            cached: false,
+            page: c.page || 1,
+            offset: c.offset || c.items.length,
+            hasMore: c.hasMore !== false,
+        });
         renderBookshelf();
         if (openFeedName === feed.name) renderReaderModal();
         return true;
     }
     try {
-        const items = await fetchFeed(feed);
-        cache[feed.url] = { items, fetchedAt: Date.now() };
-        FEED_STATES.set(feed.name, { status: 'ok', items, fetchedAt: cache[feed.url].fetchedAt, cached: false });
+        let items = [];
+        if (feed.type === 'openalex') {
+            items = await fetchOpenAlexPage(feed.source_id, 1);
+        } else if (feed.type === 'arxiv_topic') {
+            items = await fetchArxivApiPage(feed.query, 0);
+        } else {
+            items = await fetchFeed(feed);
+        }
+        const entry = {
+            items,
+            fetchedAt: Date.now(),
+            page: 1,
+            offset: items.length,
+            hasMore: items.length >= 20,
+        };
+        cache[cacheKey] = entry;
+        FEED_STATES.set(feed.name, { status: 'ok', ...entry, cached: false });
         renderBookshelf();
         if (openFeedName === feed.name) renderReaderModal();
         return true;
     } catch (e) {
         if (c) {
-            FEED_STATES.set(feed.name, { status: 'ok', items: c.items, fetchedAt: c.fetchedAt, cached: true, error: e.message });
+            FEED_STATES.set(feed.name, {
+                status: 'ok',
+                items: c.items,
+                fetchedAt: c.fetchedAt,
+                cached: true,
+                page: c.page || 1,
+                offset: c.offset || c.items.length,
+                hasMore: c.hasMore !== false,
+                error: e.message,
+            });
         } else {
             FEED_STATES.set(feed.name, { status: 'error', items: [], error: e.message });
         }
         renderBookshelf();
         if (openFeedName === feed.name) renderReaderModal();
         return false;
+    }
+}
+
+async function loadMoreForFeed(feed) {
+    const st = FEED_STATES.get(feed.name);
+    if (!st || st.loadingMore || st.hasMore === false) return;
+    st.loadingMore = true;
+    if (openFeedName === feed.name) renderReaderModal();
+
+    try {
+        let nextItems = [];
+        let nextPage = (st.page || 1) + 1;
+        let nextOffset = st.offset || (st.items ? st.items.length : 0);
+
+        if (feed.type === 'openalex') {
+            nextItems = await fetchOpenAlexPage(feed.source_id, nextPage);
+        } else {
+            const q = getArxivQueryForFeed(feed);
+            nextItems = await fetchArxivApiPage(q, nextOffset);
+            nextOffset += nextItems.length;
+        }
+
+        const existing = st.items || [];
+        const seen = new Set(existing.map(it => (it.link || it.title || '').toLowerCase()));
+        const uniqueNew = nextItems.filter(it => {
+            const key = (it.link || it.title || '').toLowerCase();
+            if (!key || seen.has(key)) return false;
+            seen.add(key);
+            return true;
+        });
+
+        st.items = existing.concat(uniqueNew);
+        st.page = nextPage;
+        st.offset = nextOffset;
+        st.hasMore = nextItems.length >= 25;
+        st.fetchedAt = Date.now();
+        EXPANDED.add(feed.name);
+
+        const cache = loadCache();
+        cache[feed.name] = {
+            items: st.items,
+            fetchedAt: st.fetchedAt,
+            page: st.page,
+            offset: st.offset,
+            hasMore: st.hasMore,
+        };
+        saveCache(cache);
+    } catch (e) {
+        st.error = e.message;
+    } finally {
+        st.loadingMore = false;
+        renderBookshelf();
+        if (openFeedName === feed.name) renderReaderModal();
     }
 }
 
@@ -1219,10 +1476,18 @@ async function loadAll(forceRefresh = false) {
 
     FEEDS.forEach(f => {
         if (f.type !== 'corl') {
-            const c = cache[f.url];
+            const c = cache[f.name];
             if (c) {
                 const stale = (now - c.fetchedAt) >= CACHE_TTL_MS;
-                FEED_STATES.set(f.name, { status: 'ok', items: c.items, fetchedAt: c.fetchedAt, cached: stale });
+                FEED_STATES.set(f.name, {
+                    status: 'ok',
+                    items: c.items,
+                    fetchedAt: c.fetchedAt,
+                    cached: stale,
+                    page: c.page || 1,
+                    offset: c.offset || c.items.length,
+                    hasMore: c.hasMore !== false,
+                });
             } else {
                 FEED_STATES.set(f.name, { status: 'loading', items: [] });
             }
@@ -1234,7 +1499,7 @@ async function loadAll(forceRefresh = false) {
         try {
             const ok = f.type === 'corl'
                 ? await loadCorlYear(f, activeCorlYear, forceRefresh)
-                : await loadOneRss(f, forceRefresh, cache);
+                : await loadOneFeed(f, forceRefresh, cache);
             if (ok === false) errs++;
         } catch(e) {
             errs++;
@@ -1320,11 +1585,17 @@ readerRefreshBtn.addEventListener('click', async () => {
         const cache = loadCache();
         FEED_STATES.set(feed.name, { status: 'loading', items: [] });
         renderReaderModal();
-        await loadOneRss(feed, true, cache);
+        await loadOneFeed(feed, true, cache);
         saveCache(cache);
     }
 });
 readerBody.addEventListener('click', (e) => {
+    const moreBtn = e.target.closest('#reader-load-more-btn');
+    if (moreBtn && openFeedName) {
+        const feed = FEEDS.find(f => f.name === openFeedName);
+        if (feed) loadMoreForFeed(feed);
+        return;
+    }
     const t = e.target.closest('.expand-toggle');
     if (!t) return;
     const key = t.dataset.feed;

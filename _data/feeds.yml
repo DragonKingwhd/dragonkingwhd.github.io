@@ -1,5 +1,5 @@
 # 期刊订阅源配置
-# 添加新订阅：在下面追加一个条目即可（name / url / category 可选）
+# 添加新订阅：在下面追加一个条目即可（name / url / category / type 可选）
 # category 用于分组显示
 
 - name: "Science Robotics"
@@ -11,11 +11,15 @@
   category: "顶刊"
 
 - name: "IEEE T-RO (Trans. Robotics)"
-  url: "https://ieeexplore.ieee.org/rss/TOC7083369.XML"
+  type: "openalex"
+  source_id: "S144620930"
+  url: "https://openalex.org/sources/S144620930"
   category: "IEEE"
 
 - name: "IEEE RA-L (Robotics Automation Letters)"
-  url: "https://ieeexplore.ieee.org/rss/TOC8860.XML"
+  type: "openalex"
+  source_id: "S4210169774"
+  url: "https://openalex.org/sources/S4210169774"
   category: "IEEE"
 
 - name: "IJRR (Int. J. Robotics Research)"
@@ -45,3 +49,39 @@
 - name: "arXiv 系统与控制 (cs.SY)"
   url: "https://rss.arxiv.org/rss/cs.SY"
   category: "arXiv"
+
+- name: "VLA 具身大模型"
+  type: "arxiv_topic"
+  query: '(all:"vision-language-action" OR all:"VLA") AND (cat:cs.RO OR cat:cs.AI OR cat:cs.LG)'
+  url: "https://arxiv.org/list/cs.RO/recent"
+  category: "专题"
+
+- name: "世界模型 WAM"
+  type: "arxiv_topic"
+  query: '(all:"world model" OR all:"world action model") AND (cat:cs.RO OR cat:cs.LG OR cat:cs.CV)'
+  url: "https://arxiv.org/list/cs.RO/recent"
+  category: "专题"
+
+- name: "VLM 多模态视觉"
+  type: "arxiv_topic"
+  query: '(all:"vision-language model" OR all:"VLM") AND (cat:cs.CV OR cat:cs.CL)'
+  url: "https://arxiv.org/list/cs.CV/recent"
+  category: "专题"
+
+- name: "强化学习与 Sim2Real"
+  type: "arxiv_topic"
+  query: '(all:"reinforcement learning" OR all:"sim-to-real" OR all:"sim2real") AND (cat:cs.RO OR cat:cs.LG)'
+  url: "https://arxiv.org/list/cs.RO/recent"
+  category: "专题"
+
+- name: "大模型前沿 (LLM)"
+  type: "arxiv_topic"
+  query: '(all:"large language model" OR all:"reasoning") AND (cat:cs.CL OR cat:cs.AI)'
+  url: "https://arxiv.org/list/cs.CL/recent"
+  category: "大模型"
+
+- name: "端到端小模型 (Edge)"
+  type: "arxiv_topic"
+  query: '(all:"small language model" OR all:"end-to-end" OR all:"distillation") AND (cat:cs.LG OR cat:cs.RO OR cat:cs.CV)'
+  url: "https://arxiv.org/list/cs.LG/recent"
+  category: "大模型"
