@@ -14,3 +14,18 @@ CREATE INDEX IF NOT EXISTS idx_chat_logs_ip_created_at
 
 CREATE INDEX IF NOT EXISTS idx_chat_logs_created_at_desc
   ON chat_logs (created_at DESC);
+
+CREATE TABLE IF NOT EXISTS visit_logs (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  ip TEXT NOT NULL,
+  country TEXT DEFAULT '',
+  city TEXT DEFAULT '',
+  page_url TEXT DEFAULT '',
+  page_title TEXT DEFAULT '',
+  notified INTEGER DEFAULT 0,
+  created_at TEXT NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS idx_visit_logs_ip_time
+  ON visit_logs (ip, created_at);
+

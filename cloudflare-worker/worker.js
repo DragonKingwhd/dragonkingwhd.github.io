@@ -55,21 +55,72 @@ function timingSafeEqual(a, b) {
   return diff === 0;
 }
 
-async function handleChat(request, env) {
+function escapeHtml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function formatBeijingTime(date) {
+  const bj = new Date(date.getTime() + 8 * 60 * 60 * 1000);
+  return `${bj.toISOString().slice(0, 19).replace("T", " ")} (北京时间)`;
+}
+
+async function sendResendEmail(env, subject, html) {
+  if (!env.RESEND_API_KEY) {
+    return;
+  }
+  const toEmail = env.NOTIFY_EMAIL || "dragonkingwhd@gmail.com";
+  try {
+    await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${env.RESEND_API_KEY}`,
+      },
+      body: JSON.stringify({
+        from: "Dragonking Blog <onboarding@resend.dev>",
+        to: [toEmail],
+        subject,
+        html,
+      }),
+    });
+  } catch {
+    // Never fail user-facing requests if email delivery encounters an error.
+  }
+}
+
+function validateWebClient(request) {
   const origin = request.headers.get("Origin");
   if (!origin || !ALLOWED_ORIGINS.has(origin)) {
-    return jsonResponse({ error: "Forbidden origin" }, 403, origin);
+    return { ok: false, response: jsonResponse({ error: "Forbidden origin" }, 403, origin) };
   }
 
   const ua = request.headers.get("User-Agent") || "";
   if (!ua || BLOCKED_UA_RE.test(ua)) {
-    return jsonResponse({ error: "Forbidden client" }, 403, origin);
+    return { ok: false, response: jsonResponse({ error: "Forbidden client" }, 403, origin) };
   }
 
   const blogClient = request.headers.get("X-Blog-Client");
   if (blogClient !== "dragonkingai-web") {
-    return jsonResponse({ error: "Missing or invalid client header" }, 403, origin);
+    return {
+      ok: false,
+      response: jsonResponse({ error: "Missing or invalid client header" }, 403, origin),
+    };
   }
+
+  return { ok: true, origin };
+}
+
+async function handleChat(request, env, ctx) {
+  const clientCheck = validateWebClient(request);
+  if (!clientCheck.ok) {
+    return clientCheck.response;
+  }
+  const { origin } = clientCheck;
 
   let body;
   try {
@@ -254,7 +305,90 @@ async function handleChat(request, env) {
     .bind(ip, country, pageUrl, pageTitle, question, answer, nowIso)
     .run();
 
+  const chatSubject = `[AI 助读提问] ${pageTitle || pageUrl || "Dragonking Blog"}`;
+  const chatHtml = `
+    <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; line-height: 1.6; color: #1f2328;">
+      <h3 style="margin: 0 0 12px;">有读者在 AI 助读发起了新提问</h3>
+      <p style="margin: 4px 0;"><strong>页面：</strong>${escapeHtml(pageTitle || "未命名页面")} (<code>${escapeHtml(pageUrl || "/")}</code>)</p>
+      <p style="margin: 4px 0;"><strong>访客：</strong>${escapeHtml(ip)}${country ? ` · ${escapeHtml(country)}` : ""}</p>
+      <p style="margin: 4px 0;"><strong>时间：</strong>${escapeHtml(formatBeijingTime(now))}</p>
+      <hr style="border: none; border-top: 1px solid #e5e7eb; margin: 12px 0;" />
+      <p style="margin: 6px 0;"><strong>问题：</strong></p>
+      <pre style="white-space: pre-wrap; background: #f6f8fa; padding: 10px 12px; border-radius: 6px;">${escapeHtml(question)}</pre>
+      <p style="margin: 10px 0 6px;"><strong>AI 回答：</strong></p>
+      <pre style="white-space: pre-wrap; background: #f6f8fa; padding: 10px 12px; border-radius: 6px;">${escapeHtml(answer)}</pre>
+    </div>
+  `;
+  ctx.waitUntil(sendResendEmail(env, chatSubject, chatHtml));
+
   return jsonResponse({ answer }, 200, origin);
+}
+
+async function handleVisit(request, env, ctx) {
+  const clientCheck = validateWebClient(request);
+  if (!clientCheck.ok) {
+    return clientCheck.response;
+  }
+  const { origin } = clientCheck;
+
+  let body = {};
+  try {
+    const parsed = await request.json();
+    if (parsed && typeof parsed === "object") {
+      body = parsed;
+    }
+  } catch {
+    return jsonResponse({ error: "Invalid JSON body" }, 400, origin);
+  }
+
+  const pageUrl =
+    typeof body.page_url === "string" ? body.page_url.trim().slice(0, 500) : "";
+  const pageTitle =
+    typeof body.page_title === "string" ? body.page_title.trim().slice(0, 300) : "";
+
+  if (pageUrl.startsWith("/admin") || pageUrl.startsWith("/ai-logs")) {
+    return jsonResponse({ ok: true, notified: false }, 200, origin);
+  }
+
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  const country = request.cf?.country || "";
+  const city = request.cf?.city || "";
+  const now = new Date();
+  const nowIso = now.toISOString();
+  const oneDayAgoIso = new Date(now.getTime() - 24 * 60 * 60 * 1000).toISOString();
+
+  const recentNotified = await env.DB.prepare(
+    "SELECT id FROM visit_logs WHERE ip = ? AND notified = 1 AND created_at >= ? LIMIT 1"
+  )
+    .bind(ip, oneDayAgoIso)
+    .first();
+
+  const notified = recentNotified ? 0 : 1;
+
+  await env.DB.prepare(
+    `INSERT INTO visit_logs (ip, country, city, page_url, page_title, notified, created_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?)`
+  )
+    .bind(ip, country, city, pageUrl, pageTitle, notified, nowIso)
+    .run();
+
+  if (notified === 1) {
+    const locationText = [country, city].filter(Boolean).join(" / ") || "未知地区";
+    const visitSubject = `[新访客] ${pageTitle || pageUrl || "dragonkingai.com"} (${locationText})`;
+    const visitHtml = `
+      <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; line-height: 1.6; color: #1f2328;">
+        <h3 style="margin: 0 0 12px;">博客有新访客到达</h3>
+        <p style="margin: 4px 0;"><strong>页面标题：</strong>${escapeHtml(pageTitle || "未命名页面")}</p>
+        <p style="margin: 4px 0;"><strong>访问路径：</strong><code>${escapeHtml(pageUrl || "/")}</code></p>
+        <p style="margin: 4px 0;"><strong>访客 IP：</strong>${escapeHtml(ip)}</p>
+        <p style="margin: 4px 0;"><strong>地区：</strong>${escapeHtml(locationText)}</p>
+        <p style="margin: 4px 0;"><strong>时间：</strong>${escapeHtml(formatBeijingTime(now))}</p>
+      </div>
+    `;
+    ctx.waitUntil(sendResendEmail(env, visitSubject, visitHtml));
+  }
+
+  return jsonResponse({ ok: true, notified: notified === 1 }, 200, origin);
 }
 
 async function handleLogs(request, env) {
@@ -299,7 +433,7 @@ async function handleLogs(request, env) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const origin = request.headers.get("Origin");
 
@@ -311,7 +445,11 @@ export default {
     }
 
     if (url.pathname === "/api/chat" && request.method === "POST") {
-      return handleChat(request, env);
+      return handleChat(request, env, ctx);
+    }
+
+    if (url.pathname === "/api/visit" && request.method === "POST") {
+      return handleVisit(request, env, ctx);
     }
 
     if (url.pathname === "/api/logs" && request.method === "GET") {

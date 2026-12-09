@@ -421,5 +421,28 @@
     e.preventDefault();
     submitQuestion(input.value);
   });
+
+  // 轻量访客通知（每会话仅上报一次，跳过自动化浏览器与后台页面）
+  (function reportVisit() {
+    if (!endpoint || navigator.webdriver === true) return;
+    const p = window.location.pathname || '/';
+    if (p.startsWith('/admin') || p.startsWith('/ai-logs')) return;
+    try {
+      if (sessionStorage.getItem('dk_visit_sent')) return;
+      sessionStorage.setItem('dk_visit_sent', '1');
+      fetch(endpoint + '/api/visit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'X-Blog-Client': 'dragonkingai-web'
+        },
+        keepalive: true,
+        body: JSON.stringify({
+          page_url: p,
+          page_title: document.title || ''
+        })
+      }).catch(() => {});
+    } catch (_) {}
+  })();
 })();
 </script>
