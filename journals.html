@@ -10,120 +10,64 @@ permalink: /journals/
     flex-wrap: wrap;
     gap: 0.75rem;
     align-items: center;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.25rem;
 }
 .journals-toolbar .filter-chips {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem;
+    gap: 0.45rem;
 }
 .chip {
-    background: rgba(0, 212, 255, 0.08);
-    color: var(--text-secondary);
-    border: 1px solid rgba(0, 212, 255, 0.2);
-    padding: 0.35rem 0.9rem;
-    border-radius: 20px;
-    font-size: 0.85rem;
+    background: var(--bg-soft, #fafaf9);
+    color: var(--text-soft, #525252);
+    border: 1px solid var(--border, #e7e5e4);
+    padding: 0.34rem 0.85rem;
+    border-radius: 999px;
+    font-size: 0.84rem;
     cursor: pointer;
-    transition: all 0.2s;
+    transition: all 0.16s ease;
+    user-select: none;
 }
-.chip:hover { color: var(--primary-color); }
+.chip:hover { color: var(--accent, #c2410c); border-color: var(--accent-border, #fed7aa); }
 .chip.active {
-    background: var(--gradient-primary);
+    background: var(--accent, #c2410c);
     color: #fff;
-    border-color: transparent;
+    border-color: var(--accent, #c2410c);
 }
 .journals-toolbar input.search-input {
     flex: 1;
     min-width: 200px;
-    background: var(--bg-secondary);
-    border: 1px solid rgba(0, 212, 255, 0.2);
-    border-radius: var(--border-radius-sm);
-    padding: 0.5rem 0.9rem;
-    color: var(--text-primary);
+    background: var(--bg, #ffffff);
+    border: 1px solid var(--border, #e7e5e4);
+    border-radius: var(--radius, 6px);
+    padding: 0.48rem 0.85rem;
+    color: var(--text, #1a1a1a);
     font-family: inherit;
+    font-size: 0.9rem;
 }
 .journals-toolbar input.search-input:focus {
     outline: none;
-    border-color: var(--primary-color);
+    border-color: var(--accent, #c2410c);
 }
 .journals-toolbar .meta {
-    color: var(--text-muted);
-    font-size: 0.85rem;
-}
-
-.feed-block {
-    background: var(--bg-glass);
-    border: 1px solid rgba(0, 212, 255, 0.15);
-    border-radius: var(--border-radius);
-    padding: 1.25rem 1.5rem;
-    margin-bottom: 1.25rem;
-}
-.feed-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-bottom: 0.75rem;
-    padding-bottom: 0.75rem;
-    border-bottom: 1px solid rgba(0, 212, 255, 0.1);
-}
-.feed-title {
-    margin: 0;
-    font-size: 1.1rem;
-    color: var(--primary-color);
-}
-.feed-cat {
-    display: inline-block;
-    background: rgba(124, 58, 237, 0.15);
-    color: var(--accent-color);
-    border-radius: 12px;
-    padding: 0.15rem 0.65rem;
-    font-size: 0.75rem;
-    margin-left: 0.5rem;
-}
-.feed-meta {
-    font-size: 0.8rem;
-    color: var(--text-muted);
-}
-.feed-meta a { color: var(--text-secondary); margin-left: 0.5rem; }
-.feed-meta .err { color: var(--danger-color); }
-
-.feed-items { list-style: none; padding: 0; margin: 0; }
-.feed-items li {
-    padding: 0.5rem 0;
-    border-bottom: 1px dashed rgba(255,255,255,0.05);
-}
-.feed-items li:last-child { border-bottom: none; }
-.feed-items a {
-    color: var(--text-primary);
-    text-decoration: none;
-    font-size: 0.95rem;
-}
-.feed-items a:hover { color: var(--primary-color); }
-.feed-items .date {
-    color: var(--text-muted);
-    font-size: 0.75rem;
-    margin-left: 0.5rem;
+    color: var(--text-mute, #a3a3a3);
+    font-size: 0.82rem;
     font-family: var(--font-mono);
 }
 
-.feed-empty { color: var(--text-muted); font-size: 0.9rem; padding: 0.5rem 0; }
-.feed-loading { color: var(--text-muted); font-size: 0.9rem; }
-
 /* 关键词面板 */
 .kw-panel {
-    background: var(--bg-glass);
-    border: 1px solid rgba(124, 58, 237, 0.2);
-    border-radius: var(--border-radius);
+    background: var(--bg-soft, #fafaf9);
+    border: 1px solid var(--border, #e7e5e4);
+    border-radius: var(--radius, 6px);
     padding: 0.75rem 1rem;
-    margin-bottom: 1.25rem;
+    margin-bottom: 1.75rem;
 }
 .kw-panel summary {
     cursor: pointer;
-    color: var(--accent-color);
+    color: var(--accent, #c2410c);
     font-weight: 600;
+    font-size: 0.92rem;
     user-select: none;
     list-style: none;
     display: flex;
@@ -133,230 +77,543 @@ permalink: /journals/
 .kw-panel summary::-webkit-details-marker { display: none; }
 .kw-panel summary::before {
     content: '▶';
-    font-size: 0.7rem;
+    font-size: 0.68rem;
     transition: transform 0.2s;
 }
 .kw-panel[open] summary::before { transform: rotate(90deg); }
 .kw-panel summary .kw-count {
-    background: var(--accent-color);
+    background: var(--accent, #c2410c);
     color: #fff;
-    border-radius: 10px;
-    padding: 0.05rem 0.55rem;
-    font-size: 0.7rem;
+    border-radius: 999px;
+    padding: 0.05rem 0.52rem;
+    font-size: 0.72rem;
     font-family: var(--font-mono);
 }
 .kw-panel summary .kw-hint {
-    color: var(--text-muted);
+    color: var(--text-mute, #a3a3a3);
     font-weight: 400;
-    font-size: 0.8rem;
-    margin-left: auto;
+    font-size: 0.82rem;
 }
-.kw-body { padding-top: 0.75rem; }
+.kw-body { margin-top: 0.75rem; }
 .kw-chips {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.4rem;
-    margin-bottom: 0.6rem;
+    gap: 0.45rem;
+    margin-bottom: 0.65rem;
 }
 .kw-chip {
     display: inline-flex;
     align-items: center;
-    gap: 0.35rem;
-    background: rgba(124, 58, 237, 0.15);
-    color: var(--accent-color);
-    border: 1px solid rgba(124, 58, 237, 0.3);
-    border-radius: 12px;
-    padding: 0.2rem 0.65rem;
+    gap: 0.4rem;
+    background: var(--accent-soft, #fff7ed);
+    color: var(--accent, #c2410c);
+    border: 1px solid var(--accent-border, #fed7aa);
+    border-radius: 999px;
+    padding: 0.18rem 0.65rem;
     font-size: 0.8rem;
 }
 .kw-chip .kw-del {
     cursor: pointer;
-    color: var(--text-muted);
-    transition: color 0.15s;
+    font-weight: 700;
+    opacity: 0.7;
 }
-.kw-chip .kw-del:hover { color: var(--danger-color); }
-.kw-input-row { display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center; }
-.kw-input-row input {
-    flex: 1;
-    min-width: 200px;
-    background: var(--bg-secondary);
-    border: 1px solid rgba(124, 58, 237, 0.25);
-    border-radius: var(--border-radius-sm);
-    padding: 0.4rem 0.75rem;
-    color: var(--text-primary);
-    font-family: inherit;
-    font-size: 0.85rem;
-}
-.kw-input-row input:focus { outline: none; border-color: var(--accent-color); }
-.kw-preset {
-    color: var(--text-muted);
-    font-size: 0.78rem;
-    cursor: pointer;
-    padding: 0.2rem 0.5rem;
-    border-radius: 10px;
-}
-.kw-preset:hover { color: var(--accent-color); background: rgba(124,58,237,0.08); }
-
-/* 命中关键词的论文高亮 */
-.feed-items li.matched {
-    border-left: 3px solid var(--accent-color);
-    padding-left: 0.6rem;
-    background: linear-gradient(90deg, rgba(124,58,237,0.08), transparent 40%);
-    border-radius: 0 var(--border-radius-sm) var(--border-radius-sm) 0;
-    margin: 0.2rem 0;
-}
-.feed-items li.matched::before {
-    content: '★';
-    color: var(--accent-color);
-    margin-right: 0.3rem;
-    font-size: 0.85rem;
-}
-.kw-hit {
-    color: var(--accent-color);
-    background: rgba(124,58,237,0.15);
-    padding: 0 0.15rem;
-    border-radius: 2px;
-}
-.expand-toggle {
-    margin-top: 0.75rem;
-    padding: 0.4rem 0.75rem;
-    background: rgba(0, 212, 255, 0.06);
-    border: 1px dashed rgba(0, 212, 255, 0.25);
-    border-radius: var(--border-radius-sm);
-    color: var(--primary-color);
-    font-size: 0.82rem;
-    cursor: pointer;
-    text-align: center;
-    transition: background 0.15s;
-    user-select: none;
-}
-.expand-toggle:hover { background: rgba(0, 212, 255, 0.12); }
-
-.kw-options {
-    margin-top: 0.65rem;
+.kw-chip .kw-del:hover { opacity: 1; }
+.kw-input-row {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
     align-items: center;
-    font-size: 0.8rem;
-    color: var(--text-muted);
 }
-.kw-opt-label { color: var(--text-secondary); }
-.kw-opt-btn {
+.kw-input-row input {
+    flex: 1;
+    min-width: 180px;
+    padding: 0.4rem 0.75rem;
+    border: 1px solid var(--border, #e7e5e4);
+    border-radius: var(--radius-sm, 4px);
+    background: var(--bg, #ffffff);
+    color: var(--text, #1a1a1a);
+    font-size: 0.86rem;
+}
+.kw-preset {
+    font-size: 0.8rem;
+    color: var(--text-soft, #525252);
+    border: 1px solid var(--border, #e7e5e4);
+    background: var(--bg, #ffffff);
+    padding: 0.34rem 0.72rem;
+    border-radius: var(--radius-sm, 4px);
     cursor: pointer;
-    padding: 0.18rem 0.6rem;
-    border-radius: 10px;
-    border: 1px solid rgba(124,58,237,0.25);
-    color: var(--text-secondary);
-    transition: all 0.15s;
     user-select: none;
 }
-.kw-opt-btn:hover { color: var(--accent-color); }
-.kw-opt-btn.active {
-    background: var(--accent-color);
-    color: #fff;
-    border-color: var(--accent-color);
+.kw-preset:hover { color: var(--accent, #c2410c); border-color: var(--accent-border, #fed7aa); }
+.kw-options {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.6rem;
+    font-size: 0.8rem;
+    color: var(--text-soft, #525252);
 }
-.kw-opt-sep { color: var(--text-muted); }
+.kw-opt-btn {
+    padding: 0.16rem 0.55rem;
+    border-radius: 999px;
+    border: 1px solid var(--border, #e7e5e4);
+    background: var(--bg, #ffffff);
+    cursor: pointer;
+    user-select: none;
+}
+.kw-opt-btn.active {
+    background: var(--accent, #c2410c);
+    color: #fff;
+    border-color: var(--accent, #c2410c);
+}
 .kw-opt-check {
     display: inline-flex;
     align-items: center;
     gap: 0.35rem;
     cursor: pointer;
-    color: var(--text-secondary);
 }
-.kw-opt-check input { cursor: pointer; }
-.kw-opt-check i { color: var(--accent-color); font-style: italic; }
 
-/* CoRL 年份小标签 */
+/* ═══════ 书架陈列 (Bookshelf Layout) ═══════ */
+.bookshelf-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2.2rem 0;
+    padding-top: 0.5rem;
+}
+@media (max-width: 1100px) {
+    .bookshelf-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+    .bookshelf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.8rem 0; }
+}
+
+.book-slot {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.4rem 0.9rem 1.05rem;
+    border-bottom: 13px solid #c8a276;
+    box-shadow:
+        inset 0 -3px 0 rgba(92, 56, 24, 0.25),
+        0 9px 14px -8px rgba(68, 42, 18, 0.38);
+    background-image: linear-gradient(to bottom, transparent calc(100% - 13px), rgba(255, 245, 230, 0.25) calc(100% - 13px));
+}
+.book-slot::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -13px;
+    height: 13px;
+    background: linear-gradient(180deg, #dcb98d 0%, #c49a6c 55%, #9f7549 100%);
+    pointer-events: none;
+}
+
+.book-cover {
+    position: relative;
+    width: 100%;
+    max-width: 190px;
+    aspect-ratio: 3 / 4;
+    border-radius: 3px 7px 7px 3px;
+    overflow: hidden;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 0.9rem 0.85rem 0.8rem 1.05rem;
+    color: #fff;
+    text-align: left;
+    box-shadow:
+        -3px 4px 10px rgba(20, 16, 12, 0.24),
+        3px 10px 18px -6px rgba(20, 16, 12, 0.32),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+    transform-origin: center bottom;
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease, opacity 0.2s ease;
+    user-select: none;
+}
+.book-cover:hover,
+.book-cover:focus-visible {
+    transform: translateY(-8px) rotate(-1deg);
+    box-shadow:
+        -5px 12px 22px rgba(20, 16, 12, 0.3),
+        4px 18px 28px -8px rgba(20, 16, 12, 0.38),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.28);
+    outline: none;
+}
+/* 3D 书脊折痕与高光 */
+.book-cover::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 16px;
+    background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.22) 0%,
+        rgba(0, 0, 0, 0.28) 5px,
+        rgba(255, 255, 255, 0.14) 8px,
+        rgba(0, 0, 0, 0.08) 12px,
+        transparent 16px
+    );
+    pointer-events: none;
+    z-index: 3;
+}
+/* 右侧书页厚度边 */
+.book-cover::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    bottom: 3px;
+    right: 0;
+    width: 3px;
+    background: repeating-linear-gradient(
+        180deg,
+        rgba(255, 250, 240, 0.45) 0 1px,
+        rgba(180, 170, 155, 0.35) 1px 2px
+    );
+    pointer-events: none;
+    z-index: 3;
+}
+.book-cover.dimmed {
+    opacity: 0.42;
+    filter: saturate(0.65);
+}
+
+.book-art {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.92;
+}
+.book-top,
+.book-mid,
+.book-bottom {
+    position: relative;
+    z-index: 2;
+}
+.book-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.35rem;
+}
+.book-cat-badge {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 0.12rem 0.45rem;
+    border-radius: 3px;
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(4px);
+}
+.book-kw-badge {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    font-weight: 600;
+    padding: 0.12rem 0.45rem;
+    border-radius: 999px;
+    background: #f59e0b;
+    color: #1c1917;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+.book-mid {
+    margin: auto 0;
+    padding-top: 0.6rem;
+}
+.book-kicker {
+    font-family: var(--font-mono);
+    font-size: 0.64rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    opacity: 0.78;
+    margin-bottom: 0.3rem;
+}
+.book-title {
+    font-family: var(--font-serif);
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.28;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.28);
+    margin: 0;
+}
+.book-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.4rem;
+    padding-top: 0.55rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+}
+.book-status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.28rem;
+    opacity: 0.92;
+}
+.book-status-pill.err { color: #fecaca; }
+.book-open-hint { opacity: 0.75; }
+
+/* ═══════ 书籍阅读弹窗 (Reader Modal) ═══════ */
+.reader-modal[hidden] { display: none; }
+.reader-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 140;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem;
+}
+.reader-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(24, 20, 16, 0.56);
+    backdrop-filter: blur(4px);
+}
+.reader-dialog {
+    position: relative;
+    z-index: 1;
+    width: min(880px, 100%);
+    max-height: min(88vh, 860px);
+    display: flex;
+    flex-direction: column;
+    background: var(--bg, #ffffff);
+    border: 1px solid var(--border, #e7e5e4);
+    border-radius: var(--radius-lg, 10px);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+}
+.reader-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    background: var(--bg-soft, #fafaf9);
+    border-bottom: 1px solid var(--border, #e7e5e4);
+}
+.reader-mini-cover {
+    width: 48px;
+    height: 64px;
+    border-radius: 3px 5px 5px 3px;
+    flex-shrink: 0;
+    box-shadow: -2px 2px 6px rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+.reader-head-info {
+    flex: 1;
+    min-width: 0;
+}
+.reader-title-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+.reader-title-row h2 {
+    margin: 0;
+    padding: 0;
+    border: none;
+    font-size: 1.2rem;
+    color: var(--text, #1a1a1a);
+}
+.reader-cat {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    padding: 0.12rem 0.5rem;
+    border-radius: 999px;
+    background: var(--accent-soft, #fff7ed);
+    color: var(--accent, #c2410c);
+    border: 1px solid var(--accent-border, #fed7aa);
+}
+.reader-meta {
+    margin-top: 0.28rem;
+    font-size: 0.8rem;
+    color: var(--text-mute, #a3a3a3);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem 0.75rem;
+}
+.reader-meta a { color: var(--accent, #c2410c); }
+.reader-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    flex-shrink: 0;
+}
+.reader-btn {
+    padding: 0.38rem 0.75rem;
+    border-radius: var(--radius, 6px);
+    border: 1px solid var(--border, #e7e5e4);
+    background: var(--bg, #ffffff);
+    color: var(--text-soft, #525252);
+    font-size: 0.82rem;
+    cursor: pointer;
+}
+.reader-btn:hover { color: var(--accent, #c2410c); border-color: var(--accent-border, #fed7aa); }
+.reader-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 1.15rem 1.35rem 1.5rem;
+}
+
 .year-tabs {
     display: flex;
     flex-wrap: wrap;
     gap: 0.4rem;
-    margin: 0.25rem 0 0.85rem;
+    margin: 0 0 1rem;
 }
 .year-chip {
-    background: rgba(124, 58, 237, 0.08);
-    color: var(--text-secondary);
-    border: 1px solid rgba(124, 58, 237, 0.25);
-    padding: 0.2rem 0.7rem;
-    border-radius: 14px;
+    background: var(--bg-soft, #fafaf9);
+    color: var(--text-soft, #525252);
+    border: 1px solid var(--border, #e7e5e4);
+    padding: 0.22rem 0.72rem;
+    border-radius: 999px;
     font-size: 0.78rem;
     font-family: var(--font-mono);
     cursor: pointer;
-    transition: all 0.15s;
     user-select: none;
 }
-.year-chip:hover { color: var(--accent-color); border-color: var(--accent-color); }
+.year-chip:hover { color: var(--accent, #c2410c); border-color: var(--accent-border, #fed7aa); }
 .year-chip.active {
-    background: var(--accent-color);
+    background: var(--accent, #c2410c);
     color: #fff;
-    border-color: var(--accent-color);
+    border-color: var(--accent, #c2410c);
 }
-.year-chip.disabled {
-    opacity: 0.4;
-    cursor: not-allowed;
-    pointer-events: none;
+.year-chip.disabled { opacity: 0.4; pointer-events: none; }
+
+.feed-items { list-style: none; padding: 0; margin: 0; }
+.feed-items li {
+    padding: 0.62rem 0.4rem;
+    border-bottom: 1px dashed var(--border, #e7e5e4);
 }
-.feed-loading::after {
-    content: '⠋';
+.feed-items li:last-child { border-bottom: none; }
+.feed-items li.matched {
+    background: var(--accent-soft, #fff7ed);
+    border-left: 3px solid var(--accent, #c2410c);
+    padding-left: 0.7rem;
+    border-radius: 0 var(--radius-sm, 4px) var(--radius-sm, 4px) 0;
+}
+.feed-items a {
+    color: var(--text, #1a1a1a);
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+.feed-items a:hover { color: var(--accent, #c2410c); }
+.feed-items .date {
+    color: var(--text-mute, #a3a3a3);
+    font-size: 0.76rem;
+    margin-left: 0.45rem;
+    font-family: var(--font-mono);
+}
+.kw-hit {
+    background: #fde68a;
+    color: #78350f;
+    padding: 0 0.2rem;
+    border-radius: 3px;
+}
+.expand-toggle {
+    margin-top: 0.85rem;
     display: inline-block;
-    margin-left: 0.5rem;
-    animation: spin 0.8s linear infinite;
+    font-size: 0.84rem;
+    color: var(--accent, #c2410c);
+    cursor: pointer;
+    padding: 0.3rem 0.7rem;
+    border: 1px solid var(--accent-border, #fed7aa);
+    background: var(--accent-soft, #fff7ed);
+    border-radius: var(--radius-sm, 4px);
 }
-@keyframes spin {
-    0%{content:'⠋'}12%{content:'⠙'}25%{content:'⠹'}37%{content:'⠸'}
-    50%{content:'⠼'}62%{content:'⠴'}75%{content:'⠦'}87%{content:'⠧'}100%{content:'⠇'}
+.feed-empty, .feed-loading {
+    color: var(--text-mute, #a3a3a3);
+    font-size: 0.92rem;
+    padding: 1rem 0;
+}
+
+@media (max-width: 640px) {
+    .reader-modal { padding: 0.5rem; }
+    .reader-header { flex-wrap: wrap; }
+    .reader-mini-cover { display: none; }
 }
 </style>
 
-<div class="page-header">
-    <div class="container">
-        <h1 class="page-title"><i class="fas fa-rss"></i> 期刊订阅</h1>
-        <p class="page-subtitle">机器人、AI 领域顶刊与 arXiv 订阅源，页面打开时自动拉取最新文章</p>
+<div class="content-wrap wide">
+    <div class="crumb">
+        <a href="{{ '/' | relative_url }}">notes</a>
+        <span class="sep">/</span>
+        <span>journals</span>
     </div>
+
+    <header style="margin-bottom:1.25rem;">
+        <h1 style="margin-bottom:0.35rem;">期刊书架</h1>
+        <p style="color:var(--text-soft);margin:0;font-size:0.95rem;">机器人、AI 领域顶刊与 arXiv 订阅源——点击任意封面打开期刊目录与论文列表。</p>
+    </header>
+
+    <div class="journals-toolbar">
+        <div class="filter-chips" id="cat-filter"></div>
+        <input type="search" class="search-input" id="search-input" placeholder="搜索文章标题（实时高亮匹配书目）..." />
+        <span class="meta" id="status-text">准备中…</span>
+        <button class="chip" id="refresh-btn" type="button">
+            <i class="fas fa-sync-alt"></i> 强制刷新
+        </button>
+    </div>
+
+    <details class="kw-panel" id="kw-panel">
+        <summary>
+            <i class="fas fa-tags"></i> 关键词置顶
+            <span class="kw-count" id="kw-count">0</span>
+            <span class="kw-hint">命中标题/摘要的论文会飘到顶部并高亮，书脊上也会标出命中篇数</span>
+        </summary>
+        <div class="kw-body">
+            <div class="kw-chips" id="kw-chips"></div>
+            <div class="kw-input-row">
+                <input type="text" id="kw-input" placeholder="输入关键词，回车添加（不区分大小写）…" />
+                <span class="kw-preset" id="kw-preset-load">载入预设</span>
+                <span class="kw-preset" id="kw-clear">清空</span>
+            </div>
+            <div class="kw-options">
+                <span>搜索范围：</span>
+                <span class="kw-opt-btn" data-scope="title">仅标题</span>
+                <span class="kw-opt-btn" data-scope="all">标题+摘要</span>
+                <span>·</span>
+                <label class="kw-opt-check">
+                    <input type="checkbox" id="kw-wholeword" /> 全词匹配
+                </label>
+            </div>
+        </div>
+    </details>
+
+    <div class="bookshelf-grid" id="bookshelf-grid"></div>
 </div>
 
-<section class="content-section">
-    <div class="container">
-
-        <div class="journals-toolbar">
-            <div class="filter-chips" id="cat-filter"></div>
-            <input type="search" class="search-input" id="search-input" placeholder="搜索文章标题..." />
-            <span class="meta" id="status-text">准备中…</span>
-            <button class="btn btn-secondary" id="refresh-btn" style="padding:0.4rem 0.9rem;">
-                <i class="fas fa-sync-alt"></i> 强制刷新
-            </button>
-        </div>
-
-        <details class="kw-panel" id="kw-panel">
-            <summary>
-                <i class="fas fa-tags"></i> 关键词置顶
-                <span class="kw-count" id="kw-count">0</span>
-                <span class="kw-hint">命中标题/摘要的论文会飘到每个源的顶部并高亮</span>
-            </summary>
-            <div class="kw-body">
-                <div class="kw-chips" id="kw-chips"></div>
-                <div class="kw-input-row">
-                    <input type="text" id="kw-input" placeholder="输入关键词，回车添加（不区分大小写）…" />
-                    <span class="kw-preset" id="kw-preset-load">载入预设</span>
-                    <span class="kw-preset" id="kw-clear">清空</span>
+<div class="reader-modal" id="book-reader-modal" role="dialog" aria-modal="true" aria-labelledby="reader-title" hidden>
+    <div class="reader-backdrop" id="reader-backdrop"></div>
+    <div class="reader-dialog">
+        <header class="reader-header">
+            <div class="reader-mini-cover" id="reader-mini-cover"></div>
+            <div class="reader-head-info">
+                <div class="reader-title-row">
+                    <h2 id="reader-title"></h2>
+                    <span class="reader-cat" id="reader-cat"></span>
                 </div>
-                <div class="kw-options">
-                    <span class="kw-opt-label">搜索范围：</span>
-                    <span class="kw-opt-btn" data-scope="title">仅标题</span>
-                    <span class="kw-opt-btn" data-scope="all">标题+摘要</span>
-                    <span class="kw-opt-sep">·</span>
-                    <label class="kw-opt-check">
-                        <input type="checkbox" id="kw-wholeword" /> 全词匹配（不匹配 extreme<i>ly</i> 等变形）
-                    </label>
-                </div>
+                <div class="reader-meta" id="reader-meta"></div>
             </div>
-        </details>
-
-        <div id="feeds-container"></div>
+            <div class="reader-actions">
+                <button type="button" class="reader-btn" id="reader-refresh-btn"><i class="fas fa-sync-alt"></i> 刷新本书</button>
+                <button type="button" class="reader-btn" id="reader-close-btn">← 返回书架</button>
+            </div>
+        </header>
+        <div class="reader-body" id="reader-body"></div>
     </div>
-</section>
+</div>
 
 <script>
 // ============== 配置 ==============
@@ -366,16 +623,13 @@ const FEEDS = [
 {% endfor %}
 ];
 
-const DEFAULT_LIMIT = 10;        // 默认显示几条未命中的；命中的全部显示
-const EXPANDED = new Set();      // 哪些源已"展开全部"
-const CACHE_TTL_MS = 6 * 60 * 60 * 1000;   // RSS 缓存新鲜期 6 小时
-const CORL_TTL_MS  = 24 * 60 * 60 * 1000;  // CoRL 数据稳定，新鲜期 24 小时
-const FETCH_TIMEOUT_MS = 9000;             // 单次代理请求超时 9s（死源快速失败）
-const CACHE_KEY = 'journals_cache_v2';  // bump：现在 item 包含 summary 字段
+const DEFAULT_LIMIT = 15;
+const EXPANDED = new Set();
+const CACHE_TTL_MS = 6 * 60 * 60 * 1000;
+const CORL_TTL_MS  = 24 * 60 * 60 * 1000;
+const FETCH_TIMEOUT_MS = 9000;
+const CACHE_KEY = 'journals_cache_v2';
 
-// CORS 代理回退链。前一个失败自动换下一个。
-// corsproxy.io 改版后必须用 ?url= 新格式（旧格式 403）；codetabs 作为稳定透传备份；allorigins/rss2json 兜底
-// 注：rss.arxiv.org 自带 CORS，会先尝试直连。
 const PROXIES = [
     (url) => `https://corsproxy.io/?url=${encodeURIComponent(url)}`,
     (url) => `https://api.codetabs.com/v1/proxy/?quest=${encodeURIComponent(url)}`,
@@ -383,23 +637,148 @@ const PROXIES = [
     (url) => `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(url)}`,
 ];
 
-// ============== 缓存 ==============
+// 11 本期刊/会议的专属封面设计（渐变 + SVG 插画）
+function getCoverDesign(name) {
+    const n = name.toLowerCase();
+    if (n.includes('science robotics')) {
+        return {
+            bg: 'linear-gradient(155deg, #7f1d1d 0%, #3b0764 55%, #0f172a 100%)',
+            kicker: 'AAAS · FLAGSHIP',
+            svg: `<svg viewBox="0 0 180 240" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <circle cx="135" cy="60" r="55" fill="rgba(255,255,255,0.06)"/>
+                <path d="M35 200 L72 140 L118 110 L142 66" stroke="rgba(254,202,202,0.45)" stroke-width="5" stroke-linecap="round" fill="none"/>
+                <circle cx="72" cy="140" r="8" fill="rgba(254,202,202,0.6)"/>
+                <circle cx="118" cy="110" r="7" fill="rgba(254,202,202,0.6)"/>
+                <path d="M135 55 L154 62 M138 74 L156 68" stroke="rgba(255,255,255,0.55)" stroke-width="3" stroke-linecap="round"/>
+            </svg>`
+        };
+    }
+    if (n.includes('nature machine')) {
+        return {
+            bg: 'linear-gradient(160deg, #18181b 0%, #27272a 65%, #7f1d1d 100%)',
+            kicker: 'NATURE PORTFOLIO',
+            svg: `<svg viewBox="0 0 180 240" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <rect x="0" y="0" width="180" height="8" fill="#dc2626"/>
+                <path d="M10 170 Q50 110 90 155 T170 120" stroke="rgba(248,113,113,0.45)" stroke-width="2.5" fill="none"/>
+                <path d="M10 185 Q55 130 95 168 T170 142" stroke="rgba(255,255,255,0.22)" stroke-width="1.5" fill="none"/>
+                <circle cx="90" cy="155" r="4" fill="#f87171"/>
+            </svg>`
+        };
+    }
+    if (n.includes('t-ro')) {
+        return {
+            bg: 'linear-gradient(155deg, #1e3a8a 0%, #1d4ed8 60%, #172554 100%)',
+            kicker: 'IEEE TRANSACTIONS',
+            svg: `<svg viewBox="0 0 180 240" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <defs><pattern id="grid-tro" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/></pattern></defs>
+                <rect width="180" height="240" fill="url(#grid-tro)"/>
+                <circle cx="122" cy="155" r="34" stroke="rgba(191,219,254,0.4)" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
+                <circle cx="122" cy="155" r="14" stroke="rgba(255,255,255,0.5)" stroke-width="2" fill="none"/>
+            </svg>`
+        };
+    }
+    if (n.includes('ra-l')) {
+        return {
+            bg: 'linear-gradient(155deg, #134e4a 0%, #0f766e 58%, #042f2e 100%)',
+            kicker: 'IEEE LETTERS',
+            svg: `<svg viewBox="0 0 180 240" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <defs><pattern id="grid-ral" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="1"/></pattern></defs>
+                <rect width="180" height="240" fill="url(#grid-ral)"/>
+                <path d="M30 185 C60 185, 85 120, 145 95" stroke="rgba(153,246,228,0.48)" stroke-width="2.5" fill="none"/>
+                <circle cx="145" cy="95" r="5" fill="rgba(153,246,228,0.7)"/>
+            </svg>`
+        };
+    }
+    if (n.includes('ijrr')) {
+        return {
+            bg: 'linear-gradient(160deg, #283618 0%, #3a4f25 60%, #1b2610 100%)',
+            kicker: 'SAGE MONOGRAPH',
+            svg: `<svg viewBox="0 0 180 240" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <rect x="20" y="20" width="144" height="200" fill="none" stroke="rgba(212,163,115,0.35)" stroke-width="1.2"/>
+                <circle cx="92" cy="160" r="30" fill="none" stroke="rgba(212,163,115,0.42)" stroke-width="1.5"/>
+                <path d="M92 122 L92 198 M54 160 L130 160" stroke="rgba(212,163,115,0.28)" stroke-width="1"/>
+            </svg>`
+        };
+    }
+    if (n.includes('corl')) {
+        return {
+            bg: 'linear-gradient(155deg, #7c2d12 0%, #9a3412 52%, #431407 100%)',
+            kicker: 'CONFERENCE PROCEEDINGS',
+            svg: `<svg viewBox="0 0 180 240" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <circle cx="140" cy="175" r="46" fill="rgba(253,186,116,0.12)"/>
+                <path d="M40 168 L85 168 L110 140 L145 140 M50 168 L42 198 M78 168 L84 198 M112 140 L108 175 M138 140 L148 175" stroke="rgba(253,186,116,0.48)" stroke-width="3" stroke-linecap="round" fill="none"/>
+            </svg>`
+        };
+    }
+    if (n.includes('cs.ro')) {
+        return {
+            bg: 'linear-gradient(160deg, #292524 0%, #44403c 62%, #7f1d1d 100%)',
+            kicker: 'ARXIV · ROBOTICS',
+            svg: `<svg viewBox="0 0 180 240" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <rect x="0" y="0" width="180" height="6" fill="#b91c1c"/>
+                <path d="M35 182 L75 152 L115 158 L148 122" stroke="rgba(252,165,165,0.42)" stroke-width="3" fill="none"/>
+                <circle cx="75" cy="152" r="5" fill="rgba(252,165,165,0.6)"/>
+                <circle cx="115" cy="158" r="5" fill="rgba(252,165,165,0.6)"/>
+            </svg>`
+        };
+    }
+    if (n.includes('cs.lg')) {
+        return {
+            bg: 'linear-gradient(155deg, #312e81 0%, #4338ca 58%, #1e1b4b 100%)',
+            kicker: 'ARXIV · MACHINE LEARNING',
+            svg: `<svg viewBox="0 0 180 240" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <path d="M20 140 Q65 210 110 145 T165 165" stroke="rgba(199,210,254,0.45)" stroke-width="2.5" fill="none"/>
+                <circle cx="88" cy="176" r="5" fill="#c7d2fe"/>
+            </svg>`
+        };
+    }
+    if (n.includes('cs.ai')) {
+        return {
+            bg: 'linear-gradient(155deg, #064e3b 0%, #047857 58%, #022c22 100%)',
+            kicker: 'ARXIV · ARTIFICIAL INTELLIGENCE',
+            svg: `<svg viewBox="0 0 180 240" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <circle cx="65" cy="150" r="4" fill="rgba(167,243,208,0.6)"/>
+                <circle cx="120" cy="135" r="5" fill="rgba(167,243,208,0.7)"/>
+                <circle cx="105" cy="185" r="4" fill="rgba(167,243,208,0.6)"/>
+                <path d="M65 150 L120 135 L105 185 Z" stroke="rgba(167,243,208,0.35)" stroke-width="1.5" fill="none"/>
+            </svg>`
+        };
+    }
+    if (n.includes('cs.cv')) {
+        return {
+            bg: 'linear-gradient(155deg, #78350f 0%, #b45309 58%, #451a03 100%)',
+            kicker: 'ARXIV · COMPUTER VISION',
+            svg: `<svg viewBox="0 0 180 240" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <rect x="44" y="130" width="92" height="66" rx="4" stroke="rgba(253,230,138,0.4)" stroke-width="2" fill="none"/>
+                <circle cx="90" cy="163" r="18" stroke="rgba(253,230,138,0.55)" stroke-width="2" fill="none"/>
+                <circle cx="90" cy="163" r="5" fill="rgba(253,230,138,0.65)"/>
+            </svg>`
+        };
+    }
+    return {
+        bg: 'linear-gradient(155deg, #0f172a 0%, #0369a1 60%, #082f49 100%)',
+        kicker: 'ARXIV · SYSTEMS & CONTROL',
+        svg: `<svg viewBox="0 0 180 240" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+            <rect x="38" y="140" width="44" height="24" rx="3" stroke="rgba(186,230,253,0.45)" stroke-width="1.8" fill="none"/>
+            <rect x="108" y="140" width="44" height="24" rx="3" stroke="rgba(186,230,253,0.45)" stroke-width="1.8" fill="none"/>
+            <path d="M82 152 H108 M130 164 V188 H60 V164" stroke="rgba(186,230,253,0.4)" stroke-width="1.6" fill="none"/>
+        </svg>`
+    };
+}
+
+// ============== 缓存与解析 ==============
 function loadCache() {
     try {
         const raw = localStorage.getItem(CACHE_KEY);
-        if (!raw) return {};
-        return JSON.parse(raw);
+        return raw ? JSON.parse(raw) : {};
     } catch(e) { return {}; }
 }
 function saveCache(c) {
     try { localStorage.setItem(CACHE_KEY, JSON.stringify(c)); } catch(e){}
 }
-
-// ============== 解析 ==============
 function stripHtml(s) {
     return (s || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 }
-
 function parseXML(xmlText) {
     const doc = new DOMParser().parseFromString(xmlText, 'text/xml');
     if (doc.querySelector('parsererror')) throw new Error('XML 解析失败');
@@ -426,35 +805,21 @@ function parseXML(xmlText) {
     }
     return items;
 }
-
-// 带超时的 fetch：死源/慢代理 9s 后中断，快速回退下一个
 async function fetchT(resource) {
     const ctrl = new AbortController();
     const timer = setTimeout(() => ctrl.abort(), FETCH_TIMEOUT_MS);
-    try {
-        return await fetch(resource, { signal: ctrl.signal });
-    } finally {
-        clearTimeout(timer);
-    }
+    try { return await fetch(resource, { signal: ctrl.signal }); }
+    finally { clearTimeout(timer); }
 }
-
 async function fetchDirect(url) {
     const res = await fetchT(url);
     if (!res.ok) throw new Error('HTTP ' + res.status);
-    const text = await res.text();
-    return parseXML(text);
+    return parseXML(await res.text());
 }
-
 async function fetchViaProxy(url, idx) {
-    const proxied = PROXIES[idx](url);
-    const res = await fetchT(proxied);
+    const res = await fetchT(PROXIES[idx](url));
     if (!res.ok) throw new Error('HTTP ' + res.status);
-
-    // 顺序：0=corsproxy(透传), 1=codetabs(透传), 2=allorigins(JSON包装), 3=rss2json(JSON结果)
-    if (idx === 0 || idx === 1) {
-        const text = await res.text();
-        return parseXML(text);
-    }
+    if (idx === 0 || idx === 1) return parseXML(await res.text());
     if (idx === 2) {
         const data = await res.json();
         return parseXML(data.contents);
@@ -466,11 +831,9 @@ async function fetchViaProxy(url, idx) {
         summary: stripHtml(it.description || it.content || '')
     }));
 }
-
 async function fetchFeed(feed) {
-    // arXiv 自带 CORS，先试直连
     if (feed.url.includes('arxiv.org')) {
-        try { return await fetchDirect(feed.url); } catch(e) { /* fall through */ }
+        try { return await fetchDirect(feed.url); } catch(e) {}
     }
     let lastErr;
     for (let i = 0; i < PROXIES.length; i++) {
@@ -480,12 +843,27 @@ async function fetchFeed(feed) {
     throw lastErr || new Error('全部代理失败');
 }
 
-// ============== 渲染 ==============
-const container = document.getElementById('feeds-container');
+// ============== 状态与工具 ==============
+const shelfGrid = document.getElementById('bookshelf-grid');
 const statusText = document.getElementById('status-text');
 const catFilter = document.getElementById('cat-filter');
 const searchInput = document.getElementById('search-input');
 
+const modal = document.getElementById('book-reader-modal');
+const readerBackdrop = document.getElementById('reader-backdrop');
+const readerCloseBtn = document.getElementById('reader-close-btn');
+const readerRefreshBtn = document.getElementById('reader-refresh-btn');
+const readerMiniCover = document.getElementById('reader-mini-cover');
+const readerTitle = document.getElementById('reader-title');
+const readerCat = document.getElementById('reader-cat');
+const readerMeta = document.getElementById('reader-meta');
+const readerBody = document.getElementById('reader-body');
+
+const FEED_STATES = new Map();
+const CORL_YEARS = [2022, 2023, 2024, 2025, 2026];
+const CORL_DEFAULT_YEAR = 2025;
+let activeCorlYear = CORL_DEFAULT_YEAR;
+let openFeedName = null;
 let currentCat = '全部';
 let currentSearch = '';
 
@@ -494,7 +872,6 @@ function escapeHtml(s) {
         '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
     })[c]);
 }
-
 function formatDate(s) {
     if (!s) return '';
     const d = new Date(s);
@@ -512,7 +889,6 @@ const KW_PRESET = [
 ];
 let KEYWORDS = [];
 try { KEYWORDS = JSON.parse(localStorage.getItem(KW_STORAGE) || '[]'); } catch(e){}
-
 const KW_OPTS_KEY = 'journals_kw_opts_v1';
 let KW_OPTS = { scope: 'all', wholeWord: false };
 try { Object.assign(KW_OPTS, JSON.parse(localStorage.getItem(KW_OPTS_KEY) || '{}')); } catch(e){}
@@ -523,26 +899,22 @@ function kwMatches(keyword, text) {
     const hay = text.toLowerCase();
     const needle = keyword.toLowerCase();
     if (!KW_OPTS.wholeWord) return hay.includes(needle);
-    // 全词匹配：纯 ASCII 词用 \b 边界；含非 ASCII（如中文）回退到普通子串
     if (/^[\x20-\x7e]+$/.test(keyword)) {
         const escaped = needle.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        const re = new RegExp('\\b' + escaped + '\\b', 'i');
-        return re.test(text);
+        return new RegExp('\\b' + escaped + '\\b', 'i').test(text);
     }
     return hay.includes(needle);
 }
-
 function saveKeywords() {
     localStorage.setItem(KW_STORAGE, JSON.stringify(KEYWORDS));
     document.getElementById('kw-count').textContent = KEYWORDS.length;
     renderKwChips();
 }
-
 function renderKwChips() {
     const wrap = document.getElementById('kw-chips');
     if (!wrap) return;
     if (KEYWORDS.length === 0) {
-        wrap.innerHTML = '<span style="color:var(--text-muted);font-size:0.82rem;">暂无关键词，添加后命中的论文会自动置顶</span>';
+        wrap.innerHTML = '<span style="color:var(--text-mute);font-size:0.82rem;">暂无关键词，添加后命中的论文会自动置顶</span>';
         return;
     }
     wrap.innerHTML = KEYWORDS.map((k, i) =>
@@ -556,7 +928,6 @@ function renderKwChips() {
         });
     });
 }
-
 function matchKeywords(item) {
     if (KEYWORDS.length === 0) return [];
     const text = KW_OPTS.scope === 'title'
@@ -564,7 +935,6 @@ function matchKeywords(item) {
         : ((item.title || '') + ' ' + (item.summary || ''));
     return KEYWORDS.filter(k => kwMatches(k, text));
 }
-
 function highlightKw(text) {
     if (!KEYWORDS.length || !text) return escapeHtml(text);
     let out = escapeHtml(text);
@@ -573,14 +943,11 @@ function highlightKw(text) {
         const escaped = k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
         const useBoundary = KW_OPTS.wholeWord && /^[\x20-\x7e]+$/.test(k);
         const pattern = useBoundary ? `(\\b${escaped}\\b)` : `(${escaped})`;
-        const re = new RegExp(pattern, 'gi');
-        out = out.replace(re, '<span class="kw-hit">$1</span>');
+        out = out.replace(new RegExp(pattern, 'gi'), '<span class="kw-hit">$1</span>');
     });
     return out;
 }
-
 function sortItems(items) {
-    // 1) 时间倒序  2) 命中关键词的置顶
     const withMeta = items.map(it => ({
         ...it,
         _matched: matchKeywords(it),
@@ -589,33 +956,70 @@ function sortItems(items) {
     withMeta.sort((a, b) => {
         const am = a._matched.length > 0 ? 1 : 0;
         const bm = b._matched.length > 0 ? 1 : 0;
-        if (am !== bm) return bm - am;       // 命中的在前
-        return b._ts - a._ts;                 // 时间倒序
+        if (am !== bm) return bm - am;
+        return b._ts - a._ts;
     });
     return withMeta;
+}
+
+// ============== 书架与阅读弹窗渲染 ==============
+function renderBookshelf() {
+    const visibleFeeds = FEEDS.filter(f => currentCat === '全部' || f.category === currentCat);
+    shelfGrid.innerHTML = visibleFeeds.map(feed => {
+        const design = getCoverDesign(feed.name);
+        const st = FEED_STATES.get(feed.name) || { status: 'loading', items: [] };
+        const items = st.items || [];
+        const kwHitCount = items.filter(it => matchKeywords(it).length > 0).length;
+        const searchItems = currentSearch
+            ? items.filter(it => (it.title || '').toLowerCase().includes(currentSearch))
+            : items;
+        const dimmed = currentSearch && st.status === 'ok' && searchItems.length === 0 ? 'dimmed' : '';
+
+        let statusHtml = '加载中…';
+        let statusClass = '';
+        if (st.status === 'ok') {
+            statusHtml = currentSearch ? `匹配 ${searchItems.length} 篇` : `${items.length} 篇`;
+        } else if (st.status === 'error') {
+            statusHtml = '加载失败';
+            statusClass = 'err';
+        }
+
+        return `
+        <div class="book-slot">
+            <div class="book-cover ${dimmed}" role="button" tabindex="0" data-feed="${escapeHtml(feed.name)}" style="background:${design.bg};">
+                <div class="book-art">${design.svg}</div>
+                <div class="book-top">
+                    <span class="book-cat-badge">${escapeHtml(feed.category)}</span>
+                    ${kwHitCount > 0 ? `<span class="book-kw-badge">★ ${kwHitCount}</span>` : ''}
+                </div>
+                <div class="book-mid">
+                    <div class="book-kicker">${design.kicker}</div>
+                    <h3 class="book-title">${escapeHtml(feed.name)}</h3>
+                </div>
+                <div class="book-bottom">
+                    <span class="book-status-pill ${statusClass}">${statusHtml}</span>
+                    <span class="book-open-hint">翻阅 →</span>
+                </div>
+            </div>
+        </div>`;
+    }).join('');
 }
 
 function renderItemList(items, feedKey) {
     const sorted = sortItems(items);
     if (sorted.length === 0) return `<div class="feed-empty">暂无内容</div>`;
-
-    // 搜索过滤
     const filtered = currentSearch
-        ? sorted.filter(it => it.title.toLowerCase().includes(currentSearch))
+        ? sorted.filter(it => (it.title || '').toLowerCase().includes(currentSearch))
         : sorted;
+    if (filtered.length === 0) return `<div class="feed-empty">没有匹配 "${escapeHtml(currentSearch)}" 的论文</div>`;
 
     const matchedCount = filtered.filter(it => it._matched.length > 0).length;
     const expanded = EXPANDED.has(feedKey);
-
-    // 命中的全部显示；未命中的按 DEFAULT_LIMIT 限制（除非展开）
-    let visible;
-    if (expanded) {
-        visible = filtered;
-    } else {
-        const matched = filtered.filter(it => it._matched.length > 0);
-        const unmatched = filtered.filter(it => it._matched.length === 0).slice(0, DEFAULT_LIMIT);
-        visible = matched.concat(unmatched);
-    }
+    const visible = expanded
+        ? filtered
+        : filtered.filter(it => it._matched.length > 0).concat(
+            filtered.filter(it => it._matched.length === 0).slice(0, DEFAULT_LIMIT)
+        );
 
     const html = visible.map(it => {
         const matched = it._matched.length > 0;
@@ -633,63 +1037,220 @@ function renderItemList(items, feedKey) {
             ? `<div class="expand-toggle" data-feed="${escapeHtml(feedKey)}">收起 ▲</div>`
             : `<div class="expand-toggle" data-feed="${escapeHtml(feedKey)}">展开全部（还有 ${hiddenCount} 篇）▼</div>`;
     }
-
     return '<ul class="feed-items">' + html + '</ul>' + toggle;
 }
 
-function rerenderAllFromCache() {
-    const cache = loadCache();
-    FEEDS.forEach(f => {
-        if (f.type === 'corl') {
-            renderCorl(f, false);
-        } else {
-            const c = cache[f.url];
-            if (c) renderFeed(f, { status: 'ok', items: c.items, fetchedAt: c.fetchedAt, cached: true });
-        }
-    });
-}
+function renderReaderModal() {
+    if (!openFeedName) return;
+    const feed = FEEDS.find(f => f.name === openFeedName);
+    if (!feed) return;
+    const design = getCoverDesign(feed.name);
+    const st = FEED_STATES.get(feed.name) || { status: 'loading', items: [] };
 
-function renderFeed(feed, state) {
-    const id = 'feed-' + feed.name.replace(/\W+/g, '-');
-    let block = document.getElementById(id);
-    if (!block) {
-        block = document.createElement('div');
-        block.className = 'feed-block';
-        block.id = id;
-        block.dataset.category = feed.category;
-        block.dataset.name = feed.name.toLowerCase();
-        container.appendChild(block);
-    }
-
-    let body = '';
-    if (state.status === 'loading') {
-        body = `<div class="feed-loading">加载中</div>`;
-    } else if (state.status === 'error') {
-        body = `<div class="feed-empty">加载失败：${escapeHtml(state.error || '未知错误')}</div>`;
-    } else {
-        body = renderItemList(state.items || [], feed.name);
-    }
+    readerMiniCover.style.background = design.bg;
+    readerMiniCover.innerHTML = design.svg;
+    readerTitle.textContent = feed.name;
+    readerCat.textContent = feed.category;
 
     const metaParts = [];
-    if (state.fetchedAt) metaParts.push('更新于 ' + new Date(state.fetchedAt).toLocaleString());
-    if (state.cached) metaParts.push('<span style="color:var(--warning-color)">缓存</span>');
-    if (state.status === 'error') metaParts.push(`<span class="err">${escapeHtml(state.error || '')}</span>`);
-    metaParts.push(`<a href="${escapeHtml(feed.url)}" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> 源</a>`);
+    if (feed.type === 'corl') {
+        metaParts.push(`${activeCorlYear} 届`);
+        if (st.items && st.items.length) metaParts.push(`共 ${st.items.length} 篇`);
+    } else {
+        if (st.items && st.items.length) metaParts.push(`共 ${st.items.length} 篇`);
+    }
+    if (st.fetchedAt) metaParts.push('更新于 ' + new Date(st.fetchedAt).toLocaleString());
+    if (st.cached) metaParts.push('<span style="color:var(--warning-color)">缓存</span>');
+    if (feed.url) metaParts.push(`<a href="${escapeHtml(feed.url)}" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> 原始订阅源</a>`);
+    readerMeta.innerHTML = metaParts.join(' · ');
 
-    block.innerHTML = `
-        <div class="feed-head">
-            <h3 class="feed-title">${escapeHtml(feed.name)}<span class="feed-cat">${escapeHtml(feed.category)}</span></h3>
-            <div class="feed-meta">${metaParts.join(' · ')}</div>
-        </div>
-        ${body}
-    `;
+    let yearHtml = '';
+    if (feed.type === 'corl') {
+        yearHtml = `<div class="year-tabs">` + CORL_YEARS.map(y => {
+            const disabled = y === 2026 ? 'disabled' : '';
+            const active = y === activeCorlYear ? 'active' : '';
+            return `<span class="year-chip ${active} ${disabled}" data-year="${y}">${y}</span>`;
+        }).join('') + `</div>`;
+    }
+
+    let listHtml = '';
+    if (st.status === 'loading') {
+        listHtml = `<div class="feed-loading">正在拉取最新论文…</div>`;
+    } else if (st.status === 'error') {
+        listHtml = `<div class="feed-empty">加载失败：${escapeHtml(st.error || '未知错误')}</div>`;
+    } else {
+        const key = feed.type === 'corl' ? (feed.name + '-' + activeCorlYear) : feed.name;
+        listHtml = renderItemList(st.items || [], key);
+    }
+
+    readerBody.innerHTML = yearHtml + listHtml;
+    if (feed.type === 'corl') {
+        readerBody.querySelectorAll('.year-chip:not(.disabled)').forEach(chip => {
+            chip.addEventListener('click', () => {
+                const yr = parseInt(chip.dataset.year, 10);
+                loadCorlYear(feed, yr, false);
+            });
+        });
+    }
 }
 
-function applyFilter() {
-    document.querySelectorAll('.feed-block').forEach(block => {
-        const matchCat = currentCat === '全部' || block.dataset.category === currentCat;
-        block.style.display = matchCat ? '' : 'none';
+function openBookModal(feedName) {
+    openFeedName = feedName;
+    renderReaderModal();
+    modal.hidden = false;
+    document.body.classList.add('no-scroll');
+}
+
+function closeBookModal() {
+    openFeedName = null;
+    modal.hidden = true;
+    document.body.classList.remove('no-scroll');
+}
+
+// ============== 数据拉取 ==============
+const CORL_API = (year) => {
+    const base = year <= 2023 ? 'api.openreview.net' : 'api2.openreview.net';
+    return `https://${base}/notes?content.venueid=robot-learning.org/CoRL/${year}/Conference&limit=1000&offset=0`;
+};
+async function fetchOpenReviewJSON(apiUrl) {
+    const attempts = [
+        async () => { const r = await fetchT(`https://corsproxy.io/?url=${encodeURIComponent(apiUrl)}`); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); },
+        async () => { const r = await fetchT(`https://api.codetabs.com/v1/proxy/?quest=${encodeURIComponent(apiUrl)}`); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); },
+        async () => { const r = await fetchT(`https://api.allorigins.win/get?url=${encodeURIComponent(apiUrl)}`); if (!r.ok) throw new Error('HTTP ' + r.status); return JSON.parse((await r.json()).contents); },
+    ];
+    let lastErr;
+    for (const attempt of attempts) {
+        try { return await attempt(); } catch (e) { lastErr = e; }
+    }
+    throw lastErr || new Error('全部代理失败');
+}
+async function fetchCorlYear(year) {
+    const data = await fetchOpenReviewJSON(CORL_API(year));
+    const notes = data.notes || [];
+    if (notes.length === 0) throw new Error('该届暂无数据');
+    return notes.map(n => {
+        const c = n.content || {};
+        const authors = c.authors?.value || c.authors || [];
+        return {
+            title: c.title?.value || c.title || '(无标题)',
+            link: `https://openreview.net/forum?id=${n.id}`,
+            authors: Array.isArray(authors) ? authors.slice(0, 4).join(', ') + (authors.length > 4 ? ' 等' : '') : '',
+            summary: c.abstract?.value || c.abstract || '',
+            pubDate: n.cdate ? new Date(n.cdate).toISOString() : '',
+        };
     });
+}
+async function loadCorlYear(feed, year, force) {
+    activeCorlYear = year;
+    const cacheKey = `corl_${year}`;
+    const cache = loadCache();
+    const now = Date.now();
+    const cached = cache[cacheKey];
+
+    if (cached && !force && (now - cached.fetchedAt) < CORL_TTL_MS) {
+        FEED_STATES.set(feed.name, { status: 'ok', items: cached.items, fetchedAt: cached.fetchedAt, cached: true });
+        renderBookshelf();
+        if (openFeedName === feed.name) renderReaderModal();
+        return true;
+    }
+    if (cached && !force) {
+        FEED_STATES.set(feed.name, { status: 'ok', items: cached.items, fetchedAt: cached.fetchedAt, cached: true });
+    } else {
+        FEED_STATES.set(feed.name, { status: 'loading', items: [] });
+    }
+    renderBookshelf();
+    if (openFeedName === feed.name) renderReaderModal();
+
+    try {
+        const items = await fetchCorlYear(year);
+        cache[cacheKey] = { items, fetchedAt: Date.now() };
+        saveCache(cache);
+        FEED_STATES.set(feed.name, { status: 'ok', items, fetchedAt: cache[cacheKey].fetchedAt, cached: false });
+        renderBookshelf();
+        if (openFeedName === feed.name) renderReaderModal();
+        return true;
+    } catch (e) {
+        if (cached) {
+            FEED_STATES.set(feed.name, { status: 'ok', items: cached.items, fetchedAt: cached.fetchedAt, cached: true, error: e.message });
+        } else {
+            FEED_STATES.set(feed.name, { status: 'error', items: [], error: e.message });
+        }
+        renderBookshelf();
+        if (openFeedName === feed.name) renderReaderModal();
+        return !!cached;
+    }
+}
+
+async function loadOneRss(feed, forceRefresh, cache) {
+    const c = cache[feed.url];
+    const now = Date.now();
+    if (c && !forceRefresh && (now - c.fetchedAt) < CACHE_TTL_MS) {
+        FEED_STATES.set(feed.name, { status: 'ok', items: c.items, fetchedAt: c.fetchedAt, cached: false });
+        renderBookshelf();
+        if (openFeedName === feed.name) renderReaderModal();
+        return true;
+    }
+    try {
+        const items = await fetchFeed(feed);
+        cache[feed.url] = { items, fetchedAt: Date.now() };
+        FEED_STATES.set(feed.name, { status: 'ok', items, fetchedAt: cache[feed.url].fetchedAt, cached: false });
+        renderBookshelf();
+        if (openFeedName === feed.name) renderReaderModal();
+        return true;
+    } catch (e) {
+        if (c) {
+            FEED_STATES.set(feed.name, { status: 'ok', items: c.items, fetchedAt: c.fetchedAt, cached: true, error: e.message });
+        } else {
+            FEED_STATES.set(feed.name, { status: 'error', items: [], error: e.message });
+        }
+        renderBookshelf();
+        if (openFeedName === feed.name) renderReaderModal();
+        return false;
+    }
+}
+
+async function loadAll(forceRefresh = false) {
+    const cache = forceRefresh ? {} : loadCache();
+    const now = Date.now();
+    let done = 0, errs = 0;
+    const total = FEEDS.length;
+    statusText.textContent = `加载 0 / ${total}…`;
+
+    FEEDS.forEach(f => {
+        if (f.type !== 'corl') {
+            const c = cache[f.url];
+            if (c) {
+                const stale = (now - c.fetchedAt) >= CACHE_TTL_MS;
+                FEED_STATES.set(f.name, { status: 'ok', items: c.items, fetchedAt: c.fetchedAt, cached: stale });
+            } else {
+                FEED_STATES.set(f.name, { status: 'loading', items: [] });
+            }
+        }
+    });
+    renderBookshelf();
+
+    const tasks = FEEDS.map(async (f) => {
+        try {
+            const ok = f.type === 'corl'
+                ? await loadCorlYear(f, activeCorlYear, forceRefresh)
+                : await loadOneRss(f, forceRefresh, cache);
+            if (ok === false) errs++;
+        } catch(e) {
+            errs++;
+        } finally {
+            done++;
+            statusText.textContent = `加载 ${done} / ${total}…`;
+        }
+    });
+
+    await Promise.all(tasks);
+    saveCache(cache);
+    statusText.textContent = `完成 · 成功 ${total - errs} / ${total}` + (errs ? ` · 失败 ${errs}` : '');
+}
+
+function rerenderAllFromCache() {
+    renderBookshelf();
+    if (openFeedName) renderReaderModal();
 }
 
 function renderCategoryChips() {
@@ -702,232 +1263,19 @@ function renderCategoryChips() {
             catFilter.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
             chip.classList.add('active');
             currentCat = chip.dataset.cat;
-            applyFilter();
+            renderBookshelf();
         });
     });
 }
 
-async function loadAll(forceRefresh = false) {
-    const cache = forceRefresh ? {} : loadCache();
-    const now = Date.now();
-    let done = 0, errs = 0;
-
-    const rssFeeds = FEEDS.filter(f => f.type === 'rss');
-    const corlFeeds = FEEDS.filter(f => f.type === 'corl');
-    const total = rssFeeds.length + corlFeeds.length;
-
-    statusText.textContent = `加载 0 / ${total}…`;
-
-    // 渲染 CoRL 特殊块并纳入计数
-    const corlPromises = corlFeeds.map(async (f) => {
-        try {
-            const ok = await renderCorl(f, forceRefresh);
-            if (ok === false) errs++;
-        } catch(e) {
-            errs++;
-        } finally {
-            done++;
-            statusText.textContent = `加载 ${done} / ${total}…`;
-        }
-    });
-
-    // stale-while-revalidate：只要有缓存就立刻渲染（哪怕过期），无缓存才显示加载中
-    rssFeeds.forEach(f => {
-        const c = cache[f.url];
-        if (c) {
-            const stale = (now - c.fetchedAt) >= CACHE_TTL_MS;
-            renderFeed(f, { status: 'ok', items: c.items, fetchedAt: c.fetchedAt, cached: stale });
-        } else {
-            renderFeed(f, { status: 'loading' });
-        }
-    });
-
-    // 并发拉取所有 RSS
-    const rssPromises = rssFeeds.map(async (f) => {
-        const c = cache[f.url];
-        if (c && !forceRefresh && (now - c.fetchedAt) < CACHE_TTL_MS) {
-            done++; statusText.textContent = `加载 ${done} / ${total}…`;
-            return;
-        }
-        try {
-            const items = await fetchFeed(f);
-            cache[f.url] = { items, fetchedAt: Date.now() };
-            renderFeed(f, { status: 'ok', items, fetchedAt: cache[f.url].fetchedAt });
-        } catch(e) {
-            errs++;
-            if (c) {
-                renderFeed(f, { status: 'ok', items: c.items, fetchedAt: c.fetchedAt, cached: true, error: e.message });
-            } else {
-                renderFeed(f, { status: 'error', error: e.message });
-            }
-        } finally {
-            done++;
-            statusText.textContent = `加载 ${done} / ${total}…`;
-        }
-    });
-
-    await Promise.all([...corlPromises, ...rssPromises]);
-
-    saveCache(cache);
-    statusText.textContent = `完成 · 成功 ${total - errs} / ${total}` + (errs ? ` · 失败 ${errs}` : '');
-}
-
-// ============== CoRL 年份切换 ==============
-const CORL_YEARS = [2022, 2023, 2024, 2025, 2026];
-const CORL_DEFAULT_YEAR = 2025;
-// 2022/2023 用 v1 API，2024+ 用 v2 API
-const CORL_API = (year) => {
-    const base = year <= 2023 ? 'api.openreview.net' : 'api2.openreview.net';
-    return `https://${base}/notes?content.venueid=robot-learning.org/CoRL/${year}/Conference&limit=1000&offset=0`;
-};
-
-// OpenReview API 无 CORS，必须走代理。带回退链：corsproxy → codetabs → allorigins
-async function fetchOpenReviewJSON(apiUrl) {
-    const attempts = [
-        async () => {
-            const r = await fetchT(`https://corsproxy.io/?url=${encodeURIComponent(apiUrl)}`);
-            if (!r.ok) throw new Error('HTTP ' + r.status);
-            return r.json();
-        },
-        async () => {
-            const r = await fetchT(`https://api.codetabs.com/v1/proxy/?quest=${encodeURIComponent(apiUrl)}`);
-            if (!r.ok) throw new Error('HTTP ' + r.status);
-            return r.json();
-        },
-        async () => {
-            const r = await fetchT(`https://api.allorigins.win/get?url=${encodeURIComponent(apiUrl)}`);
-            if (!r.ok) throw new Error('HTTP ' + r.status);
-            const wrap = await r.json();
-            return JSON.parse(wrap.contents);
-        },
-    ];
-    let lastErr;
-    for (const attempt of attempts) {
-        try { return await attempt(); }
-        catch (e) { lastErr = e; }
-    }
-    throw lastErr || new Error('全部代理失败');
-}
-
-async function fetchCorlYear(year) {
-    const apiUrl = CORL_API(year);
-    const data = await fetchOpenReviewJSON(apiUrl);
-    const notes = data.notes || [];
-    if (notes.length === 0) throw new Error('该届暂无数据');
-    return notes.map(n => {
-        const c = n.content || {};
-        const title = c.title?.value || c.title || '(无标题)';
-        const authors = c.authors?.value || c.authors || [];
-        const abstract = c.abstract?.value || c.abstract || '';
-        const id = n.id;
-        return {
-            title: title,
-            link: `https://openreview.net/forum?id=${id}`,
-            authors: Array.isArray(authors) ? authors.slice(0, 4).join(', ') + (authors.length > 4 ? ' 等' : '') : '',
-            summary: abstract,
-            pubDate: n.cdate ? new Date(n.cdate).toISOString() : '',
-        };
-    });
-}
-
-function renderCorl(feed, forceRefresh) {
-    const id = 'feed-' + feed.name.replace(/\W+/g, '-');
-    let block = document.getElementById(id);
-    if (!block) {
-        block = document.createElement('div');
-        block.className = 'feed-block';
-        block.id = id;
-        block.dataset.category = feed.category;
-        block.dataset.name = feed.name.toLowerCase();
-        container.appendChild(block);
-    }
-
-    // 状态保存在 block 上
-    if (!block._corlYear) block._corlYear = CORL_DEFAULT_YEAR;
-
-    const renderFor = async (year, force) => {
-        block._corlYear = year;
-        const cacheKey = `corl_${year}`;
-        const cache = loadCache();
-        const now = Date.now();
-        const cached = cache[cacheKey];
-
-        const yearTabs = CORL_YEARS.map(y => {
-            const disabled = y === 2026 ? 'disabled' : '';
-            const active = y === year ? 'active' : '';
-            return `<span class="year-chip ${active} ${disabled}" data-year="${y}">${y}</span>`;
-        }).join('');
-
-        const renderBody = (items, meta) => {
-            const body = renderItemList(items, feed.name + '-' + year);
-
-            block.innerHTML = `
-                <div class="feed-head">
-                    <h3 class="feed-title">${escapeHtml(feed.name)}<span class="feed-cat">${escapeHtml(feed.category)}</span></h3>
-                    <div class="feed-meta">${meta}</div>
-                </div>
-                <div class="year-tabs">${yearTabs}</div>
-                ${body}
-            `;
-            // 重新绑定年份点击
-            block.querySelectorAll('.year-chip:not(.disabled)').forEach(chip => {
-                chip.addEventListener('click', () => renderFor(parseInt(chip.dataset.year, 10), false));
-            });
-        };
-
-        // 缓存新鲜 → 直接用，不重拉
-        if (cached && !force && (now - cached.fetchedAt) < CORL_TTL_MS) {
-            renderBody(cached.items, `${year} 届 · 共 ${cached.items.length} 篇 · <span style="color:var(--warning-color)">缓存</span>`);
-            return true;
-        }
-
-        // stale-while-revalidate：有旧缓存先立刻显示，再后台刷新
-        if (cached && !force) {
-            renderBody(cached.items, `${year} 届 · 共 ${cached.items.length} 篇 · <span style="color:var(--text-muted)">刷新中…</span>`);
-        } else {
-            renderBody([], `${year} 届 · <span style="color:var(--text-muted)">加载中…</span>`);
-        }
-        try {
-            const items = await fetchCorlYear(year);
-            cache[cacheKey] = { items, fetchedAt: Date.now() };
-            saveCache(cache);
-            renderBody(items, `${year} 届 · 共 ${items.length} 篇 · 更新于 ${new Date().toLocaleString()}`);
-            return true;
-        } catch(e) {
-            // 失败时若有旧缓存退回
-            if (cached) {
-                renderBody(cached.items, `${year} 届 · <span class="err">刷新失败：${escapeHtml(e.message)}</span> · 显示缓存`);
-                return true;
-            } else {
-                block.innerHTML = `
-                    <div class="feed-head">
-                        <h3 class="feed-title">${escapeHtml(feed.name)}<span class="feed-cat">${escapeHtml(feed.category)}</span></h3>
-                        <div class="feed-meta"><span class="err">${escapeHtml(e.message)}</span></div>
-                    </div>
-                    <div class="year-tabs">${yearTabs}</div>
-                    <div class="feed-empty">加载失败：${escapeHtml(e.message)}</div>
-                `;
-                block.querySelectorAll('.year-chip:not(.disabled)').forEach(chip => {
-                    chip.addEventListener('click', () => renderFor(parseInt(chip.dataset.year, 10), false));
-                });
-                return false;
-            }
-        }
-    };
-
-    return renderFor(block._corlYear, forceRefresh);
-}
-
-// ============== 初始化 ==============
+// ============== 初始化与事件绑定 ==============
 renderCategoryChips();
 renderKwChips();
 document.getElementById('kw-count').textContent = KEYWORDS.length;
 if (KEYWORDS.length > 0) document.getElementById('kw-panel').open = true;
 
 function syncKwOptsUI() {
-    document.querySelectorAll('.kw-opt-btn').forEach(b => {
-        b.classList.toggle('active', b.dataset.scope === KW_OPTS.scope);
-    });
+    document.querySelectorAll('.kw-opt-btn').forEach(b => b.classList.toggle('active', b.dataset.scope === KW_OPTS.scope));
     document.getElementById('kw-wholeword').checked = !!KW_OPTS.wholeWord;
 }
 syncKwOptsUI();
@@ -945,7 +1293,44 @@ document.getElementById('kw-wholeword').addEventListener('change', (e) => {
     rerenderAllFromCache();
 });
 
-loadAll();
+shelfGrid.addEventListener('click', (e) => {
+    const cover = e.target.closest('.book-cover');
+    if (cover) openBookModal(cover.dataset.feed);
+});
+shelfGrid.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+        const cover = e.target.closest('.book-cover');
+        if (cover) { e.preventDefault(); openBookModal(cover.dataset.feed); }
+    }
+});
+
+readerBackdrop.addEventListener('click', closeBookModal);
+readerCloseBtn.addEventListener('click', closeBookModal);
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !modal.hidden) closeBookModal();
+});
+readerRefreshBtn.addEventListener('click', async () => {
+    if (!openFeedName) return;
+    const feed = FEEDS.find(f => f.name === openFeedName);
+    if (!feed) return;
+    if (feed.type === 'corl') {
+        await loadCorlYear(feed, activeCorlYear, true);
+    } else {
+        const cache = loadCache();
+        FEED_STATES.set(feed.name, { status: 'loading', items: [] });
+        renderReaderModal();
+        await loadOneRss(feed, true, cache);
+        saveCache(cache);
+    }
+});
+readerBody.addEventListener('click', (e) => {
+    const t = e.target.closest('.expand-toggle');
+    if (!t) return;
+    const key = t.dataset.feed;
+    if (EXPANDED.has(key)) EXPANDED.delete(key);
+    else EXPANDED.add(key);
+    renderReaderModal();
+});
 
 document.getElementById('refresh-btn').addEventListener('click', () => loadAll(true));
 
@@ -976,20 +1361,10 @@ document.getElementById('kw-clear').addEventListener('click', () => {
         rerenderAllFromCache();
     }
 });
-
 searchInput.addEventListener('input', (e) => {
     currentSearch = e.target.value.trim().toLowerCase();
     rerenderAllFromCache();
-    applyFilter();
 });
 
-// 展开/收起 全局委托
-document.getElementById('feeds-container').addEventListener('click', (e) => {
-    const t = e.target.closest('.expand-toggle');
-    if (!t) return;
-    const key = t.dataset.feed;
-    if (EXPANDED.has(key)) EXPANDED.delete(key);
-    else EXPANDED.add(key);
-    rerenderAllFromCache();
-});
+loadAll();
 </script>
