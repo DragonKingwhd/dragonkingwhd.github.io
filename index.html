@@ -174,7 +174,7 @@ permalink: /
 }
 .home-globe-stage {
     width: 100%;
-    height: 360px;
+    height: 380px;
     background: transparent;
     cursor: grab;
     touch-action: none;
@@ -208,7 +208,6 @@ permalink: /
 }
 </style>
 
-<script src="https://unpkg.com/topojson-client@3/dist/topojson-client.min.js" defer></script>
 <script src="https://unpkg.com/globe.gl@2/dist/globe.gl.min.js" defer></script>
 <script>
 window.addEventListener('DOMContentLoaded', () => {
@@ -225,27 +224,24 @@ window.addEventListener('DOMContentLoaded', () => {
         .replace(/'/g, '&#39;');
 
     const endpoint = (wrap.getAttribute('data-endpoint') || '').replace(/\/+$/, '');
-    const width = stage.clientWidth || 460;
-    const height = stage.clientHeight || 360;
+    const width = stage.clientWidth || 480;
+    const height = stage.clientHeight || 380;
 
     const globe = Globe()(stage)
         .width(width)
         .height(height)
         .backgroundColor('rgba(0,0,0,0)')
+        .globeImageUrl('https://unpkg.com/three-globe/example/img/earth-blue-marble.jpg')
+        .bumpImageUrl('https://unpkg.com/three-globe/example/img/earth-topology.png')
         .showAtmosphere(true)
-        .atmosphereColor('#e7e5e4')
-        .atmosphereAltitude(0.12)
-        // 陆地六边形点阵
-        .hexPolygonResolution(3)
-        .hexPolygonMargin(0.35)
-        .hexPolygonColor(() => '#d6d3cd')
-        .hexPolygonAltitude(0.004)
+        .atmosphereColor('#93c5fd')
+        .atmosphereAltitude(0.15)
         // 贴地闪烁光点 + 悬停气泡
         .pointLat('lat')
         .pointLng('lng')
-        .pointAltitude(0.008)
-        .pointRadius((d) => Math.min(0.55, 0.25 + Math.log10((d.visits || 1) + 1) * 0.14))
-        .pointColor(() => '#ea580c')
+        .pointAltitude(0.01)
+        .pointRadius((d) => Math.min(0.6, 0.28 + Math.log10((d.visits || 1) + 1) * 0.14))
+        .pointColor(() => '#ff5722')
         .pointLabel((d) => `
             <div class="globe-tooltip">
                 <div><b>${escapeHtml(d.city)}</b>${d.country && d.city !== d.country ? ` · ${escapeHtml(d.country)}` : ''}</div>
@@ -255,40 +251,25 @@ window.addEventListener('DOMContentLoaded', () => {
         // 持续脉冲闪烁光环
         .ringLat('lat')
         .ringLng('lng')
-        .ringColor(() => (t) => `rgba(234, 88, 12, ${Math.pow(1 - t, 1.5)})`)
-        .ringMaxRadius(3.2)
+        .ringColor(() => (t) => `rgba(255, 112, 67, ${Math.pow(1 - t, 1.4)})`)
+        .ringMaxRadius(3.5)
         .ringPropagationSpeed(1.8)
         .ringRepeatPeriod((d) => 900 + (Math.abs(Math.round((d.lat || 0) * 17 + (d.lng || 0) * 31)) % 700));
 
-    // 浅暖白球面材质，完全融入博客浅色背景
     const mat = globe.globeMaterial();
-    if (mat && mat.color) {
-        mat.color.set('#f7f6f2');
-        mat.emissive.set('#ece9e1');
-        mat.emissiveIntensity = 0.35;
-        mat.shininess = 6;
+    if (mat) {
+        mat.shininess = 12;
     }
-
-    // 加载世界陆地轮廓并渲染为浅色点阵
-    fetch('https://unpkg.com/world-atlas@2/countries-110m.json')
-        .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
-        .then((world) => {
-            if (typeof topojson !== 'undefined') {
-                const countries = topojson.feature(world, world.objects.countries);
-                globe.hexPolygonsData(countries.features);
-            }
-        })
-        .catch(() => {});
 
     // 自动旋转 + 人工拖动/缩放干预，松手 2.5s 后恢复自转
     const controls = globe.controls();
     controls.enableZoom = true;
     controls.enableRotate = true;
-    controls.minDistance = 150;
-    controls.maxDistance = 480;
+    controls.minDistance = 155;
+    controls.maxDistance = 500;
     controls.autoRotate = true;
     controls.autoRotateSpeed = 0.65;
-    globe.pointOfView({ lat: 30, lng: 110, altitude: 2.05 });
+    globe.pointOfView({ lat: 30, lng: 110, altitude: 2.35 });
 
     let resumeTimer = null;
     controls.addEventListener('start', () => {
