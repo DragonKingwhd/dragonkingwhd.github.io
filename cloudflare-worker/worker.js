@@ -10,6 +10,34 @@ const COUNTRY_CENTROIDS = {
   KR: [35.9, 127.76], HK: [22.31, 114.16], TW: [23.69, 120.96],
   IN: [20.59, 78.96], RU: [61.52, 105.31], BR: [-14.23, -51.92],
   NL: [52.13, 5.29], SE: [60.12, 18.64], CH: [46.81, 8.22],
+  AE: [23.42, 53.85],
+};
+
+const CITY_CENTROIDS = {
+  "Tokyo": [35.68, 139.77],
+  "Osaka": [34.69, 135.50],
+  "Hong Kong": [22.32, 114.17],
+  "Taipei": [25.03, 121.57],
+  "Kaohsiung": [22.63, 120.30],
+  "Singapore": [1.35, 103.82],
+  "Seoul": [37.57, 126.98],
+  "Beijing": [39.90, 116.41],
+  "Shanghai": [31.23, 121.47],
+  "Shenzhen": [22.54, 114.06],
+  "Guangzhou": [23.13, 113.26],
+  "Hangzhou": [30.27, 120.15],
+  "Los Angeles": [34.05, -118.24],
+  "San Jose": [37.34, -121.89],
+  "San Francisco": [37.77, -122.42],
+  "New York": [40.71, -74.01],
+  "Seattle": [47.61, -122.33],
+  "Ashburn": [39.04, -77.49],
+  "Reston": [38.96, -77.36],
+  "Floris": [38.94, -77.41],
+  "Dubai": [25.20, 55.27],
+  "Frankfurt am Main": [50.11, 8.68],
+  "Paris": [48.86, 2.35],
+  "London": [51.51, -0.13],
 };
 
 const ALLOWED_RSS_HOSTS = new Set([
@@ -447,10 +475,11 @@ async function handleVisitors(request, env) {
       totalVisits += Number(row.visits || 0);
       if (row.country) countries.add(row.country);
 
-      let pLat = Number(row.lat);
-      let pLng = Number(row.lng);
+      const hasCoords = row.lat !== null && row.lat !== undefined && row.lng !== null && row.lng !== undefined;
+      let pLat = hasCoords ? Number(row.lat) : NaN;
+      let pLng = hasCoords ? Number(row.lng) : NaN;
       if (!Number.isFinite(pLat) || !Number.isFinite(pLng)) {
-        const fallback = COUNTRY_CENTROIDS[row.country];
+        const fallback = CITY_CENTROIDS[row.city] || COUNTRY_CENTROIDS[row.country];
         if (!fallback) continue;
         [pLat, pLng] = fallback;
       }
@@ -476,7 +505,7 @@ async function handleVisitors(request, env) {
         status: 200,
         headers: {
           "Content-Type": "application/json; charset=utf-8",
-          "Cache-Control": "public, max-age=300",
+          "Cache-Control": "public, max-age=60",
           ...corsHeaders(origin || "https://dragonkingai.com"),
         },
       }
