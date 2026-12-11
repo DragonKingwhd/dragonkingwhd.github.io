@@ -20,6 +20,8 @@ CREATE TABLE IF NOT EXISTS visit_logs (
   ip TEXT NOT NULL,
   country TEXT DEFAULT '',
   city TEXT DEFAULT '',
+  lat REAL,
+  lng REAL,
   page_url TEXT DEFAULT '',
   page_title TEXT DEFAULT '',
   notified INTEGER DEFAULT 0,
