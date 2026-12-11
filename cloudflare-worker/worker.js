@@ -3,6 +3,15 @@ const ALLOWED_ORIGINS = new Set([
   "https://www.dragonkingai.com",
 ]);
 
+const COUNTRY_CENTROIDS = {
+  CN: [35.86, 104.19], US: [37.09, -95.71], JP: [36.2, 138.25],
+  GB: [55.37, -3.43], DE: [51.16, 10.45], FR: [46.22, 2.21],
+  CA: [56.13, -106.34], AU: [-25.27, 133.77], SG: [1.35, 103.82],
+  KR: [35.9, 127.76], HK: [22.31, 114.16], TW: [23.69, 120.96],
+  IN: [20.59, 78.96], RU: [61.52, 105.31], BR: [-14.23, -51.92],
+  NL: [52.13, 5.29], SE: [60.12, 18.64], CH: [46.81, 8.22],
+};
+
 const ALLOWED_RSS_HOSTS = new Set([
   "www.science.org",
   "www.nature.com",
@@ -365,6 +374,10 @@ async function handleVisit(request, env, ctx) {
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
   const country = request.cf?.country || "";
   const city = request.cf?.city || "";
+  const rawLat = Number.parseFloat(request.cf?.latitude);
+  const rawLng = Number.parseFloat(request.cf?.longitude);
+  const lat = Number.isFinite(rawLat) ? rawLat : null;
+  const lng = Number.isFinite(rawLng) ? rawLng : null;
   const now = new Date();
   const nowIso = now.toISOString();
   const oneDayAgoIso = new Date(now.getTime() - 24 * 60 * 60 * 1000).toISOString();
@@ -378,10 +391,10 @@ async function handleVisit(request, env, ctx) {
   const notified = recentNotified ? 0 : 1;
 
   await env.DB.prepare(
-    `INSERT INTO visit_logs (ip, country, city, page_url, page_title, notified, created_at)
-     VALUES (?, ?, ?, ?, ?, ?, ?)`
+    `INSERT INTO visit_logs (ip, country, city, lat, lng, page_url, page_title, notified, created_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`
   )
-    .bind(ip, country, city, pageUrl, pageTitle, notified, nowIso)
+    .bind(ip, country, city, lat, lng, pageUrl, pageTitle, notified, nowIso)
     .run();
 
   if (notified === 1) {
@@ -401,6 +414,76 @@ async function handleVisit(request, env, ctx) {
   }
 
   return jsonResponse({ ok: true, notified: notified === 1 }, 200, origin);
+}
+
+async function handleVisitors(request, env) {
+  const origin = request.headers.get("Origin");
+  if (origin && !ALLOWED_ORIGINS.has(origin)) {
+    return jsonResponse({ error: "Forbidden origin" }, 403, origin);
+  }
+
+  try {
+    const { results } = await env.DB.prepare(
+      `SELECT
+         country,
+         city,
+         ROUND(AVG(lat), 2) AS lat,
+         ROUND(AVG(lng), 2) AS lng,
+         COUNT(DISTINCT ip) AS visitors,
+         COUNT(*) AS visits,
+         MAX(created_at) AS last_seen
+       FROM visit_logs
+       WHERE country != ''
+       GROUP BY country, city
+       ORDER BY visits DESC
+       LIMIT 300`
+    ).all();
+
+    const points = [];
+    let totalVisits = 0;
+    const countries = new Set();
+
+    for (const row of results || []) {
+      totalVisits += Number(row.visits || 0);
+      if (row.country) countries.add(row.country);
+
+      let pLat = Number(row.lat);
+      let pLng = Number(row.lng);
+      if (!Number.isFinite(pLat) || !Number.isFinite(pLng)) {
+        const fallback = COUNTRY_CENTROIDS[row.country];
+        if (!fallback) continue;
+        [pLat, pLng] = fallback;
+      }
+
+      points.push({
+        country: row.country,
+        city: row.city || row.country,
+        lat: pLat,
+        lng: pLng,
+        visitors: Number(row.visitors || 1),
+        visits: Number(row.visits || 1),
+        last_seen: row.last_seen,
+      });
+    }
+
+    return new Response(
+      JSON.stringify({
+        total_visits: totalVisits,
+        country_count: countries.size,
+        points,
+      }),
+      {
+        status: 200,
+        headers: {
+          "Content-Type": "application/json; charset=utf-8",
+          "Cache-Control": "public, max-age=300",
+          ...corsHeaders(origin || "https://dragonkingai.com"),
+        },
+      }
+    );
+  } catch {
+    return jsonResponse({ error: "Failed to load visitor stats" }, 500, origin || "https://dragonkingai.com");
+  }
 }
 
 async function handleLogs(request, env) {
@@ -535,6 +618,10 @@ export default {
 
     if (url.pathname === "/api/visit" && request.method === "POST") {
       return handleVisit(request, env, ctx);
+    }
+
+    if (url.pathname === "/api/visitors" && request.method === "GET") {
+      return handleVisitors(request, env);
     }
 
     if (url.pathname === "/api/logs" && request.method === "GET") {
