@@ -1,9 +1,29 @@
 {
-  "generated_at": "2026-12-16T08:13:20Z",
+  "generated_at": "2026-12-16T20:32:10Z",
   "feeds": {
     "Science Robotics": {
       "ok": true,
       "items": [
+        {
+          "title": "Ten years of soft robotics growth",
+          "link": "https://www.science.org/doi/abs/10.1126/scirobotics.ael7360?af=R",
+          "pubDate": "2026-12-16T08:00:00Z",
+          "summary": "Science Robotics, Volume 11, Issue 121, December 2026.",
+          "authors": "Kaitlyn P. Becker, Kevin Chen, Kyujin Cho, Rebecca Kramer-Bottiglio, Carmel Majidi, Jamie Paik, Michael Tolley, Robert J. Wood",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": ""
+        },
+        {
+          "title": "Ten years of advances in field robotics",
+          "link": "https://www.science.org/doi/abs/10.1126/scirobotics.aem4746?af=R",
+          "pubDate": "2026-12-16T08:00:00Z",
+          "summary": "Science Robotics, Volume 11, Issue 121, December 2026.",
+          "authors": "Robin R. Murphy",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": ""
+        },
         {
           "title": "Robot learning: From the decade of action to the decade of interaction",
           "link": "https://www.science.org/doi/abs/10.1126/scirobotics.aej9312?af=R",
@@ -70,6 +90,66 @@
       "ok": true,
       "items": [
         {
+          "title": "A thank you to our referees",
+          "link": "https://www.nature.com/articles/s42256-026-01371-0",
+          "pubDate": "2026-12-16T00:00:00Z",
+          "summary": "Nature Machine Intelligence, Published online: 16 December 2026; doi:10.1038/s42256-026-01371-0 AI tools are now used in most parts of the scientific process, including peer review. Here, we reflect on the enduring value of human judgement, expertise and community engagement in maintaining trust in science, and offer guidance for our referees.",
+          "authors": "",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": ""
+        },
+        {
+          "title": "Methodological guidelines for reproducible empirical research with large language models as research subjects",
+          "link": "https://www.nature.com/articles/s42256-026-01355-0",
+          "pubDate": "2026-12-16T00:00:00Z",
+          "summary": "Nature Machine Intelligence, Published online: 16 December 2026; doi:10.1038/s42256-026-01355-0 Ontrup, Aksoy and colleagues propose methodological guidelines for LLMs-as-subjects research, adapting standards from the behavioural sciences and statistics to improve reproducibility and quality of inferences.",
+          "authors": "Greta Ontrup",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": ""
+        },
+        {
+          "title": "AeroACE achieves UAV control with temporal force-gated encoding and an expert dictionary network",
+          "link": "https://www.nature.com/articles/s42256-026-01348-z",
+          "pubDate": "2026-12-16T00:00:00Z",
+          "summary": "Nature Machine Intelligence, Published online: 16 December 2026; doi:10.1038/s42256-026-01348-z Zhou et al. present AeroACE, an unmanned aerial vehicle control method based on force-gated temporal encoding and a dictionary of training environments with the corresponding optimal network parameters.",
+          "authors": "Jundong Zhou",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": ""
+        },
+        {
+          "title": "Cumulative agentic skill creation through autonomous development and evolution",
+          "link": "https://www.nature.com/articles/s42256-026-01350-5",
+          "pubDate": "2026-12-16T00:00:00Z",
+          "summary": "Nature Machine Intelligence, Published online: 16 December 2026; doi:10.1038/s42256-026-01350-5 Huang et al. present CASCADE, a self-evolving multi-agent system for scientific research that builds and consolidates skills through continuous learning and self-reflection. The system outperforms Claude Code, Codex and OpenClaw on a materials science and chemistry benchmark.",
+          "authors": "Xu Huang",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": ""
+        },
+        {
+          "title": "From implicit learning to explicit structural constraints for efficient protein language modeling",
+          "link": "https://www.nature.com/articles/s42256-026-01344-3",
+          "pubDate": "2026-12-16T00:00:00Z",
+          "summary": "Nature Machine Intelligence, Published online: 16 December 2026; doi:10.1038/s42256-026-01344-3 Lingdong Shen et al. present a protein language model called ProteinSage, which integrates predicted structural relationships during pretraining. The method improves structural representations and efficiency, enabling sequence-only discovery of experimentally validated rhodopsins.",
+          "authors": "Lingdong Shen",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": ""
+        },
+        {
+          "title": "Soft yet effective robots via holistic co-design",
+          "link": "https://www.nature.com/articles/s42256-026-01357-y",
+          "pubDate": "2026-12-16T00:00:00Z",
+          "summary": "Nature Machine Intelligence, Published online: 16 December 2026; doi:10.1038/s42256-026-01357-y In this Perspective, Stölzle et al. outline how soft robots can be designed for better performance through evaluation, prototyping and co-design.",
+          "authors": "Maximilian Stölzle",
+          "arxiv_url": "https://arxiv.org/abs/2505.03761v2",
+          "pdf_url": "https://arxiv.org/pdf/2505.03761v2.pdf",
+          "project_url": ""
+        },
+        {
           "title": "User-aligned optimization of a compact particle accelerator",
           "link": "https://www.nature.com/articles/s42256-026-01341-6",
           "pubDate": "2026-12-14T00:00:00Z",
@@ -85,66 +165,6 @@
           "pubDate": "2026-12-14T00:00:00Z",
           "summary": "Nature Machine Intelligence, Published online: 14 December 2026; doi:10.1038/s42256-026-01363-0 Lee et al. find that networks trained on millions of face photographs fail to recognize faces from 3D shape alone but can learn face geometry from the emotions of just four individuals, leading to task generalization and more human-like errors.",
           "authors": "Seojin Lee",
-          "arxiv_url": "",
-          "pdf_url": "",
-          "project_url": ""
-        },
-        {
-          "title": "Lessons in foundation models",
-          "link": "https://www.nature.com/articles/s42256-026-01358-x",
-          "pubDate": "2026-12-09T00:00:00Z",
-          "summary": "Nature Machine Intelligence, Published online: 09 December 2026; doi:10.1038/s42256-026-01358-x From atomistic modelling to omics and other data-rich sciences, foundation models are redefining what can be learned from scientific data. Authors of two recent articles examine what the approach could mean for their respective fields, materials science and ecology.",
-          "authors": "",
-          "arxiv_url": "",
-          "pdf_url": "",
-          "project_url": ""
-        },
-        {
-          "title": "Six open questions in machine-learned interatomic potential foundation models",
-          "link": "https://www.nature.com/articles/s42256-026-01324-7",
-          "pubDate": "2026-12-09T00:00:00Z",
-          "summary": "Nature Machine Intelligence, Published online: 09 December 2026; doi:10.1038/s42256-026-01324-7 This Review examines the rise of foundation models for machine-learned interatomic potentials, proposes a working definition for the field, and outlines the key challenges that will shape their future development and application.",
-          "authors": "Isabel Creed",
-          "arxiv_url": "https://arxiv.org/abs/2606.07327v2",
-          "pdf_url": "https://arxiv.org/pdf/2606.07327v2.pdf",
-          "project_url": ""
-        },
-        {
-          "title": "What makes a good research-oriented large language model?",
-          "link": "https://www.nature.com/articles/s42256-026-01354-1",
-          "pubDate": "2026-12-07T00:00:00Z",
-          "summary": "Nature Machine Intelligence, Published online: 07 December 2026; doi:10.1038/s42256-026-01354-1 What makes a good research-oriented large language model?",
-          "authors": "Haoling Zhang",
-          "arxiv_url": "",
-          "pdf_url": "",
-          "project_url": ""
-        },
-        {
-          "title": "Enhancing non-local interaction modelling for ab initio biomolecular calculations and simulations with ViSNet-PIMA",
-          "link": "https://www.nature.com/articles/s42256-026-01367-w",
-          "pubDate": "2026-12-07T00:00:00Z",
-          "summary": "Nature Machine Intelligence, Published online: 07 December 2026; doi:10.1038/s42256-026-01367-w Cui et al. introduce ViSNet-PIMA, an AI model that improves biomolecular simulations by learning long-range interactions between atoms, allowing it to predict molecular energies and forces more accurately than existing approaches. When integrated into an advanced simulation framework, it cuts energy and force prediction errors by more than 50% across diverse protein structures, bringing highly accurate quantum-level simulations closer to routine use in biochemical research.",
-          "authors": "Taoyong Cui",
-          "arxiv_url": "",
-          "pdf_url": "",
-          "project_url": ""
-        },
-        {
-          "title": "Simple three-dimensional pose features support human and machine social scene understanding",
-          "link": "https://www.nature.com/articles/s42256-026-01347-0",
-          "pubDate": "2026-12-07T00:00:00Z",
-          "summary": "Nature Machine Intelligence, Published online: 07 December 2026; doi:10.1038/s42256-026-01347-0 Qin et al. show that simple 3D pose features predict human judgements of social interactions better than most vision models and can improve model alignment with human social perception.",
-          "authors": "Wenshuo Qin",
-          "arxiv_url": "",
-          "pdf_url": "",
-          "project_url": ""
-        },
-        {
-          "title": "Multimodal large language models converge towards the human-like geometry of abstract emotion",
-          "link": "https://www.nature.com/articles/s42256-026-01338-1",
-          "pubDate": "2026-12-04T00:00:00Z",
-          "summary": "Nature Machine Intelligence, Published online: 04 December 2026; doi:10.1038/s42256-026-01338-1 Du, Lu and colleagues show that multimodal AI models can develop representations of emotion concepts, capturing both emotion categories and dimensions while closely aligning with patterns of activity in the human brain.",
-          "authors": "Changde Du",
           "arxiv_url": "",
           "pdf_url": "",
           "project_url": ""
@@ -222,7 +242,7 @@
           "pubDate": "2026-11-17T00:00:00Z",
           "summary": "Mobile robotic gas distribution mapping (GDM) provides critical situational awareness during emergency responses to hazardous gas releases. However, most systems still rely on teleoperation, limiting scalability and response speed. Autonomous active GDM is challenging in unknown and cluttered environments, because the robot must simultaneously explore traversable space, map the environment, and infer the gas distribution belief from sparse chemical measurements. We address this by formulating active GDM as a next-best-trajectory informative path planning (IPP) problem and develop XIT (Explora…",
           "authors": "Mal Fazliu, Matthew Coombes, Sen Wang, Cunjia Liu",
-          "arxiv_url": "",
+          "arxiv_url": "https://arxiv.org/abs/2602.13739v3",
           "pdf_url": "https://arxiv.org/pdf/2602.13739",
           "project_url": "",
           "author_affiliations": {
@@ -4853,259 +4873,8 @@
       ]
     },
     "端到端小模型 (Edge)": {
-      "ok": true,
-      "items": [
-        {
-          "title": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
-          "link": "https://arxiv.org/abs/2612.25092v1",
-          "pubDate": "2026-12-15T18:43:33Z",
-          "summary": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 model on TinyStories and WikiText-103. Defining rare tokens as a fixed fraction of the vocabulary selects very different shares of token occurrences. We instead use five common limits on the share of training-token occurrences assigned to rare types. At 10,000 steps, Standard BPE has larger rare-target gaps than Shifted and boundary-free BPE at every limit, on both corpora and in all three seeds.…",
-          "authors": "Anastasiia Barkina, Arsenii Varaksin, Dmitrii Koptev, Dmitrii Rovnyago, Vitalii Antipovich",
-          "arxiv_url": "https://arxiv.org/abs/2612.25092v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.25092v1",
-          "project_url": ""
-        },
-        {
-          "title": "BADAS-3-Edge: A Driving World Model That Runs on the Dashcam",
-          "link": "https://arxiv.org/abs/2612.25011v1",
-          "pubDate": "2026-12-15T18:08:54Z",
-          "summary": "Driving world models learn rich representations of how scenes evolve, and models built on them can anticipate collisions, predict future trajectories and estimate ego-motion from a single dashcam. Their size, input resolution and per-frame window recomputation, however, put them far beyond the inexpensive processors inside production dashcams. We present BADAS-3-Edge, a 29M-parameter causal video transformer that carries all four outputs of the 1.04B-parameter BADAS-3.0 model (collision risk, six candidate trajectories with a selector, ego pose and speed) onto a dashcam with a 1 GB NPU. The s…",
-          "authors": "Roni Goldshmidt, Yossi Kindi, Hamish Scott, Lorenzo Niccolini",
-          "arxiv_url": "https://arxiv.org/abs/2612.25011v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.25011v1",
-          "project_url": ""
-        },
-        {
-          "title": "Weight-Space In-Context Reinforcement Learning",
-          "link": "https://arxiv.org/abs/2612.24990v1",
-          "pubDate": "2026-12-15T17:55:45Z",
-          "summary": "Supervised in-context reinforcement learning (ICRL) agents--such as Algorithm Distillation (AD), Decision-Pretrained Transformers (DPT), and Recurrent Algorithm Distillation (RAD)--invoke a sequence model at every control step, even when consecutive actions rely on the same task information. We ask what happens when a context model trained purely on offline action trajectories produces an executable policy in weight space rather than a single action, and how long that policy can act independently between refreshes. In Weight-Space In-Context Reinforcement Learning, a frozen experience encoder…",
-          "authors": "Dan Qiao",
-          "arxiv_url": "https://arxiv.org/abs/2612.24990v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.24990v1",
-          "project_url": ""
-        },
-        {
-          "title": "Decoding Face Verification Decisions: A Locally Interpretable Boosted Features Approach in Video Archive Documentation",
-          "link": "https://arxiv.org/abs/2612.24950v1",
-          "pubDate": "2026-12-15T17:35:14Z",
-          "summary": "Film and video archives hold vast collections of historically relevant content, and the (co-)appearance of specific persons is often one of the most interesting properties. However, while archive documentation often only provides a list of persons on item level, it is often desired to have more detailed metadata, describing which person is depicted in the content (and if so, where). So in this extended version of our conference paper from CBMI 2023 we obtain a set of sample images from web searches based on person names mentioned in the documentation, perform a face verification task using an…",
-          "authors": "Martin Winter, Helmut Neuschmied, Werner Bailer",
-          "arxiv_url": "https://arxiv.org/abs/2612.24950v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.24950v1",
-          "project_url": ""
-        },
-        {
-          "title": "ToMATOS: Tokens Meaningfully Aligned to Object Semantics",
-          "link": "https://arxiv.org/abs/2612.24770v1",
-          "pubDate": "2026-12-15T16:09:13Z",
-          "summary": "Fixed-grid tokenization in vision transformers partitions images independent of their visual structure and disregard visual boundaries. This mismatch to actual image semantics limits their representation ability, with information of different object and background features bleeding into a single token. We introduce ToMATOS, an efficient, differentiable tokenization framework that represents images using content-adaptive region tokens with granular control. ToMATOS combines a lightweight feature extractor with a GPU-efficient feature clustering, resulting in a flexible and semantically meaning…",
-          "authors": "Shubham Dokania, Nhi Pham, Philipp Slusallek, Bernt Schiele, Jonas Fischer",
-          "arxiv_url": "https://arxiv.org/abs/2612.24770v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.24770v1",
-          "project_url": "https://github.com/shubham1810/ToMATOS/"
-        },
-        {
-          "title": "Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle",
-          "link": "https://arxiv.org/abs/2612.24753v1",
-          "pubDate": "2026-12-15T16:02:47Z",
-          "summary": "In closed-loop driving, end-to-end systems shape not only their future observations but also the behavior of surrounding traffic. Yet existing benchmarks focus primarily on ego-centric measures of task completion, safety, and comfort, leaving their effects on traffic efficiency, kinematic fluctuations, and disturbance evolution insufficiently characterized. We present Scene2Flow, a traffic-aware closed-loop evaluation framework that connects visual policy execution with multiscale traffic-impact analysis. Built on a high-fidelity 3D Gaussian Splatting simulator, it combines operationally vali…",
-          "authors": "Yuanbiao Cao, Siying Li, Yujia Zhao, Tong Nie, Xiaocong Zhao, Jie Sun, Peng Hang, Jian Sun, Haotian Shi",
-          "arxiv_url": "https://arxiv.org/abs/2612.24753v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.24753v1",
-          "project_url": ""
-        },
-        {
-          "title": "Think, SteerACT, and Verify: Orchestrating Intent-Driven Robot Systems in Real Time",
-          "link": "https://arxiv.org/abs/2612.24688v1",
-          "pubDate": "2026-12-15T15:35:24Z",
-          "summary": "End-to-end robot foundation models, such as vision-language-action (VLA) and world action models (WAMs), face two bottlenecks in long-horizon manipulation. First, fine-tuning pretrained backbones on robot data causes catastrophic forgetting. Second, jointly training vision, language, and action in one model creates prohibitive data demands. Meanwhile, existing hierarchical or modular pipelines remain cumbersome, relying on heavy VLA/WAM controllers or complex external toolchains with high latency. To address these limitations, we present Think, SteerACT, and Verify (TSV), a lightweight dual-t…",
-          "authors": "Qianpu Sun, Jiajun Li, Ying Li, Ning Chen, He Zhang, Shanghang Zhang, Sirui Han",
-          "arxiv_url": "https://arxiv.org/abs/2612.24688v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.24688v1",
-          "project_url": ""
-        },
-        {
-          "title": "QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery",
-          "link": "https://arxiv.org/abs/2612.24643v1",
-          "pubDate": "2026-12-15T15:13:23Z",
-          "summary": "Sparse mixture-of-experts (MoE) models activate only a small subset of experts per token but still incurring the full memory overhead of the full expert pool. Static biases provide compact replacements for pruned experts, yet independently optimized biases do not explicitly share recovery parameters across experts. We present QUILT, a recovery framework that replaces each pruned expert with a static bias, learned by parameterized quantum circuits (PQCs) which supply low-weight Pauli expectations. Through observable encoding, a classical encoder maps each expert's mean calibration output to co…",
-          "authors": "Jialiang Tang, Yuan Wei, Longshan Xu, Junyue Ming, Xiaohan Shan, Xiaoming Sun",
-          "arxiv_url": "https://arxiv.org/abs/2612.24643v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.24643v1",
-          "project_url": "https://github.com/JialiangTang/QUILT"
-        },
-        {
-          "title": "Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control",
-          "link": "https://arxiv.org/abs/2612.24638v1",
-          "pubDate": "2026-12-15T15:09:56Z",
-          "summary": "Human-like path-conditioned humanoid locomotion presents two challenges. Local path commands underspecify whole-body coordination, and closed-loop policy adaptation can degrade motion priors learned from human demonstrations. We propose a three-stage framework that transfers human locomotion priors to path-conditioned whole-body control. First, a state-conditioned motion encoder and an auxiliary reconstruction objective learn a control-oriented representation that retains whole-body motion information. Second, cross-condition latent distillation transfers this representation to a path encoder…",
-          "authors": "Hang Zhou, Zhenqi Wei, Peiwen Lin, Chuang Wang",
-          "arxiv_url": "https://arxiv.org/abs/2612.24638v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.24638v1",
-          "project_url": ""
-        },
-        {
-          "title": "Distillation-Based CTDE for Collaborative Transportation of Unknown Objects Across Team Sizes with Local Collision Avoidance",
-          "link": "https://arxiv.org/abs/2612.24553v1",
-          "pubDate": "2026-12-15T14:27:43Z",
-          "summary": "Collaborative carrying is a fundamental activity in everyday life and across a wide range of professional settings. Automating this task with coordinated robot teams can reduce human physical effort and exposure to hazardous working conditions. A key challenge is transporting payloads of diverse shapes and sizes with a varying number of agents while avoiding collisions with the surrounding environment. To address generalisation to unseen payloads, scalability in the team size, and collision avoidance, we propose a Centralised Training with Decentralised Execution (CTDE) algorithm based on tea…",
-          "authors": "Francesca Bray, Cesar Cadena, Marco Hutter",
-          "arxiv_url": "https://arxiv.org/abs/2612.24553v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.24553v1",
-          "project_url": ""
-        },
-        {
-          "title": "CoFa-Plan: Compact Factorized World Models for Generative Visual Planning",
-          "link": "https://arxiv.org/abs/2612.24422v1",
-          "pubDate": "2026-12-15T13:01:30Z",
-          "summary": "Visual goal-conditioned planning depends on the state used for subsequent prediction and action construction. We present CoFa-Plan, a factorized world model and generative planner that carries physical corrections and predicted action consequences into subsequent computation. Training uses physical labels for configuration, dynamics, and relations. At deployment,the planner uses RGB observations, a goal image, and executed actions. Correction writeback retains jointly adjusted configuration, relations, and dynamics offsets in the recurrent state. Predicted-state decoding constructs each actio…",
-          "authors": "Yilun Wu, Yunjian Zhang, Aobo Li, Mu-Jiang-Shan Wang, Mikael Gidlund, Hong-Yu An",
-          "arxiv_url": "https://arxiv.org/abs/2612.24422v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.24422v1",
-          "project_url": ""
-        },
-        {
-          "title": "From Wasserstein Distances to Wasserstein Barycenters: Prediction-Space Ensembling in Set-Valued Knowledge Distillation",
-          "link": "https://arxiv.org/abs/2612.24351v1",
-          "pubDate": "2026-12-15T12:14:06Z",
-          "summary": "Distilling a model that predicts entire cell populations requires a student to reproduce a set of gene expression profiles. A common strategy is to refine the loss, on the premise that it compares the two sets too coarsely. Yet the primary score on our perturbation benchmark measures only the correlation of mean changes in expression. Variation across training runs accounts for an estimated quarter of the gap to perfect correlation. We therefore propose Distill, Then Average, which pools the predictions of students trained with the same moment matching loss and different random seeds. The poo…",
-          "authors": "Pengcheng Xu, Wenbo Zhang, Jing Zhang",
-          "arxiv_url": "https://arxiv.org/abs/2612.24351v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.24351v1",
-          "project_url": "https://github.com/explcre/wasserstein-ensemble-set-distillation"
-        },
-        {
-          "title": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
-          "link": "https://arxiv.org/abs/2612.24279v1",
-          "pubDate": "2026-12-15T11:34:58Z",
-          "summary": "Autonomous driving is multimodal, and modern end-to-end planners, including vision-language-action (VLA) models that write plans as text, output trajectory distributions; yet a vehicle executes one plan, so the core problem is extracting the best one. Pointwise averaging is the natural start: the mean minimizes expected squared error, and averaging across diverse models cancels errors that extra samples from one model cannot. When samples split into distinct maneuvers, such as turning left or right, however, the mean is an unsafe compromise. A coding agent with tools judges such scenes well b…",
-          "authors": "Weicheng Zheng, Qiao Sun, Bin Zhang, Baoyun Wang, Wenbo Wang, Fei Su, Yin Zhou, Hang Zhao",
-          "arxiv_url": "https://arxiv.org/abs/2612.24279v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.24279v1",
-          "project_url": ""
-        },
-        {
-          "title": "Harf: Bridging the Rendering Gap for Arabic Text in Text-to-Image Diffusion Models",
-          "link": "https://arxiv.org/abs/2612.24234v1",
-          "pubDate": "2026-12-15T11:04:38Z",
-          "summary": "Text rendering in text-to-image diffusion models has advanced substantially. However, existing open-source models struggle with under-represented scripts such as Arabic, even when their text encoders support Arabic, highlighting a gap between language understanding and visual rendering. We introduce HARF, a two-stage training framework that enables pretrained diffusion models to natively render realistic Arabic text using only synthetic data. In the first stage, we teach the model Arabic letter-forms through glyph-conditioned fine-tuning. To preserve stylistic diversity and existing English c…",
-          "authors": "Youssef Mohamed, Mohamed Elhoseiny, Abdelrahman Eldesokey",
-          "arxiv_url": "https://arxiv.org/abs/2612.24234v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.24234v1",
-          "project_url": ""
-        },
-        {
-          "title": "Bee: Budget-Constrained Execution for Multimodal Agents",
-          "link": "https://arxiv.org/abs/2612.24218v1",
-          "pubDate": "2026-12-15T10:55:43Z",
-          "summary": "Multimodal agent workflows can use different models, tools, and configurations to execute the same operations. A choice at one step affects both the evidence available downstream and the budget left for execution. We present Bee, a budget-aware framework that separates planned operations and dependencies from execution choices, allowing those choices to change as intermediate outputs and actual charges become available. Capability Cells (C-Cells) organize compatible implementations and configurations under common input-output contracts. The Economical Decision Engine (EDE) scores these option…",
-          "authors": "Zhucun Xue, Guangming Yao, Yi Yuan, Jason Li, Yong Liu, Jiangning Zhang",
-          "arxiv_url": "https://arxiv.org/abs/2612.24218v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.24218v1",
-          "project_url": ""
-        },
-        {
-          "title": "Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality",
-          "link": "https://arxiv.org/abs/2612.24210v1",
-          "pubDate": "2026-12-15T10:47:08Z",
-          "summary": "Embodied agents in extended reality (XR) should be able to understand and generate movement, respond to complex requests, and acquire new skills from demonstrations. We propose (1) a modular target architecture connecting multimodal capture, an XR application with a reasoning-enabled motion-language AI core, and embodied output, and (2) a demonstration-based personalization workflow for extending the AI core with new motion skills. Building on Motion-Agent, the AI core combines a reasoning model with a motion-language model for motion-to-text and text-to-motion. An initial offline implementat…",
-          "authors": "Gabriele Bleser-Taetz, Florian Simroth, Janki Dodiya, Armin Grasnick, Bertram Taetz",
-          "arxiv_url": "https://arxiv.org/abs/2612.24210v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.24210v1",
-          "project_url": ""
-        },
-        {
-          "title": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body",
-          "link": "https://arxiv.org/abs/2612.24195v1",
-          "pubDate": "2026-12-15T10:40:52Z",
-          "summary": "Whole-body 3D human mesh recovery pipelines such as SAM~3D~Body have set a strong standard for accurate 3D reconstruction from a single image. Their accelerated successors have aimed at speeding up this reconstruction without sacrificing accuracy. However, they remain architecturally bottlenecked: by decoupling body and hand estimation, these methods encode two high-resolution hand crops per person, decode them separately, and then combine their outputs through heuristic functions. This per-person branching limits not only the throughput, but also the scaling to multi-person scenes. We presen…",
-          "authors": "Dara Varam, Taraneh Aminosharieh Najafi, David Atienza",
-          "arxiv_url": "https://arxiv.org/abs/2612.24195v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.24195v1",
-          "project_url": ""
-        },
-        {
-          "title": "From Offline Trajectories to Online Adaptation: A Multimodal JEPA Pretraining Study on Pokemon Red",
-          "link": "https://arxiv.org/abs/2612.24160v1",
-          "pubDate": "2026-12-15T10:16:56Z",
-          "summary": "We study self-supervised pretraining for reinforcement learning in a long-horizon, partially-observable environment (Pokemon Red). A multimodal JEPA encoder fusing pixels and game RAM is pretrained on offline trajectories and used as a frozen feature extractor for downstream PPO. On 48 held-out starting states never seen during training, frozen JEPA outperforms generic vision pretraining (DINOv3), random initialization, and full-encoder fine-tuning by 2--8$\\times$ in cumulative reward. Initializing JEPA from DINOv3 weights yields OOD performance comparable in mean to end-to-end DreamerV3 ($4.…",
-          "authors": "Stefano Campese, Alessandro Moschitti",
-          "arxiv_url": "https://arxiv.org/abs/2612.24160v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.24160v1",
-          "project_url": ""
-        },
-        {
-          "title": "NavHumans: Safety-Critical Pedestrian Scenarios for Post-Training and Closed-Loop Evaluation",
-          "link": "https://arxiv.org/abs/2612.24126v1",
-          "pubDate": "2026-12-15T09:54:50Z",
-          "summary": "End-to-end driving planners are trained and evaluated on real-world logs recorded under safe, everyday driving, which rarely contain safety-critical scenarios such as a pedestrian stepping out from behind a parked vehicle or crossing outside a marked crosswalk. In NAVSIM v1, only 3.5% of training sequences contain a pedestrian crossing event, and a much smaller percentage happen outside of designated locations such as crosswalks---too few to provide a reliable training signal for high-risk contexts. We introduce NavHumans, a benchmark and data generator for pedestrian-ego conflicts in photore…",
-          "authors": "Mariia Gladkova, Jens Petersen, Shashanka Venkataramanan, Davide Abati, Daniel Cremers, Amirhossein Habibian",
-          "arxiv_url": "https://arxiv.org/abs/2612.24126v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.24126v1",
-          "project_url": ""
-        },
-        {
-          "title": "Modular OCR Using Web Scraping Data",
-          "link": "https://arxiv.org/abs/2612.24110v1",
-          "pubDate": "2026-12-15T09:45:37Z",
-          "summary": "This paper explores the effectiveness of traditional (modular) Optical Character Recognition (OCR) pipelines compared to Large Vision Language Models (LVLMs), particularly in terms of robustness, accuracy, and resource efficiency. We propose leveraging web-generated datasets to train OCR systems, highlighting the rich diversity of layouts, styles, and linguistic variations offered by web content. Our approach shows that web scraping with smart augmentations can generate diverse OCR training datasets for training modular OCR. Acquiring website screenshots for modular OCR training has yet to be…",
-          "authors": "Guy Gisfan, Eli O. David, Nathan S. Netanyahu",
-          "arxiv_url": "https://arxiv.org/abs/2612.24110v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.24110v1",
-          "project_url": ""
-        },
-        {
-          "title": "A Shared Vocabulary for Latent Thoughts: Training-Free Cross-Model Transfer of Intermediate Representations via Jacobian-Lens Directions",
-          "link": "https://arxiv.org/abs/2612.24054v1",
-          "pubDate": "2026-12-15T09:07:54Z",
-          "summary": "Can one language model supply an intermediate entity that another model uses to answer a different question? We express a source activation in a fixed dictionary of country names using Jacobian-lens (J-lens) directions. We replace the corresponding coefficients at the last prompt position in a second model, without fitting a cross-model map. On synthetic two-hop questions that both models initially answer correctly, the recipient switches to the source country's attribute in 23-48% of cases across 16 directed model pairs from four families. Random bases yield at most 1.35%. When the two quest…",
-          "authors": "Julian Serdyuk, Roman Ischenko",
-          "arxiv_url": "https://arxiv.org/abs/2612.24054v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.24054v1",
-          "project_url": ""
-        },
-        {
-          "title": "STAR: Stratified Invariance and Action Refinement Empower Tiny Policies to Rival Billion-Parameter VLAs",
-          "link": "https://arxiv.org/abs/2612.23995v1",
-          "pubDate": "2026-12-15T08:25:12Z",
-          "summary": "Billion-parameter vision-language-action (VLA) models demand server GPUs yet degrade under visual shifts, while sub-million-parameter policies fail under appearance changes despite distillation, and augmentation leaves intra-group collapse and action drift unresolved. We present STAR (STratified invariance and Action Refinement), learning robustness from clean demonstrations alone by using each clean view to teach its online-corrupted copy. Stratified Invariance Distillation (SID) aligns clean and corrupted pre-fusion features with task-camera-stratified variance and covariance penalties to p…",
-          "authors": "Yukun Zuo, Xinyuan Yuan, Wandong Zhang, Kailun Yang, Zhao Chen, Jie Fu",
-          "arxiv_url": "https://arxiv.org/abs/2612.23995v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.23995v1",
-          "project_url": ""
-        },
-        {
-          "title": "Separate Changes from Differences: Common-Feature Learning for Multimodal Remote Sensing Change Detection",
-          "link": "https://arxiv.org/abs/2612.23991v1",
-          "pubDate": "2026-12-15T08:20:13Z",
-          "summary": "Multimodal change detection is essential for Earth observation yet remains challenging due to pervasive spatial misregistration and domain discrepancies. Existing approaches either address these issues in isolation or struggle to exploit Vision Foundation Models (VFMs) under severe cross-sensor domain shifts. We propose CoReFlow, a unified framework that bridges cross-sensor gaps by coupling common-feature representation learning (CFRL) with bidirectional flow matching. In CoReFlow, a generative reconstruction paradigm with dual modality-specific decoders and a re-encoding consistency loop dr…",
-          "authors": "Kan Wei, Jiahui Cui, Enze Zhu, Yichang Luo, Haoran Zhou, Lei Wang, Xinyu Zhao, Gemine Vivone, Jing Yao",
-          "arxiv_url": "https://arxiv.org/abs/2612.23991v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.23991v1",
-          "project_url": ""
-        },
-        {
-          "title": "ParkFlow: Stabilization-Aware Flow Matching for End-to-End Autonomous Parking",
-          "link": "https://arxiv.org/abs/2612.23959v1",
-          "pubDate": "2026-12-15T07:56:36Z",
-          "summary": "Autonomous parking requires precise, temporally stable, goal-consistent, and efficient closed-loop control under tight geometric constraints. Existing end-to-end parking policies are commonly trained using deterministic regression, while generative policies provide an alternative for modeling conditional control distributions. Parking demonstrations may contain heterogeneous corrective behaviors, for which point-estimation policies can produce averaged or inconsistent controls. Rectified Flow provides an ODE-based approach to conditional control generation, but applying a naive flow-based pol…",
-          "authors": "Sai Li, Rui Yu, Wenhao Yu, Guanting Ye, Junrui Zhang, Mingkai Li, Jianmin Ji",
-          "arxiv_url": "https://arxiv.org/abs/2612.23959v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.23959v1",
-          "project_url": ""
-        },
-        {
-          "title": "SpeCo: Unifying Draft Model Training for Speculative Decoding",
-          "link": "https://arxiv.org/abs/2612.23918v1",
-          "pubDate": "2026-12-15T07:27:51Z",
-          "summary": "Speculative decoding accelerates large language model (LLM) inference and rollout-intensive workflows such as reinforcement learning (RL). However, newly released target models require standalone drafter training, while policy updates during RL may rapidly degrade fixed drafters. We introduce SpeCo, a unified framework supporting both standalone pre-training and online co-training alongside iteratively updated RL policies. For standalone training, SpeCo decouples target feature generation from drafter optimization via asynchronous execution and reference-based delivery. For online co-training…",
-          "authors": "Peixiang Tan, Shuang Li, Runping Chen, Shuai Yuan, Jihuan Li, Yiran Xiong, Hengan Zhou, Minjie Zhang, Zeyong Cai, Yunxing Chen, Beirong Zhou, Meiqing Zhang",
-          "arxiv_url": "https://arxiv.org/abs/2612.23918v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.23918v1",
-          "project_url": "https://github.com/verl-project/verl-SpeCo"
-        }
-      ]
+      "ok": false,
+      "items": []
     }
   }
 }
