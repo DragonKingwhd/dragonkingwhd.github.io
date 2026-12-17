@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:00:47Z",
+  "generated_at": "2026-12-17T21:36:37Z",
   "feeds": {
     "Science Robotics": {
       "ok": true,
@@ -274,7 +274,7 @@
           "pubDate": "2026-11-17T00:00:00Z",
           "summary": "Mobile robotic gas distribution mapping (GDM) provides critical situational awareness during emergency responses to hazardous gas releases. However, most systems still rely on teleoperation, limiting scalability and response speed. Autonomous active GDM is challenging in unknown and cluttered environments, because the robot must simultaneously explore traversable space, map the environment, and infer the gas distribution belief from sparse chemical measurements. We address this by formulating active GDM as a next-best-trajectory informative path planning (IPP) problem and develop XIT (Explora…",
           "authors": "Mal Fazliu, Matthew Coombes, Sen Wang, Cunjia Liu",
-          "arxiv_url": "https://arxiv.org/abs/2602.13739v3",
+          "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2602.13739",
           "project_url": "",
           "author_affiliations": {
@@ -853,7 +853,7 @@
           "pubDate": "2026-12-10T00:00:00Z",
           "summary": "Rigid bodies constitute the smallest manipulable elements in the real world, and understanding how they physically interact is fundamental to embodied reasoning and robotic manipulation. Thus, accurate detection, segmentation, and tracking of moving rigid bodies are essential for enabling reasoning modules to interpret and act in diverse environments. However, current segmentation models trained on semantic grouping are limited in their ability to provide meaningful interaction-level cues for completing embodied tasks. To address this gap, we introduce MotionBit, a novel concept that defines…",
           "authors": "Howard H. Qian, Kejia Ren, Yu Xiang, Vicente Ordóñez, Kaiyu Hang",
-          "arxiv_url": "",
+          "arxiv_url": "https://arxiv.org/abs/2603.06846v2",
           "pdf_url": "https://arxiv.org/pdf/2603.06846",
           "project_url": "",
           "author_affiliations": {
@@ -880,7 +880,7 @@
           "pubDate": "2026-12-10T00:00:00Z",
           "summary": "LiDAR-based 3D Single Object Tracking (3D SOT) is critical for robotic perception and navigation and aims to localize dynamic objects across frames in sparse point clouds. Existing methods, rooted in the Siamese tracking paradigm from 2D vision, rely on costly dual-input designs and excessive motion modeling guided by template priors, hindering their efficiency. Our in-depth analysis reveals: (i) the template paradigm is redundant, as the previous bounding box center encodes sufficient historical context; (ii) complex motion modeling is unnecessary, as geometric alignment provides adequate mo…",
           "authors": "Zhaofeng Hu, Sifan Zhou, Jiahao Nie, Ziyu Zhao, Weizi Li, Ci‐Jyun Liang",
-          "arxiv_url": "",
+          "arxiv_url": "https://arxiv.org/abs/2609.07738v1",
           "pdf_url": "https://arxiv.org/pdf/2609.07738",
           "project_url": "",
           "author_affiliations": {
@@ -1706,8 +1706,8 @@
           "pubDate": "2026-03-05T03:19:12Z",
           "summary": "The International Journal of Robotics Research, Volume 45, Issue 14, Page 2330-2352, December 2026. Conjoined collaborative robots, functioning as supernumerary robotic bodies (SRBs), can enhance human load tolerance abilities. However, in tasks involving physical interaction with humans, users may still adopt awkward, non-ergonomic postures, which can ...",
           "authors": "Theodora Kastritsi, Marta Lagomarsino, Arash Ajoudani1Human-Robot Interfaces and Interaction Laboratory, 121451Istituto Italiano di Tecnologia, Genoa, Italy",
-          "arxiv_url": "",
-          "pdf_url": "",
+          "arxiv_url": "https://arxiv.org/abs/2601.22672v1",
+          "pdf_url": "https://arxiv.org/pdf/2601.22672v1.pdf",
           "project_url": ""
         },
         {
