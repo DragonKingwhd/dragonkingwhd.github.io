@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:24:27Z",
+  "generated_at": "2026-12-19T02:55:53Z",
   "feeds": {
     "Science Robotics": {
       "ok": true,
@@ -145,8 +145,8 @@
           "pubDate": "2026-12-16T00:00:00Z",
           "summary": "Nature Machine Intelligence, Published online: 16 December 2026; doi:10.1038/s42256-026-01357-y In this Perspective, Stölzle et al. outline how soft robots can be designed for better performance through evaluation, prototyping and co-design.",
           "authors": "Maximilian Stölzle",
-          "arxiv_url": "https://arxiv.org/abs/2505.03761v2",
-          "pdf_url": "https://arxiv.org/pdf/2505.03761v2.pdf",
+          "arxiv_url": "",
+          "pdf_url": "",
           "project_url": ""
         },
         {
@@ -172,12 +172,1338 @@
       ]
     },
     "IEEE T-RO (Trans. Robotics)": {
-      "ok": false,
-      "items": []
+      "ok": true,
+      "items": [
+        {
+          "title": "HEHA: Bounded Suboptimal Planning for Constrained Routing and Its Use in Heterogeneous Multirobot Exploration of Unknown Environments",
+          "link": "https://doi.org/10.1109/tro.2026.3756226",
+          "pubDate": "2026-11-20T00:00:00Z",
+          "summary": "This paper considers the path planning problem for autonomous exploration of an unknown environment using multiple heterogeneous robots such as drones, wheeled, and legged robots, with different capabilities to traverse complex terrains. A key challenge there is to intelligently allocate the robots to the unknown areas to be explored and determine the visiting order of those areas subject to traversability constraints, which leads to a large-scale constrained multiple hamiltonian path problem (mHPP) that needs to be quickly and iteratively solved every time when new space is explored. To addr…",
+          "authors": "Longrui Yang, Yiyu Wang, Jingfan Tang, Yunpeng Lv, Shizhe Zhao, Chao Cao",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2510.04161",
+          "project_url": "",
+          "author_affiliations": {
+            "Longrui Yang": [
+              "Nanyang Technological University (SG)",
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Yiyu Wang": [
+              "Shanghai Jiao Tong University (CN)",
+              "University of Michigan (US)"
+            ],
+            "Jingfan Tang": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Yunpeng Lv": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Shizhe Zhao": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Chao Cao": [
+              "Carnegie Mellon University (US)"
+            ]
+          }
+        },
+        {
+          "title": "Magnetization-Encoded Soft Millirobots: Parametric Decoupling and On-Demand Drug Delivery in Complex Environments",
+          "link": "https://doi.org/10.1109/tro.2026.3755612",
+          "pubDate": "2026-11-20T00:00:00Z",
+          "summary": "Untethered soft millirobots show significant promise for precision biomedicine. However, integrating multimodal locomotion, active functionality, and multi-robot collaboration within a single miniaturized architecture remains fundamentally challenging. In this paper, we propose a magnetically driven soft millirobot system developed based on a design paradigm of synergistic programming of 3D soft structures and spatial magnetization. Leveraging programmable magnetization 3D printing, we replace hardware complexity with magnetization complexity to mathematically govern three cross-domain functi…",
+          "authors": "Shishi Li, Xianghe Meng, Jikun Chen, Jingzhi Jia, Boyu Li, Hui Xie",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": "",
+          "author_affiliations": {
+            "Shishi Li": [
+              "Harbin Institute of Technology (CN)"
+            ],
+            "Xianghe Meng": [
+              "Harbin Institute of Technology (CN)"
+            ],
+            "Jikun Chen": [
+              "Harbin Institute of Technology (CN)"
+            ],
+            "Jingzhi Jia": [
+              "Harbin Institute of Technology (CN)"
+            ],
+            "Boyu Li": [
+              "Harbin Institute of Technology (CN)"
+            ],
+            "Hui Xie": [
+              "Harbin Institute of Technology (CN)"
+            ]
+          }
+        },
+        {
+          "title": "Task-Oriented Assembly and Disassembly of Modular Magnetic Microrobots",
+          "link": "https://doi.org/10.1109/tro.2026.3754500",
+          "pubDate": "2026-11-18T00:00:00Z",
+          "summary": "Untethered microrobots hold great promise for biomedical applications due to their remote actuation and non-invasive access to confined environments. However, achieving reconfigurable morphology and multiple functions to adapt to complex tasks remains challenging. This paper presents a task oriented modular magnetic microrobotic system capable of on demand assembly and disassembly, providing reversible transition between multiple individuals and a collective. By programming different magnetization densities, each microrobot exhibits distinct magnetic responses, enabling selective control unde…",
+          "authors": "Xiaoming Liu, Dan Liu, Zhuo Chen, Qiang Huang, Tatsuo Arai, Toshio Fukuda",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": "",
+          "author_affiliations": {
+            "Xiaoming Liu": [
+              "Beijing Institute of Technology (CN)"
+            ],
+            "Dan Liu": [
+              "Chinese Academy of Sciences (CN)",
+              "Institute of Automation (CN)"
+            ],
+            "Zhuo Chen": [
+              "Beijing Institute of Technology (CN)"
+            ],
+            "Qiang Huang": [
+              "The Hong Kong University of Science and Technology (Guangzhou) (CN)"
+            ],
+            "Tatsuo Arai": [
+              "Beijing Institute of Technology (CN)",
+              "University of Electro-Communications (JP)"
+            ],
+            "Toshio Fukuda": [
+              "Nagoya University (JP)"
+            ]
+          }
+        },
+        {
+          "title": "XIT: Exploration and Exploitation Informed Trees for Active Gas Distribution Mapping in Unknown Environments",
+          "link": "https://doi.org/10.1109/tro.2026.3752250",
+          "pubDate": "2026-11-17T00:00:00Z",
+          "summary": "Mobile robotic gas distribution mapping (GDM) provides critical situational awareness during emergency responses to hazardous gas releases. However, most systems still rely on teleoperation, limiting scalability and response speed. Autonomous active GDM is challenging in unknown and cluttered environments, because the robot must simultaneously explore traversable space, map the environment, and infer the gas distribution belief from sparse chemical measurements. We address this by formulating active GDM as a next-best-trajectory informative path planning (IPP) problem and develop XIT (Explora…",
+          "authors": "Mal Fazliu, Matthew J. Coombes, Sen Wang, Cunjia Liu",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2602.13739",
+          "project_url": "",
+          "author_affiliations": {
+            "Mal Fazliu": [
+              "Loughborough University (GB)"
+            ],
+            "Matthew J. Coombes": [
+              "Loughborough University (GB)"
+            ],
+            "Sen Wang": [
+              "Imperial College London (GB)"
+            ],
+            "Cunjia Liu": [
+              "Loughborough University (GB)"
+            ]
+          }
+        },
+        {
+          "title": "How Dexterous Is Your Robotic Hand? A Model-Based Approach for In-Hand Manipulation and Dexterity Evaluation",
+          "link": "https://doi.org/10.1109/tro.2026.3754504",
+          "pubDate": "2026-11-17T00:00:00Z",
+          "summary": "Dexterity is typically defined as the ability to move a grasped object from a reference pose to any other pose within the hand's workspace. The actions that allow achieving such a property are collectively known as dexterous manipulations: namely, coordinated manipulation, rolling motion, sliding motion, and finger relocation (or finger gaiting). Recent literature is rich with new robotic hand designs and demonstrations of hand-specific dexterous manipulation tasks, often enabled by reinforcement learning methods that require extensive training and data. However, to understand where research…",
+          "authors": "Alessio Giuliani, Carlo Alberto Avizzano, Salvatore D’Avella",
+          "arxiv_url": "",
+          "pdf_url": "https://doi.org/10.1109/tro.2026.3754504",
+          "project_url": "",
+          "author_affiliations": {
+            "Alessio Giuliani": [
+              "Scuola Superiore Sant'Anna (IT)"
+            ],
+            "Carlo Alberto Avizzano": [
+              "Scuola Superiore Sant'Anna (IT)"
+            ],
+            "Salvatore D’Avella": [
+              "Scuola Superiore Sant'Anna (IT)"
+            ]
+          }
+        },
+        {
+          "title": "Transforming Monolithic Foundation Models Into Embodied Multiagent Architectures for Human–Robot Collaboration",
+          "link": "https://doi.org/10.1109/tro.2026.3751844",
+          "pubDate": "2026-11-10T00:00:00Z",
+          "summary": "Foundation models have become central to unifying perception and planning in robotics, yet real-world deployment exposes a mismatch between their monolithic assumption that a single model can handle all cognitive functions and the distributed, dynamic nature of practical service workflows. Vision–language models offer strong semantic understanding but lack embodiment-aware action capabilities while relying on hand-crafted skills. Vision–Language–Action policies enable reactive manipulation but remain brittle across embodiments, weak in geometric grounding, and devoid of proactive collaboratio…",
+          "authors": "Nan Sun, Bo Mao, Yongchang Li, Chenxu Wang, Yanbiao Duan, Tao Zhi",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2512.00797",
+          "project_url": "",
+          "author_affiliations": {
+            "Nan Sun": [
+              "Tsinghua University (CN)"
+            ],
+            "Bo Mao": [
+              "Beijing University of Posts and Telecommunications (CN)"
+            ],
+            "Yongchang Li": [
+              "Tsinghua University (CN)"
+            ],
+            "Chenxu Wang": [
+              "Tsinghua University (CN)"
+            ]
+          }
+        },
+        {
+          "title": "A Self-Interactive Assist-as-Needed Control for Upper Limb Rehabilitation",
+          "link": "https://doi.org/10.1109/tro.2026.3750684",
+          "pubDate": "2026-11-04T00:00:00Z",
+          "summary": "Neurological disorders impair motor function with varying severity across joints. Assistive therapy benefits severely impaired joints, while resistive therapy suits mildly impaired ones. This reported study introduces a self-interactive assist-as-needed (SIAAN) control scheme utilizing virtual tunnels: contact generates assistive torques for severely impaired joints and resistive torques for mildly impaired ones without prior impairment knowledge. This paradigm uniquely transforms the conventional human-robot game into an inter-joint game within the user, inherently transferring the extra vol…",
+          "authors": "Guanyu Chen, Yipeng Huangfu, Mianzhi Zhou, Xiaochen Li, Jacob Rosén",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": "",
+          "author_affiliations": {
+            "Guanyu Chen": [
+              "University of California, Los Angeles (US)"
+            ],
+            "Yipeng Huangfu": [
+              "University of California, Los Angeles (US)"
+            ],
+            "Mianzhi Zhou": [
+              "University of California, Los Angeles (US)"
+            ],
+            "Xiaochen Li": [
+              "University of California, Los Angeles (US)"
+            ],
+            "Jacob Rosén": [
+              "University of California, Los Angeles (US)"
+            ]
+          }
+        },
+        {
+          "title": "A Shared Control Framework for Mobile Robots With Planning-Level Intention Prediction",
+          "link": "https://doi.org/10.1109/tro.2026.3749823",
+          "pubDate": "2026-11-02T00:00:00Z",
+          "summary": "In mobile robot shared control, effectively understanding human motion intention is critical for seamless human-robot collaboration. This paper presents a novel shared control framework with planning-level human intention prediction. It allows the operator to modify the robot's desired path based on inferred short-term motion intention. To represent future motion intentions, we introduce the concept of an intention domain and use it as a constraint for intention-aware path replanning. The intention-domain prediction and path replanning problems are jointly formulated as a Markov Decision Proc…",
+          "authors": "Jinyu Zhang, Lijun Han, Feng Xu Jian, Lingxi Zhang, Hesheng Wang",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2511.08912",
+          "project_url": "",
+          "author_affiliations": {
+            "Jinyu Zhang": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Lijun Han": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Feng Xu Jian": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Lingxi Zhang": [
+              "Huazhong University of Science and Technology (CN)"
+            ],
+            "Hesheng Wang": [
+              "Shanghai Jiao Tong University (CN)"
+            ]
+          }
+        },
+        {
+          "title": "DeFM: Learning Foundation Representations From Depth for Robotics",
+          "link": "https://doi.org/10.1109/tro.2026.3749449",
+          "pubDate": "2026-11-02T00:00:00Z",
+          "summary": "Depth sensors are widely deployed across robotic platforms, and advances in fast, high-fidelity depth simulation have enabled robotic policies trained on depth observations to achieve robust sim-to-real transfer for a wide range of tasks. Despite this, representation learning for depth modality remains underexplored compared to RGB, where large-scale foundation models now define the state of the art. To address this gap, we present DeFM, a self-supervised foundation model trained entirely on depth images for robotic applications. Using a DINO-style self-distillation objective on a curated dat…",
+          "authors": "Manthan Patel, Jonas Frey, Mayank Mittal, Fan Yang, Alexander Hansson, Amir Bar",
+          "arxiv_url": "",
+          "pdf_url": "http://hdl.handle.net/20.500.11850/811071",
+          "project_url": "",
+          "author_affiliations": {
+            "Manthan Patel": [
+              "ETH Zurich (CH)"
+            ],
+            "Jonas Frey": [
+              "University of California, Berkeley (US)"
+            ],
+            "Mayank Mittal": [
+              "ETH Zurich (CH)"
+            ],
+            "Fan Yang": [
+              "ETH Zurich (CH)"
+            ],
+            "Alexander Hansson": [
+              "ETH Zurich (CH)"
+            ],
+            "Amir Bar": [
+              "Imperial College London (GB)"
+            ]
+          }
+        },
+        {
+          "title": "RPT*: Global Planning With Probabilistic Terminals for Target Search in Complex Environments",
+          "link": "https://doi.org/10.1109/tro.2026.3749200",
+          "pubDate": "2026-10-30T00:00:00Z",
+          "summary": "Routing problems such as Hamiltonian Path Problem (HPP), seek a path to visit all the vertices in a graph while minimizing the path cost. This paper studies a variant, HPP with Probabilistic Terminals (HPP-PT), where each vertex has a probability representing the likelihood that the robot's path terminates there, and the objective is to minimize the expected path cost. HPP-PT arises in target object search, where a mobile robot must visit all candidate locations to find an object, and prior knowledge of the object's location is expressed as vertex probabilities. While routing problems have be…",
+          "authors": "Yunpeng Lyu, Chao Cao, Ji Zhang, Howie M. Choset, Zhongqiang Ren",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2601.12701",
+          "project_url": "",
+          "author_affiliations": {
+            "Yunpeng Lyu": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Chao Cao": [
+              "Carnegie Mellon University (US)"
+            ],
+            "Ji Zhang": [
+              "Carnegie Mellon University (US)"
+            ],
+            "Howie M. Choset": [
+              "Carnegie Mellon University (US)"
+            ],
+            "Zhongqiang Ren": [
+              "Shanghai Jiao Tong University (CN)"
+            ]
+          }
+        },
+        {
+          "title": "SCOPE: Surround-View Collision Prediction via Panoramic Oriented TTC Estimation",
+          "link": "https://doi.org/10.1109/tro.2026.3749199",
+          "pubDate": "2026-10-30T00:00:00Z",
+          "summary": "Omnidirectional collision avoidance is a prerequisite for the safe deployment of autonomous mobile robots. While vision-based Time-to-Collision (TTC) methods provide robust collision risk assessment, they are typically limited to monocular forward views and suffer from directional ambiguity. In this paper, we present SCOPE, a panoramic framework that delivers 360° collision risk assessment from surround-view cameras. To achieve this, we design a unified Range View (RV) representation that projects multi-view features into a seamless, continuous domain. Crucially, we introduce Oriented TTC (OT…",
+          "authors": "Chunyu Feng, Yeqiang Qian, Changlin Li, Ming Yang",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": "",
+          "author_affiliations": {
+            "Chunyu Feng": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Yeqiang Qian": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Changlin Li": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Ming Yang": [
+              "Shanghai Jiao Tong University (CN)"
+            ]
+          }
+        },
+        {
+          "title": "Multicopter Reinforcement Learning Control With Safety Guarantees",
+          "link": "https://doi.org/10.1109/tro.2026.3749178",
+          "pubDate": "2026-10-30T00:00:00Z",
+          "summary": "Reinforcement learning (RL) algorithms can offer superior adaptiveness and reduced dependency on accurate system models compared to conventional control schemes; however, such adaptiveness is achieved only when techniques like domain randomization are properly integrated. Moreover, RL control methods often suffer from limited interpretability, lack stability guarantees, and require extensive trial-and-error sampling, hindering their deployment in safety-critical real-world scenarios. In this paper, we propose a robust RL control framework for multicopter systems that ensures stability during…",
+          "authors": "Dafang Yu, Zhe Liu, Hesheng Wang",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": "",
+          "author_affiliations": {
+            "Dafang Yu": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Zhe Liu": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Hesheng Wang": [
+              "Shanghai Jiao Tong University (CN)"
+            ]
+          }
+        },
+        {
+          "title": "VLingNav: Embodied Navigation With Adaptive Reasoning and Visual-Assisted Linguistic Memory",
+          "link": "https://doi.org/10.1109/tro.2026.3747248",
+          "pubDate": "2026-10-26T00:00:00Z",
+          "summary": "Vision-Language-Action (VLA) models have shown promising potential in embodied navigation by unifying perception and planning while inheriting the strong generalization abilities of large Vision-Language Models (VLMs). However, most existing VLA models rely on reactive mappings directly from observations to actions, lacking the explicit reasoning capabilities and persistent memory required for complex, long-horizon navigation tasks. To address these challenges, we propose VLingNav, a VLA model for embodied navigation grounded in linguisticdriven cognition. First, inspired by the dual-process…",
+          "authors": "Shaoan Wang, Yuanfei Luo, Xingyu Chen, Aocheng Luo, Dongyue Li, Chang Liu",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2601.08665",
+          "project_url": "",
+          "author_affiliations": {
+            "Shaoan Wang": [
+              "Peking University (CN)"
+            ],
+            "Yuanfei Luo": [
+              "ByteDance (China) (CN)"
+            ],
+            "Aocheng Luo": [
+              "Peking University (CN)"
+            ],
+            "Dongyue Li": [
+              "Peking University (CN)"
+            ],
+            "Chang Liu": [
+              "Peking University (CN)"
+            ]
+          }
+        },
+        {
+          "title": "HD-SLAM: Hash-Grid-Assisted Photometric-Geometric-Decoupled Continuous Gaussian Splatting SLAM",
+          "link": "https://doi.org/10.1109/tro.2026.3744518",
+          "pubDate": "2026-10-16T00:00:00Z",
+          "summary": "Recent advancements in neural radiance fields and 3D Gaussian splatting have significantly improved robust tracking and high-fidelity reconstruction in visual simultaneous localization and mapping (SLAM). However, existing methods suffer from distorted geometry despite achieving photorealistic appearance, primarily due to the coupling effect of shared 3D Gaussians in photometric and geometric representations. Additionally, the redundancy in millions of 3D Gaussian primitives imposes significant storage overhead, while continuous camera motion remains largely overlooked in current frameworks.…",
+          "authors": "Xuyang Tang, Keyu Chen, Henry Kar Hang Chu, Yuxiang Sun",
+          "arxiv_url": "",
+          "pdf_url": "https://scholars.cityu.edu.hk/ws/files/538121525/TRO_HD_SLAM.pdf",
+          "project_url": "",
+          "author_affiliations": {
+            "Xuyang Tang": [
+              "Hong Kong Polytechnic University (HK)"
+            ],
+            "Keyu Chen": [
+              "City University of Hong Kong (HK)"
+            ],
+            "Henry Kar Hang Chu": [
+              "Hong Kong Polytechnic University (HK)"
+            ],
+            "Yuxiang Sun": [
+              "City University of Hong Kong (HK)"
+            ]
+          }
+        },
+        {
+          "title": "Inverse Dynamic Modeling of Soft Parallel Robots Actuated by Dielectric Elastomer Actuators",
+          "link": "https://doi.org/10.1109/tro.2026.3741520",
+          "pubDate": "2026-10-08T00:00:00Z",
+          "summary": "Soft parallel robots with their manipulation safety and low commercial cost show a promising future for delicate operations and safe human-robot interactions. However, promoting the use of electroactive polymers (EAPs) is still challenging due to the complexity of modelling the multi-actuator collaboration. Taking the viscoelasticity of the material into account, we developed an inverse dynamic model for the collaboration of multiple dielectric elastomer actuators (DEAs). Two DEA-based parallel kinematics robots were designed and fabricated to validate the model. A generic method for fabricat…",
+          "authors": "Jung-Che Chang, Xi Wang, Fengze Yang, Dragos A. Axinte, XI Dong",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": "",
+          "author_affiliations": {
+            "Jung-Che Chang": [
+              "University of Nottingham (GB)"
+            ],
+            "Xi Wang": [
+              "University of Nottingham (GB)"
+            ],
+            "Fengze Yang": [
+              "University of Nottingham (GB)"
+            ],
+            "Dragos A. Axinte": [
+              "University of Nottingham (GB)"
+            ],
+            "XI Dong": [
+              "University of Nottingham (GB)"
+            ]
+          }
+        },
+        {
+          "title": "Design, Control, and Motion Strategy for DELTA: Transformable Multilink Multirotor for Air–Ground Hybrid Locomotion and Manipulation",
+          "link": "https://doi.org/10.1109/tro.2026.3706558",
+          "pubDate": "2026-01-01T00:00:00Z",
+          "summary": "In recent years, multimodal locomotion capabilities have enabled robots to maneuver in both terrestrial and aerial domains. However, most of these robots are designed only for locomotion, and few possess the manipulation capabilities required for practical tasks. By adding a manipulator, ground robots can perform manipulation, and some drones with robotic arms have demonstrated aerial manipulation. Nonetheless, such multirotors cannot be directly used for manipulation on the ground, and this configuration itself is unsuitable for air–ground hybrid locomotion. This is because their thruster-ce…",
+          "authors": "Kazuki Sugihara, Moju Zhao, Takuzumi Nishio, Kei Okada, Masayuki Inaba",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2403.06636",
+          "project_url": "",
+          "author_affiliations": {
+            "Kazuki Sugihara": [
+              "The University of Tokyo (JP)"
+            ],
+            "Moju Zhao": [
+              "The University of Tokyo (JP)"
+            ],
+            "Takuzumi Nishio": [
+              "The University of Tokyo (JP)"
+            ],
+            "Kei Okada": [
+              "The University of Tokyo (JP)"
+            ],
+            "Masayuki Inaba": [
+              "The University of Tokyo (JP)"
+            ]
+          }
+        },
+        {
+          "title": "Human-in-the-Loop Multirobot Information Gathering With Inverse Submodular Maximization",
+          "link": "https://doi.org/10.1109/tro.2026.3738463",
+          "pubDate": "2026-01-01T00:00:00Z",
+          "summary": "In this article, we consider a new type of inverse combinatorial optimization, inverse submodular maximization (ISM), and its application to human-in-the-loop multirobot information gathering. Forward combinatorial optimization, which solves a combinatorial problem given reward- or cost-related parameters, is widely used in multirobot coordination. These parameters are typically designed offline by domain experts and then used for online robot coordination. We consider settings in which human supervisors provide desired path primitives during task execution, and the robots adapt their interna…",
+          "authors": "Guangyao Shi, Shipeng Liu, Ellen Novoseller, Jiazhen Liu, Feifei Qian, Gaurav S. Sukhatme",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2403.10991",
+          "project_url": "",
+          "author_affiliations": {
+            "Guangyao Shi": [
+              "University of Southern California (US)"
+            ],
+            "Shipeng Liu": [
+              "University of Southern California (US)"
+            ],
+            "Ellen Novoseller": [
+              "DEVCOM Army Research Laboratory (US)"
+            ],
+            "Jiazhen Liu": [
+              "Georgia Institute of Technology (US)"
+            ],
+            "Feifei Qian": [
+              "University of Southern California (US)"
+            ],
+            "Gaurav S. Sukhatme": [
+              "University of Southern California (US)"
+            ]
+          }
+        },
+        {
+          "title": "Complete Autonomous Robotic Nasopharyngeal Swab System With Evaluation on a Stochastically Moving Phantom Head",
+          "link": "https://doi.org/10.1109/tro.2026.3686278",
+          "pubDate": "2026-01-01T00:00:00Z",
+          "summary": "The application of autonomous robotics to close-contact healthcare tasks, such as the nasopharyngeal (NP) swab test, has clear potential for reducing infection risks to staff and improving efficiency. We propose a control system that performs the NP swab test with a collaborative manipulator arm, guided by an instrumented end-effector that measures force and visual information. We assume a scenario where the patient is unrestrained, with hardware general enough for other types of close contact tasks. The system employs visual servo control to align the swab with the nostrils. A compliant join…",
+          "authors": "Peter Q. Lee, John S. Zelek, Katja Mombaur",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2408.13100",
+          "project_url": "",
+          "author_affiliations": {
+            "Peter Q. Lee": [
+              "University of Waterloo (CA)"
+            ],
+            "John S. Zelek": [
+              "University of Waterloo (CA)"
+            ],
+            "Katja Mombaur": [
+              "Karlsruhe Institute of Technology (DE)",
+              "University of Waterloo (CA)"
+            ]
+          }
+        },
+        {
+          "title": "Bundle Adjustment in the Eager Mode",
+          "link": "https://doi.org/10.1109/tro.2026.3706557",
+          "pubDate": "2026-01-01T00:00:00Z",
+          "summary": "Bundle adjustment (BA) is a critical technique in various robotic applications such as simultaneous localization and mapping (SLAM), augmented reality (AR), and photogrammetry. BA optimizes parameters such as camera poses and 3-D landmarks to align them with observations. With the growing importance of deep learning in perception systems, there is an increasing need to integrate BA with deep learning frameworks for enhanced reliability and performance. However, widely used C++-based BA libraries, such as GTSAM, g$^{2}$o, and Ceres Solver, lack native integration with modern deep learning libr…",
+          "authors": "Zitong Zhan, Huan Xu, Zihang Fang, Xinpeng Wei, Yaoyu Hu, Chen Wang",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2409.12190",
+          "project_url": "https://github.com/pypose/bae",
+          "author_affiliations": {
+            "Zitong Zhan": [
+              "University at Buffalo, State University of New York (US)"
+            ],
+            "Huan Xu": [
+              "Georgia Institute of Technology (US)"
+            ],
+            "Zihang Fang": [
+              "Purdue University West Lafayette (US)"
+            ],
+            "Xinpeng Wei": [
+              "Georgia Institute of Technology (US)"
+            ],
+            "Yaoyu Hu": [
+              "Carnegie Mellon University (US)"
+            ],
+            "Chen Wang": [
+              "University at Buffalo, State University of New York (US)"
+            ]
+          }
+        },
+        {
+          "title": "DreamWaQ++: Obstacle-Aware Quadrupedal Locomotion With Resilient Multimodal Reinforcement Learning",
+          "link": "https://doi.org/10.1109/tro.2026.3653774",
+          "pubDate": "2026-01-01T00:00:00Z",
+          "summary": "Quadrupedal robots hold promising potential for applications in navigating cluttered environments with resilience akin to their animal counterparts. However, their floating-base configuration makes them susceptible to real-world uncertainties, presenting substantial challenges in locomotion control. Deep reinforcement learning has emerged as a viable alternative for developing robust locomotion controllers. However, approaches relying solely on proprioception often sacrifice collision-free locomotion, as they require front-foot contact to detect stairs and adapt the gait. Meanwhile, incorpora…",
+          "authors": "I Made Aswin Nahrendra, Byeongho Yu, Minho Oh, Dongkyu Lee, Seunghyun Lee, Hyeonwoo Lee",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2409.19709",
+          "project_url": "",
+          "author_affiliations": {
+            "I Made Aswin Nahrendra": [
+              "Korea Advanced Institute of Science and Technology (KR)"
+            ],
+            "Minho Oh": [
+              "Korea Advanced Institute of Science and Technology (KR)"
+            ],
+            "Dongkyu Lee": [
+              "Korea Advanced Institute of Science and Technology (KR)"
+            ],
+            "Seunghyun Lee": [
+              "Korea Advanced Institute of Science and Technology (KR)"
+            ],
+            "Hyeonwoo Lee": [
+              "Korea Advanced Institute of Science and Technology (KR)"
+            ]
+          }
+        },
+        {
+          "title": "Multirobot Target Monitoring and Encirclement via Triggered Distributed Feedback Optimization",
+          "link": "https://doi.org/10.1109/tro.2026.3686280",
+          "pubDate": "2026-01-01T00:00:00Z",
+          "summary": "We design a distributed feedback optimization strategy, embedded into a modular ROS 2 control architecture, which allows a team of heterogeneous robots to cooperatively monitor and encircle a target while patrolling points of interest. By relying on the aggregative feedback optimization framework, we handle multi-robot dynamics while minimizing a global performance index depending on both microscopic (e.g., the location of single robots) and macroscopic variables (e.g., the spatial distribution of the team). The proposed distributed policy allows the robots to cooperatively address the global…",
+          "authors": "Lorenzo Pichierri, Guido Carnevale, Lorenzo Sforni, Giuseppe Notarstefano",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2409.20399",
+          "project_url": "",
+          "author_affiliations": {
+            "Lorenzo Pichierri": [
+              "University of Bologna (IT)"
+            ],
+            "Guido Carnevale": [
+              "University of Bologna (IT)"
+            ],
+            "Lorenzo Sforni": [
+              "University of Bologna (IT)"
+            ],
+            "Giuseppe Notarstefano": [
+              "University of Bologna (IT)"
+            ]
+          }
+        },
+        {
+          "title": "FilMBot: A High-Speed Soft Parallel Robotic Micromanipulator",
+          "link": "https://doi.org/10.1109/tro.2026.3658292",
+          "pubDate": "2026-01-01T00:00:00Z",
+          "summary": "Soft robotic manipulators are generally slow despite their great adaptability, resilience, and compliance. This limitation also extends to current soft robotic micromanipulators. Here, we introduce FilMBot, a 3-DOF film-based, electromagnetically actuated, soft kinematic robotic micromanipulator achieving speeds up to 2117 °/s and 2456 °/s in α and β angular motions, with corresponding linear velocities of 1.61 m/s and 1.92 m/s using a 4-cm needle end-effector, 0.54 m/s along the Z axis, and 1.57 m/s during Z-axis morph switching. The robot can reach ∼1.50 m/s in path-following tasks, with an…",
+          "authors": "Jiangkun Yu, Houari Bettahar, Hakan Kandemir, Quan Fa Zhou",
+          "arxiv_url": "",
+          "pdf_url": "https://doi.org/10.1109/tro.2026.3658292",
+          "project_url": "",
+          "author_affiliations": {
+            "Jiangkun Yu": [
+              "Aalto University (FI)"
+            ],
+            "Houari Bettahar": [
+              "Aalto University (FI)"
+            ],
+            "Hakan Kandemir": [
+              "VTT Technical Research Centre of Finland (FI)"
+            ],
+            "Quan Fa Zhou": [
+              "Aalto University (FI)"
+            ]
+          }
+        },
+        {
+          "title": "Biomechanics-Aware Trajectory Optimization for Online Navigation During Robotic Physiotherapy",
+          "link": "https://doi.org/10.1109/tro.2026.3744512",
+          "pubDate": "2026-01-01T00:00:00Z",
+          "summary": "Robotic devices provide a great opportunity to assist in delivering physical therapy and rehabilitation movements, yet current robot-assisted methods struggle to incorporate biomechanical metrics essential for safe and effective therapy. We introduce BATON, a Biomechanics-Aware Trajectory Optimization approach to online robotic Navigation of human musculoskeletal loads for rotator cuff rehabilitation. BATON embeds a high-fidelity OpenSim model of the human shoulder into an optimal control framework, generating strain-minimizing trajectories for real-time control of therapeutic movements. Its…",
+          "authors": "Italo Belli, Stijn Klevering, Florian van Melis, Joseph Micah Prendergast, Ajay Seth, Luka Peternel",
+          "arxiv_url": "",
+          "pdf_url": "https://doi.org/10.1109/tro.2026.3744512",
+          "project_url": "",
+          "author_affiliations": {
+            "Italo Belli": [
+              "Delft University of Technology (NL)"
+            ],
+            "Stijn Klevering": [
+              "Delft University of Technology (NL)"
+            ],
+            "Florian van Melis": [
+              "Delft University of Technology (NL)"
+            ],
+            "Joseph Micah Prendergast": [
+              "Delft University of Technology (NL)"
+            ],
+            "Ajay Seth": [
+              "Delft University of Technology (NL)"
+            ],
+            "Luka Peternel": [
+              "Delft University of Technology (NL)"
+            ]
+          }
+        },
+        {
+          "title": "EROAM: Event-Based Camera Rotational Odometry and Mapping in Real Time",
+          "link": "https://doi.org/10.1109/tro.2026.3654619",
+          "pubDate": "2026-01-01T00:00:00Z",
+          "summary": "This paper presents EROAM, a novel event-based rotational odometry and mapping system that achieves real-time, accurate camera rotation estimation. Unlike existing approaches that rely on event generation models or contrast maximization, EROAM employs a spherical event representation by projecting events onto a unit sphere and introduces Event Spherical Iterative Closest Point (ES-ICP), a novel geometric optimization framework designed specifically for event camera data. The spherical representation simplifies rotational motion formulation while operating in a continuous spherical domain, ena…",
+          "authors": "Wanli Xing, Shijie Lin, Linhan Yang, Zeqing Zhang, Yanjun Du, Maolin Lei",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2411.11004",
+          "project_url": "",
+          "author_affiliations": {
+            "Wanli Xing": [
+              "University of Hong Kong (HK)"
+            ],
+            "Shijie Lin": [
+              "University of Hong Kong (HK)"
+            ],
+            "Linhan Yang": [
+              "University of Hong Kong (HK)"
+            ],
+            "Zeqing Zhang": [
+              "University of Hong Kong (HK)"
+            ],
+            "Yanjun Du": [
+              "Chinese University of Hong Kong (HK)"
+            ],
+            "Maolin Lei": [
+              "Italian Institute of Technology (IT)"
+            ]
+          }
+        },
+        {
+          "title": "A General Safety Framework for Autonomous Manipulation in Human Environments",
+          "link": "https://doi.org/10.1109/tro.2026.3706550",
+          "pubDate": "2026-01-01T00:00:00Z",
+          "summary": "Autonomous robots are projected to significantly augment the manual workforce, especially in repetitive and hazardous tasks. For a successful deployment of such robots in human environments, it is crucial to guarantee human safety. State-of-the-art approaches to ensure human safety are either too conservative to permit a natural human-robot collaboration or make strong assumptions that do not hold for autonomous robots, e.g., knowledge of a pre-defined trajectory. Therefore, we propose the shield for Safe Autonomous human-robot collaboration through Reachability Analysis (SARA shield). This n…",
+          "authors": "Jakob Thumm, Julian Balletshofer, Leonardo Maglanoc, Luis Muschal, Matthias Althoff",
+          "arxiv_url": "",
+          "pdf_url": "https://doi.org/10.1109/tro.2026.3706550",
+          "project_url": "",
+          "author_affiliations": {
+            "Jakob Thumm": [
+              "Technical University of Munich (DE)"
+            ],
+            "Julian Balletshofer": [
+              "Technical University of Munich (DE)"
+            ],
+            "Leonardo Maglanoc": [
+              "Technical University of Munich (DE)"
+            ],
+            "Luis Muschal": [
+              "Technical University of Munich (DE)"
+            ],
+            "Matthias Althoff": [
+              "Technical University of Munich (DE)"
+            ]
+          }
+        }
+      ]
     },
     "IEEE RA-L (Robotics Automation Letters)": {
-      "ok": false,
-      "items": []
+      "ok": true,
+      "items": [
+        {
+          "title": "A2CFlow: Range-Aware Rectified Flow for Efficient Adverse-Weather LiDAR Restoration",
+          "link": "https://doi.org/10.1109/lra.2026.3762839",
+          "pubDate": "2026-12-15T00:00:00Z",
+          "summary": "Adverse weather degrades LiDAR measurements nonuniformly, leaving distant regions and missing-return locations weakly constrained by the corrupted observation. Effective restoration must therefore suppress weather-induced clutter while reconstructing clean geometry that is poorly observed or absent. We introduce Adverse-to-Clear Flow (A2CFlow), a conditional rectified-flow framework that generates a clean range-and-reflectance scan from Gaussian noise conditioned on a single adverse-weather observation. To account for spatially varying restoration difficulty, we propose Range-Aware Flow Sched…",
+          "authors": "Peiyang Ni, Xiaorui Sun, Lu Zhang, Heng Tao Shen, Xiaofeng Zhu, Ping Hu",
+          "arxiv_url": "https://arxiv.org/abs/2612.10841v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.10841",
+          "project_url": "",
+          "author_affiliations": {
+            "Peiyang Ni": [
+              "University of Electronic Science and Technology of China (CN)"
+            ],
+            "Xiaorui Sun": [
+              "University of Electronic Science and Technology of China (CN)"
+            ],
+            "Lu Zhang": [
+              "Dalian University of Technology (CN)"
+            ],
+            "Heng Tao Shen": [
+              "Tongji University (CN)"
+            ],
+            "Xiaofeng Zhu": [
+              "Hainan University (CN)"
+            ],
+            "Ping Hu": [
+              "University of Electronic Science and Technology of China (CN)"
+            ]
+          }
+        },
+        {
+          "title": "MotionBits: Video Segmentation Through Motion-Level Analysis of Rigid Bodies",
+          "link": "https://doi.org/10.1109/lra.2026.3762818",
+          "pubDate": "2026-12-10T00:00:00Z",
+          "summary": "Rigid bodies constitute the smallest manipulable elements in the real world, and understanding how they physically interact is fundamental to embodied reasoning and robotic manipulation. Thus, accurate detection, segmentation, and tracking of moving rigid bodies are essential for enabling reasoning modules to interpret and act in diverse environments. However, current segmentation models trained on semantic grouping are limited in their ability to provide meaningful interaction-level cues for completing embodied tasks. To address this gap, we introduce MotionBit, a novel concept that defines…",
+          "authors": "Howard H. Qian, Kejia Ren, Yu Xiang, Vicente Ordóñez, Kaiyu Hang",
+          "arxiv_url": "https://arxiv.org/abs/2603.06846v2",
+          "pdf_url": "https://arxiv.org/pdf/2603.06846",
+          "project_url": "",
+          "author_affiliations": {
+            "Howard H. Qian": [
+              "Rice University (US)"
+            ],
+            "Kejia Ren": [
+              "Rice University (US)"
+            ],
+            "Yu Xiang": [
+              "The University of Texas at Dallas (US)"
+            ],
+            "Vicente Ordóñez": [
+              "Rice University (US)"
+            ],
+            "Kaiyu Hang": [
+              "Rice University (US)"
+            ]
+          }
+        },
+        {
+          "title": "TFTrack: A Template-Free Framework for Efficient 3D Point Cloud Tracking",
+          "link": "https://doi.org/10.1109/lra.2026.3761657",
+          "pubDate": "2026-12-10T00:00:00Z",
+          "summary": "LiDAR-based 3D Single Object Tracking (3D SOT) is critical for robotic perception and navigation and aims to localize dynamic objects across frames in sparse point clouds. Existing methods, rooted in the Siamese tracking paradigm from 2D vision, rely on costly dual-input designs and excessive motion modeling guided by template priors, hindering their efficiency. Our in-depth analysis reveals: (i) the template paradigm is redundant, as the previous bounding box center encodes sufficient historical context; (ii) complex motion modeling is unnecessary, as geometric alignment provides adequate mo…",
+          "authors": "Zhaofeng Hu, Sifan Zhou, Jiahao Nie, Ziyu Zhao, Weizi Li, Ci‐Jyun Liang",
+          "arxiv_url": "https://arxiv.org/abs/2609.07738v1",
+          "pdf_url": "https://arxiv.org/pdf/2609.07738",
+          "project_url": "",
+          "author_affiliations": {
+            "Zhaofeng Hu": [
+              "Stony Brook University (US)"
+            ],
+            "Sifan Zhou": [
+              "Beijing University of Technology (CN)",
+              "Carnegie Mellon University (US)"
+            ],
+            "Jiahao Nie": [
+              "Zhejiang University of Finance and Economics (CN)"
+            ],
+            "Ziyu Zhao": [
+              "Southeast University (CN)"
+            ],
+            "Weizi Li": [
+              "University of California, Riverside (US)"
+            ],
+            "Ci‐Jyun Liang": [
+              "Stony Brook University (US)"
+            ]
+          }
+        },
+        {
+          "title": "One Reeds–Shepp Primitive at a Time: Learning Long-Horizon Closed-Loop Planning",
+          "link": "https://doi.org/10.1109/lra.2026.3762831",
+          "pubDate": "2026-12-10T00:00:00Z",
+          "summary": "On a known occupancy map, a car-like robot must reach its goal without collision while respecting a minimum turning radius. Tight spaces demand fine control of straight lengths and turn angles in forward and reverse. We propose RS-MoE, a closed-loop policy that predicts one complete Reeds–Shepp primitive per decision, parameterized by maneuver type, direction, and magnitude. Each decoded primitive is kinematically admissible by construction, and geometric masking restricts selection to collision-free magnitudes. Coarse-to-fine bins let the policy assign probability over a broad range of strai…",
+          "authors": "Ibrahim Ibrahim, Wilm Decré",
+          "arxiv_url": "https://arxiv.org/abs/2612.07732v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.07732",
+          "project_url": "",
+          "author_affiliations": {
+            "Ibrahim Ibrahim": [
+              "KU Leuven (BE)"
+            ],
+            "Wilm Decré": [
+              "KU Leuven (BE)"
+            ]
+          }
+        },
+        {
+          "title": "AEA: Alleviating Execution Ambiguity Through Dual-Timescale Visual Memory for Robotic Manipulation",
+          "link": "https://doi.org/10.1109/lra.2026.3762824",
+          "pubDate": "2026-12-10T00:00:00Z",
+          "summary": "Robotic manipulation policies often infer task progress primarily from the current observation and robot state. In history-dependent manipulation tasks, visually similar observations can correspond to different task-progress states that require different actions, creating execution ambiguity. We refer to the resulting execution-time task-progress tracking failure as robot manipulation forgetting and distinguish two representative forms of execution ambiguity:Completion-State Ambiguityin local interactions andOrdinal-Progress Ambiguityacross repeated execution steps or recurring subgoals. To a…",
+          "authors": "Zhe Hou, Moyun Liu, 赵兴炜, Bo Tao",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": "",
+          "author_affiliations": {
+            "Zhe Hou": [
+              "Huazhong University of Science and Technology (CN)"
+            ],
+            "Moyun Liu": [
+              "Huazhong University of Science and Technology (CN)"
+            ],
+            "赵兴炜": [
+              "Huazhong University of Science and Technology (CN)"
+            ],
+            "Bo Tao": [
+              "Huazhong University of Science and Technology (CN)"
+            ]
+          }
+        },
+        {
+          "title": "GeoBridge-LIO: Transition-Aware World-Frame RTK-LiDAR-Inertial Odometry Across Indoor-Outdoor Environments",
+          "link": "https://doi.org/10.1109/lra.2026.3761273",
+          "pubDate": "2026-12-10T00:00:00Z",
+          "summary": "Continuous and globally referenced localization is critical for robots operating across indoor–outdoor environments. Although RTK-aided LiDAR–inertial odometry can provide globally referenced pose estimates, maintaining continuous world-frame output remains challenging when RTK measurements become intermittent or are recovered after outages. When RTK signals are unavailable, LiDAR–inertial odometry accumulates global drift, and the reintroduction of RTK measurements may cause abrupt trajectory corrections and severe pose discontinuities. This paper presents GeoBridge-LIO, a transition-aware l…",
+          "authors": "Yuxuan Zhang, Jibo Wang, Yi Wu, 刘士光, Zheng Fang",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": "",
+          "author_affiliations": {
+            "Yuxuan Zhang": [
+              "Northeastern University (CN)"
+            ],
+            "Jibo Wang": [
+              "Northeastern University (CN)"
+            ],
+            "Yi Wu": [
+              "Northeastern University (CN)"
+            ],
+            "刘士光": [
+              "Northeastern University (CN)"
+            ],
+            "Zheng Fang": [
+              "Northeastern University (CN)"
+            ]
+          }
+        },
+        {
+          "title": "Prediction-Enhanced Layered BEV Map Representation for Object-Goal Navigation in Unknown Environments",
+          "link": "https://doi.org/10.1109/lra.2026.3761658",
+          "pubDate": "2026-12-10T00:00:00Z",
+          "summary": "In ObjectGoal navigation (ObjectNav) tasks, a robot must search for targets in unknown environments under partial observability. Most existing methods guide exploration mainly based on information observed during exploration, while recent prediction-based approaches further infer potential semantics in unobserved regions to improve search efficiency. However, predictions over unexplored areas are inherently uncertain, and directly relying on them may lead to unstable navigation decisions. In this work, we propose a prediction-enhanced layered BEV map representation for ObjectNav in unknown en…",
+          "authors": "Jiaxuan He, Chongshang Yan, Jiamei Ren, Xiangyi Meng, Wenjie Song",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": "",
+          "author_affiliations": {
+            "Jiaxuan He": [
+              "Beijing Institute of Technology (CN)"
+            ],
+            "Chongshang Yan": [
+              "Beijing Institute of Technology (CN)"
+            ],
+            "Jiamei Ren": [
+              "Beijing Institute of Technology (CN)"
+            ],
+            "Xiangyi Meng": [
+              "Beijing Institute of Technology (CN)"
+            ],
+            "Wenjie Song": [
+              "Beijing Institute of Technology (CN)"
+            ]
+          }
+        },
+        {
+          "title": "ContinualMemo: Continually Refinable Multi-Prototype 3D Gaussian Semantic Memory for Long-Term Open-Vocabulary Navigation",
+          "link": "https://doi.org/10.1109/lra.2026.3761223",
+          "pubDate": "2026-12-10T00:00:00Z",
+          "summary": "Long-term open-vocabulary navigation requires a semantic memory that can be reused and refined as new observations become available. Existing 3D memories often compress multi-view evidence into a single semantic representation. This can make the memory overly dependent on limited early observations and obscure complementary cues from later views. We propose ContinualMemo, a continually refinable instance-level semantic memory built on 3D Gaussian Splatting (3DGS). Each object maintains a bounded bank of semantic prototypes to preserve diverse visual evidence. Selected later observations refin…",
+          "authors": "He Li, Haotian Zhou, Huijing Zhao",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": "",
+          "author_affiliations": {
+            "He Li": [
+              "Peking University (CN)"
+            ],
+            "Haotian Zhou": [
+              "Peking University (CN)"
+            ],
+            "Huijing Zhao": [
+              "Peking University (CN)"
+            ]
+          }
+        },
+        {
+          "title": "BiClaw-R: An Isotropic Leg-Wheel Robot With Single-Motor-Driven Claw Wheels",
+          "link": "https://doi.org/10.1109/lra.2026.3761219",
+          "pubDate": "2026-12-10T00:00:00Z",
+          "summary": "To address the difficulty of claw- or spoke-based leg-wheel robots in achieving structural simplicity, regular ground-contact trajectories, and bidirectionally consistent obstacle-negotiation capability, this letter proposes BiClaw-R, a leg-wheel robot with four claw wheels and a front–rear symmetric configuration. Each claw wheel is independently driven and employs a parallelogram mechanism to guide the claws along a circular trajectory, enabling continuous wheeled locomotion and obstacle negotiation without additional transformation actuation or mode switching. The front–rear symmetric layo…",
+          "authors": "Zhong Wei, Qi Zhang, Yang Yang, Sheng Xiang, Dapeng Chen, Aiguo Song",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": "",
+          "author_affiliations": {
+            "Zhong Wei": [
+              "Nanjing University of Information Science and Technology (CN)"
+            ],
+            "Qi Zhang": [
+              "Nanjing University of Information Science and Technology (CN)"
+            ],
+            "Yang Yang": [
+              "Nanjing University of Information Science and Technology (CN)"
+            ],
+            "Sheng Xiang": [
+              "Nanjing University of Information Science and Technology (CN)"
+            ],
+            "Dapeng Chen": [
+              "Nanjing University of Information Science and Technology (CN)"
+            ],
+            "Aiguo Song": [
+              "Southeast University (CN)"
+            ]
+          }
+        },
+        {
+          "title": "TriPer: Active Perception for Robotic Manipulation via Trifunctional and Persistent Scene Modeling",
+          "link": "https://doi.org/10.1109/lra.2026.3761216",
+          "pubDate": "2026-12-10T00:00:00Z",
+          "summary": "Robotic manipulation in unknown and complex environments remains challenging because robots often need to acquire task-relevant information before acting. We argue that effective perception in such settings requires a persistent internal scene state that preserves past observations while modeling three complementary aspects: exploration state for efficient information acquisition, high-fidelity geometry for accurate manipulation, and open-vocabulary semantics for language instruction following. Existing systems rarely satisfy these requirements jointly. To bridge this gap, we propose TriPer,…",
+          "authors": "Fan Fei, Yunkai Tang, Jiahang Li, Zhirui Zhang, Jiaming Liu, Yandong Guo",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": "",
+          "author_affiliations": {
+            "Fan Fei": [
+              "Peking University (CN)"
+            ],
+            "Yunkai Tang": [
+              "Peking University (CN)"
+            ],
+            "Jiahang Li": [
+              "Peking University (CN)"
+            ],
+            "Zhirui Zhang": [
+              "Peking University (CN)"
+            ],
+            "Jiaming Liu": [
+              "Peking University (CN)"
+            ]
+          }
+        },
+        {
+          "title": "MILAN-VO: Map-in-the-Loop Anchor Mining for Visual Odometry",
+          "link": "https://doi.org/10.1109/lra.2026.3761628",
+          "pubDate": "2026-12-10T00:00:00Z",
+          "summary": "The selection of keypoint locations has a significant impact on the performance of visual odometry (VO). Existing methods mostly compute keypoint locations based only on the visual saliency of a single-frame image, without considering the spatiotemporal stability of the keypoints. As a result, tracking becomes unreliable and pose estimation degrades under challenging conditions such as dramatic illumination changes, local object dynamics, and high-frequency repetitive textures. To address this problem, we propose MILAN-VO, a map-in-the-loop anchor selection method. It mines anchors, namely re…",
+          "authors": "Jingjing Zhang, Jing Yuan, Xiaobin Liu, Yi Jiang, Wenbin Zhu",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": "https://github.com/NKU-zjj/MILAN-VO",
+          "author_affiliations": {
+            "Jingjing Zhang": [
+              "Nankai University (CN)"
+            ],
+            "Jing Yuan": [
+              "Nankai University (CN)"
+            ],
+            "Xiaobin Liu": [
+              "Nankai University (CN)"
+            ],
+            "Yi Jiang": [
+              "Nankai University (CN)"
+            ],
+            "Wenbin Zhu": [
+              "Nankai University (CN)"
+            ]
+          }
+        },
+        {
+          "title": "PriSM: Interactive Visual Navigation via Semantic-Geometric Priors and Dynamic Soft Masking",
+          "link": "https://doi.org/10.1109/lra.2026.3761654",
+          "pubDate": "2026-12-10T00:00:00Z",
+          "summary": "Interactive visual navigation has emerged as a crucial approach for embodied agents to navigate cluttered and unstructured indoor environments beyond the limitations of conventional collision avoidance. However, policy networks that rely on low-level visual features struggle to capture high-level environmental understanding, leaving existing methods with deficiencies in interaction rationality. This manifests in two ways: agents frequently misidentify objects resting on support surfaces such as tabletops as interactable obstacles, and they tend to push obstacles toward the target direction, w…",
+          "authors": "Qinrui Liu, Dongbo Zhang, Renjie Chen, Kun Hu, Bangyan Chen, Bocong Wang",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": "",
+          "author_affiliations": {
+            "Qinrui Liu": [
+              "Xiangtan University (CN)"
+            ],
+            "Dongbo Zhang": [
+              "Xiangtan University (CN)"
+            ],
+            "Renjie Chen": [
+              "South China University of Technology (CN)"
+            ],
+            "Kun Hu": [
+              "Xiangtan University (CN)"
+            ],
+            "Bangyan Chen": [
+              "Xiangtan University (CN)"
+            ],
+            "Bocong Wang": [
+              "Xiangtan University (CN)"
+            ]
+          }
+        },
+        {
+          "title": "Design and Experimental Validation of an Adaptive Motion Control Framework for Underwater Manipulator Grasping",
+          "link": "https://doi.org/10.1109/lra.2026.3761660",
+          "pubDate": "2026-12-10T00:00:00Z",
+          "summary": "Underwater manipulators are key components for underwater grasping tasks, where high positioning accuracy is critical for achieving efficient and reliable operations. However, underwater manipulators suffer from external disturbances and system uncertainties, which degrade tracking performance. To address these challenges, this paper proposes an adaptive integral super-twisting controller for underwater manipulator systems, which accelerates convergence while reducing steady-state errors. Moreover, considering the limited motion capability of underwater manipulators, an error-driven constrain…",
+          "authors": "Xiaoyu Zhou, Guoyuan Tang, Shufeng Wang, Xiao Wenqiang, Xianyi Zhai, Jiashu Dong",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": "",
+          "author_affiliations": {
+            "Xiaoyu Zhou": [
+              "Huazhong University of Science and Technology (CN)"
+            ],
+            "Guoyuan Tang": [
+              "Huazhong University of Science and Technology (CN)"
+            ],
+            "Shufeng Wang": [
+              "Huazhong University of Science and Technology (CN)"
+            ],
+            "Xiao Wenqiang": [
+              "Huazhong University of Science and Technology (CN)"
+            ],
+            "Xianyi Zhai": [
+              "Huazhong University of Science and Technology (CN)"
+            ],
+            "Jiashu Dong": [
+              "Huazhong University of Science and Technology (CN)"
+            ]
+          }
+        },
+        {
+          "title": "Breaking Déjà Vu: Independent Auditing of Visual Place Recognition Through Vision-Language Reasoning",
+          "link": "https://doi.org/10.1109/lra.2026.3761217",
+          "pubDate": "2026-12-09T00:00:00Z",
+          "summary": "Visual place recognition (VPR) is a key enabler of accurate localization and long-term autonomous navigation in robotics applications, such as loop closure detection for simultaneous localization and mapping (SLAM). However, real-world VPR deployment relies on selecting an image matching threshold that balances precision and recall. These thresholds are typically tuned using labeled validation data and fixed during deployment, making them unreliable under environmental changes where ground truth is unavailable. This is particularly problematic in safety-critical robotics, where accepting a fa…",
+          "authors": "Sania Waheed, Michael Milford, Sarvapali D. Ramchurn, Shoaib Ehsan",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2607.12818",
+          "project_url": "",
+          "author_affiliations": {
+            "Sania Waheed": [
+              "University of Southampton (GB)"
+            ],
+            "Michael Milford": [
+              "Queensland University of Technology (AU)"
+            ],
+            "Sarvapali D. Ramchurn": [
+              "University of Southampton (GB)"
+            ],
+            "Shoaib Ehsan": [
+              "University of Essex (GB)",
+              "University of Southampton (GB)"
+            ]
+          }
+        },
+        {
+          "title": "DRIFT: Drift and Aggregation for Motion Planning",
+          "link": "https://doi.org/10.1109/lra.2026.3761213",
+          "pubDate": "2026-12-09T00:00:00Z",
+          "summary": "End-to-end trajectory planners need to represent multiple plausible driving behaviors while producing a single executable trajectory under real-time constraints. Proposal-based approaches address this ambiguity by generating multiple candidates, but converting the proposal set into a final plan remains a key design problem. We present DRIFT, a fixed-depth planner that combines one-step drifting in a compact trajectory latent space with scene-aware proposal aggregation. Conditioned on features from a pretrained visual encoder, the DRIFT Decoder generates 48 proposal features in a single batche…",
+          "authors": "Yining Xing, Zhiyuan Liu, Zehong Ke, W K Yu, Jianqiang Wang",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2607.14507",
+          "project_url": "",
+          "author_affiliations": {
+            "Yining Xing": [
+              "Tsinghua University (CN)"
+            ],
+            "Zhiyuan Liu": [
+              "Tsinghua University (CN)"
+            ],
+            "Zehong Ke": [
+              "Tsinghua University (CN)"
+            ],
+            "W K Yu": [
+              "Tsinghua University (CN)"
+            ],
+            "Jianqiang Wang": [
+              "Tsinghua University (CN)"
+            ]
+          }
+        },
+        {
+          "title": "FA-RDP: A Frequency-Adaptive Reactive Diffusion Policy for Contact-Rich Manipulation",
+          "link": "https://doi.org/10.1109/lra.2026.3761585",
+          "pubDate": "2026-12-09T00:00:00Z",
+          "summary": "In most contact-rich manipulation tasks, action multimodality and reactivity dominate different stages of a single episode. Before contact, multiple trajectories might be equally valid, making it important to preserve diverse action modes. After contact, geometric constraints and force limits narrow the solution space, while successful execution demands rapid responses to force feedback. However, standard diffusion policies use a fixed inference frequency and sampling steps throughout the episode, forcing a fundamental compromise: low-frequency, multi-step sampling better preserves pre-contac…",
+          "authors": "Lifeng Zhuo, Wendi Chen, Han Xue, Shirun Tang, Jun Lv, Cewu Lu",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2607.28596",
+          "project_url": "https://fa-rdp.github.io/",
+          "author_affiliations": {
+            "Lifeng Zhuo": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Wendi Chen": [
+              "Shanghai Jiao Tong University (CN)",
+              "Shanghai Innovation Institute (CN)"
+            ],
+            "Han Xue": [
+              "Shanghai Jiao Tong University (CN)"
+            ],
+            "Cewu Lu": [
+              "Shanghai Jiao Tong University (CN)",
+              "Shanghai Innovation Institute (CN)"
+            ]
+          }
+        },
+        {
+          "title": "MANGO-Grasp: Mahalanobis Fields Over Geometry-Oriented 3D Gaussians for Cross-Embodiment Dexterous Grasping",
+          "link": "https://doi.org/10.1109/lra.2026.3761214",
+          "pubDate": "2026-12-09T00:00:00Z",
+          "summary": "Cross-embodiment dexterous grasping aims to synthesize stable grasps across heterogeneous multi-fingered hands with little or no embodiment-specific tuning. Existing interaction-centric methods achieve promising results, but their object representations often underrepresent local surface geometry, hand descriptors do not explicitly capture both morphology and kinematics, and hand–object interaction modeling is typically isotropic. We propose MANGO-Grasp, an anisotropic interaction framework that represents objects as geometry-oriented 3D Gaussian primitives to better preserve local surface ge…",
+          "authors": "Heng Zhang, Kevin Yuchen Ma, Mike Zheng Shou, Weisi Lin, Yan Wu",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2608.02014",
+          "project_url": "https://connor-zh.github.io/MANGO-Grasp/",
+          "author_affiliations": {
+            "Heng Zhang": [
+              "Agency for Science, Technology and Research (SG)",
+              "Nanyang Technological University (SG)"
+            ],
+            "Kevin Yuchen Ma": [
+              "Agency for Science, Technology and Research (SG)",
+              "National University of Singapore (SG)"
+            ],
+            "Mike Zheng Shou": [
+              "National University of Singapore (SG)"
+            ],
+            "Weisi Lin": [
+              "Nanyang Technological University (SG)"
+            ],
+            "Yan Wu": [
+              "Agency for Science, Technology and Research (SG)"
+            ]
+          }
+        },
+        {
+          "title": "AgilePE: Autonomous UAV Pursuit-Evasion via Self-Play Reinforcement Learning",
+          "link": "https://doi.org/10.1109/lra.2026.3761175",
+          "pubDate": "2026-12-09T00:00:00Z",
+          "summary": "Autonomous aerial pursuit–evasion couples low-level flight control with decisions about maintaining or breaking visual contact, while the changing opponent challenges policy learning. We presentAgilePE, a system that integrates bilateral self-play, field-of-view (FOV)-limited control, and onboard deployment for quadrotor pursuit–evasion. Both agents map state observations directly to collective thrust and body-rate commands. A hardware-aligned simulator combines calibrated actuator response, targeted randomization, and smoothness regularization to support zero-shot transfer. Within this commo…",
+          "authors": "Wenhao Tang, Tianyang Chen, Zhejun Cui, Boyuan An, Jiayu Chen, Ruize Zhang",
+          "arxiv_url": "",
+          "pdf_url": "https://doi.org/10.1109/lra.2026.3761175",
+          "project_url": "",
+          "author_affiliations": {
+            "Wenhao Tang": [
+              "Tsinghua University (CN)"
+            ],
+            "Tianyang Chen": [
+              "Zhejiang University (CN)"
+            ],
+            "Zhejun Cui": [
+              "Zhejiang University (CN)"
+            ],
+            "Boyuan An": [
+              "Zhejiang University (CN)"
+            ],
+            "Jiayu Chen": [
+              "Tsinghua University (CN)"
+            ],
+            "Ruize Zhang": [
+              "Tsinghua University (CN)"
+            ]
+          }
+        },
+        {
+          "title": "Readiness Barrier Functions: Forward-Invariant Control Authority for Overactuated Multirotor Allocation",
+          "link": "https://doi.org/10.1109/lra.2026.3761651",
+          "pubDate": "2026-12-09T00:00:00Z",
+          "summary": "Allocators that greedily maximize a readiness metric over the actuator fiber bundle of an overactuated multirotor jump between disconnected optimal strata, demanding actuator rates no motor can deliver; effort-minimizing allocators are continuous but cannot keep wrench-rate authority above any certified level. We reconcile the two by treating authority as a forward-invariant quantity: a control barrier function on the log-determinant of the drag-aware authority co-metric, enforced at torque level by a quadratic program in the allocation null space. A single design inequality makes the certifi…",
+          "authors": "Giuseppe Silano",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2608.16335",
+          "project_url": "",
+          "author_affiliations": {
+            "Giuseppe Silano": [
+              "Czech Technical University in Prague (CZ)"
+            ]
+          }
+        },
+        {
+          "title": "Learning Modular Policy for Multi-Floor Object Navigation: A Factorized Framework for Diagnostic Study",
+          "link": "https://doi.org/10.1109/lra.2026.3761645",
+          "pubDate": "2026-12-09T00:00:00Z",
+          "summary": "Object-goal navigation (ObjectNav) in multi-floor scenarios presents a challenge due to sparse rewards caused by long-horizon decision-making. In this paper, we propose a diagnostic study based on a modular framework with an effective learnable policy to analyze failure factors in multi-floor scenarios. To achieve an effective policy for diagnosis, we design the hierarchical factorization policy that deconstructs a single global policy into an intra-floor exploration policy and an inter-floor switching policy. To providing an effective initialization for Reinforcement Learning (RL), the light…",
+          "authors": "Shichao Zhai, Shuhao Ye, Rong Xiong, Yue Wang",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2610.06958",
+          "project_url": "",
+          "author_affiliations": {
+            "Shichao Zhai": [
+              "Zhejiang University (CN)"
+            ],
+            "Shuhao Ye": [
+              "Zhejiang University (CN)"
+            ],
+            "Rong Xiong": [
+              "Zhejiang University (CN)"
+            ],
+            "Yue Wang": [
+              "Zhejiang University (CN)"
+            ]
+          }
+        },
+        {
+          "title": "GLIDE: Generative Learned Inertial Decoupled Execution for Multi-Robot Motion Planning",
+          "link": "https://doi.org/10.1109/lra.2026.3761689",
+          "pubDate": "2026-12-09T00:00:00Z",
+          "summary": "Scaling learned trajectory generation to large multi-robot teams remains challenging because joint generative models couple inference to team size, while decoupled methods often rely on discrete conflict resolution that repeatedly interrupts continuous trajectory generation. We propose GLIDE (Generative Learned Inertial Decoupled Execution), a framework that separates single-robot trajectory generation from online multi-robot coordination. GLIDE first generates obstacle-aware single-robot trajectory rails using an optimal-transport flow-matching model, then tracks these rails with a continuou…",
+          "authors": "Amath Sow, Mariusz Wzorek, Mattias Tiger, Daniel de Leng, Fredrik Heintz",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": "",
+          "author_affiliations": {
+            "Amath Sow": [
+              "Linköping University (SE)"
+            ],
+            "Mariusz Wzorek": [
+              "Linköping University (SE)"
+            ],
+            "Mattias Tiger": [
+              "Linköping University (SE)"
+            ],
+            "Daniel de Leng": [
+              "Linköping University (SE)"
+            ],
+            "Fredrik Heintz": [
+              "Linköping University (SE)"
+            ]
+          }
+        },
+        {
+          "title": "DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training",
+          "link": "https://doi.org/10.1109/lra.2026.3761662",
+          "pubDate": "2026-12-09T00:00:00Z",
+          "summary": "Dynamic multi-fingered grasping is limited by scarce sequence data and costly planning in high-DoF hand-arm spaces. Synthesizing such data via forward-chaining reinforcement learning often exploits simulation loopholes, yielding unnatural and physically unexecutable hand configurations. To circumvent these limitations, we introduce the Reverse Trajectory Strategy (RTS), an efficient data synthesis framework that generates physically feasible sequences by planning backward from verified, high-quality static grasps. Utilizing RTS, we develop DexGS, a large-scale synthetic dataset of 5 million d…",
+          "authors": "Fuqiang Zhao, Wenjun Zhu, Qian Liu",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2612.18062",
+          "project_url": "https://github.com/wmtlab/DexGS",
+          "author_affiliations": {
+            "Fuqiang Zhao": [
+              "Dalian University of Technology (CN)"
+            ],
+            "Wenjun Zhu": [
+              "Dalian University of Technology (CN)"
+            ],
+            "Qian Liu": [
+              "Dalian University of Technology (CN)"
+            ]
+          }
+        },
+        {
+          "title": "WarpVox: Observation-Guided Deformable Voxel Maps for Efficient TSDF Correction After Loop Closure",
+          "link": "https://doi.org/10.1109/lra.2026.3761684",
+          "pubDate": "2026-12-09T00:00:00Z",
+          "summary": "Loop closure retroactively changes sensor poses after their range observations have been fused, leaving a truncated signed distance field (TSDF) inconsistent with the corrected trajectory. Full reintegration restores consistency by replaying the complete measurement history, at a prohibitive runtime cost that grows with the session length and is paid again at every correction. WarpVox instead corrects the active map without volumetric replay: projecting the current surface into keyframes re-establishes measurement – surface correspondences; corrected poses re-express the matched samples as su…",
+          "authors": "Jixian Tang, Boyang Sun, Marc Pollefeys, Dániel Baráth",
+          "arxiv_url": "",
+          "pdf_url": "https://arxiv.org/pdf/2612.16897",
+          "project_url": "",
+          "author_affiliations": {
+            "Jixian Tang": [
+              "University of Zurich (CH)"
+            ],
+            "Boyang Sun": [
+              "ETH Zurich (CH)"
+            ],
+            "Marc Pollefeys": [
+              "ETH Zurich (CH)",
+              "Microsoft (Switzerland) (CH)"
+            ],
+            "Dániel Baráth": [
+              "ETH Zurich (CH)"
+            ]
+          }
+        },
+        {
+          "title": "Design and Modeling of a Torsional-Dexterity Continuum Robot for Arthroscopy",
+          "link": "https://doi.org/10.1109/lra.2026.3761629",
+          "pubDate": "2026-12-09T00:00:00Z",
+          "summary": "Single-section continuum robots suffer from the problem of low dexterity. This limits the continuum robot's application in arthroscopy, where the joint cavity is narrow and irregularly shaped. This paper proposes a novel continuum robot with torsional dexterity. A flexible shaft inside the backbone enables the continuum robot to generate torsional deformation and elongation. The direct kinematic and differential kinematics are derived based on screw theory, and the configuration parameters are related to the geometric twist of the robot. The reachable workspace and dexterity are analyzed. Sim…",
+          "authors": "Jianhua Li, Wei Liu, Xue Zhang, Fang Wang, Hao Liu, Shaolong Kuang",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": "",
+          "author_affiliations": {
+            "Jianhua Li": [
+              "Chinese Academy of Sciences (CN)",
+              "State Key Laboratory of Robotics (CN)"
+            ],
+            "Wei Liu": [
+              "Shenzhen Technology University (CN)"
+            ],
+            "Xue Zhang": [
+              "Shenzhen Technology University (CN)"
+            ],
+            "Fang Wang": [
+              "Shenzhen Technology University (CN)"
+            ],
+            "Hao Liu": [
+              "Chinese Academy of Sciences (CN)"
+            ],
+            "Shaolong Kuang": [
+              "Shenzhen Technology University (CN)"
+            ]
+          }
+        },
+        {
+          "title": "DA-HA$^{*}$: A Transition-State-Aware Multi-Mode Hybrid A$^{*}$ Planner for Dual-Ackermann Vehicles",
+          "link": "https://doi.org/10.1109/lra.2026.3761640",
+          "pubDate": "2026-12-09T00:00:00Z",
+          "summary": "Dual-Ackermann vehicles offer enhanced maneuverability in highly constrained spaces. However, recent multi-mode planning methods typically model steering-mode changes as instantaneous events or assign them fixed costs, without accounting for their dependence on current axle-steering states and finite steering-rate limits. Such simplification can encourage redundant mode switching, while full-mode expansion increases the search branching factor. To address these issues, we propose dual-Ackermann Hybrid A* (DA-HA*), a transition-state-aware multi-mode motion planner. DA-HA* estimates state-depe…",
+          "authors": "Zhonghui Cao, Yufeng Zhuang, Xun Weng, Wenke She, Jingtian Zhang",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": "",
+          "author_affiliations": {
+            "Zhonghui Cao": [
+              "Beijing University of Posts and Telecommunications (CN)"
+            ],
+            "Yufeng Zhuang": [
+              "Beijing University of Posts and Telecommunications (CN)"
+            ],
+            "Xun Weng": [
+              "Beijing University of Posts and Telecommunications (CN)"
+            ],
+            "Wenke She": [
+              "Beijing University of Posts and Telecommunications (CN)"
+            ],
+            "Jingtian Zhang": [
+              "Beijing University of Posts and Telecommunications (CN)"
+            ]
+          }
+        }
+      ]
     },
     "IJRR (Int. J. Robotics Research)": {
       "ok": true,
@@ -3540,259 +4866,8 @@
       ]
     },
     "端到端小模型 (Edge)": {
-      "ok": true,
-      "items": [
-        {
-          "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-          "link": "https://arxiv.org/abs/2612.29444v1",
-          "pubDate": "2026-12-17T18:59:57Z",
-          "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outputs from recent anchors using latent-state and timestep geometry, calibrates this predictor from pr…",
-          "authors": "Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker, Muhammad Haris Khan, Salman Khan, Fahad Shahbaz Khan",
-          "arxiv_url": "https://arxiv.org/abs/2612.29444v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29444v1",
-          "project_url": ""
-        },
-        {
-          "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-          "link": "https://arxiv.org/abs/2612.29408v1",
-          "pubDate": "2026-12-17T18:54:49Z",
-          "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert…",
-          "authors": "Hanoona Rasheed, Mohammed Irfan Kurpath, Mohamed Atef Abouelhadid, Ankan Deria, Diaa Addeen Abuhani, Mazen Hany, Jaseel Muhammad, Fadillah Adamsyah Maani, Md Haider Zama, Bin Ren, Mubarak Shah, Ming-Hsuan Yang, Hisham Cholakkal, Fahad Shahbaz Khan, Salman Khan",
-          "arxiv_url": "https://arxiv.org/abs/2612.29408v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29408v1",
-          "project_url": ""
-        },
-        {
-          "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
-          "link": "https://arxiv.org/abs/2612.29397v1",
-          "pubDate": "2026-12-17T18:52:00Z",
-          "summary": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as GRPO generate and optimize multiple trajectories sharing the same visual prompts, incurring substantial computational redundancy across execution stages. Existing systems lack a unified approach to reusing computation across training trajectories, execution engines, and inference replicas. In this paper, we present EVidRL, a redundancy-aware execution frame…",
-          "authors": "Fanzhe Yan, An Wang, Hankun Dai, Ming Hu, Jiaqi Yu, Xuanyu Zheng, Kaiyu Jiang, Bin Wen, Lin Wang, Chengru Song",
-          "arxiv_url": "https://arxiv.org/abs/2612.29397v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29397v1",
-          "project_url": ""
-        },
-        {
-          "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
-          "link": "https://arxiv.org/abs/2612.29351v1",
-          "pubDate": "2026-12-17T18:38:59Z",
-          "summary": "Egocentric human videos capture everyday manipulation at scale, providing diverse interactions and environmental contexts for robot policy learning. However, unlike robot teleoperation data, they lack reliable action labels and differ in visual perspective and end-effector kinematics. Hence, careful design is required to harness the full potential of egocentric data. In this work, we investigate how to comprehensively incorporate egocentric data to effectively transfer human experience into robot skills. To begin with, we devise an automated data processing pipeline, which transforms raw reco…",
-          "authors": "Yan Huang, Linqing Zhong, Yang Zhao, Yingqiao Wang, Xinyue Zhang, Yuan Xu, Ziyu Xiong, Jing Wu, Renxue Wan, Bingcheng Peng, Aogelijiang Niyazi, Daizhen Lv, Lianjin Ye, Zhiwen Hou, Bowen Jiang, Kunyu Yu, Guanghui Ren, Xuan Hu, Zhikai Cai, Geng Xi, Wenbo Ding, Maoqing Yao",
-          "arxiv_url": "https://arxiv.org/abs/2612.29351v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29351v1",
-          "project_url": ""
-        },
-        {
-          "title": "DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training",
-          "link": "https://arxiv.org/abs/2612.29272v1",
-          "pubDate": "2026-12-17T17:58:32Z",
-          "summary": "Obtaining high-performance, deployable robot policies from real-world interaction remains costly in time, computation, and human effort. We present DexLoop, an asynchronous edge-cloud infrastructure for efficient real-robot policy post-training. DexLoop decouples robot execution from cloud-side learning, enabling asynchronous real-world interaction and policy improvement. In single-task evaluations on Dexmal Mirror robots, policies post-trained with DexLoop achieve 95.0% average autonomous success on 10 tasks from RoboChallenge Table30 V2 and 93.1% across 16 challenging manipulation tasks spa…",
-          "authors": "Long Yang, Xiaohang Shi, Xianchi Deng, Chao Wang, Siyu Zhang, Biao Wang, Zhiyu Duan, Ze Yu, Botao Liu, Kangjun Guo, Jie Zhao, Kai Liu, Bin Xie, Tiancai Wang",
-          "arxiv_url": "https://arxiv.org/abs/2612.29272v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29272v1",
-          "project_url": ""
-        },
-        {
-          "title": "Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving",
-          "link": "https://arxiv.org/abs/2612.29249v1",
-          "pubDate": "2026-12-17T17:50:37Z",
-          "summary": "End-to-end driving policies are mostly trained by behavior cloning (BC) with human data. When such a policy drives on its own, small mistakes can take it into states its demonstrations rarely cover, and errors compound. Closed-loop training addresses this mismatch but remains rare for two reasons: scalable infrastructure is lacking, and the training recipe is tricky, especially for flow-matching (FM) action heads widely used by the strongest driving policies. We address both. First, we build a scalable, model-agnostic closed-loop training infrastructure, supporting the high throughput needed…",
-          "authors": "Yuxiao Chen, Maximilian Igl, Peter Karkus, Alexander Naumann, Jef Packer, Bertrand Douillard, Michael Watson, Lan Feng, Boris Ivanovic, Marco Pavone",
-          "arxiv_url": "https://arxiv.org/abs/2612.29249v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29249v1",
-          "project_url": ""
-        },
-        {
-          "title": "Logical Distillation of Transformer Encoders",
-          "link": "https://arxiv.org/abs/2612.29214v1",
-          "pubDate": "2026-12-17T17:31:52Z",
-          "summary": "We present an algorithm that distills transformer encoders into logical formulas. Interpretable surrogates for transformers are important for safety and scientific knowledge discovery. Recent work extracts sparse latent features from transformer activations, but these features alone do not express how information is composed across a sequence. Building on theoretical connections between transformer expressivity and linear temporal logic (LTL), we introduce iterated temporal decision trees (ITDTs), a model that can express any LTL formula as a sequence of decision trees. Each decision tree bui…",
-          "authors": "Matteo Forasassi, Thomas Gärtner, Thomas Lukasiewicz, Sagar Malhotra",
-          "arxiv_url": "https://arxiv.org/abs/2612.29214v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29214v1",
-          "project_url": ""
-        },
-        {
-          "title": "RoPlay: Scaling Imitation Learning Creates Human-Like Agents in Multiplayer 3D Environments",
-          "link": "https://arxiv.org/abs/2612.29176v1",
-          "pubDate": "2026-12-17T17:15:56Z",
-          "summary": "The progress of artificial intelligence is commonly measured by the ability to match or surpass human performance. However, in multiplayer games, an agent must play competently and in a manner that resembles human play. Despite recent advances in generalist game-playing agents, their evaluation has focused almost exclusively on competency. In this paper, we investigate a question that remains open: how do competency and human likeness scale with training data? We present RoPlay, a behavior model that observes the state of the game engine rather than pixels. We train it on 1M hours of human ga…",
-          "authors": "David Durst, Yuguang Yue, Alex Ustimenko, Thomas Lane, Bo Deng, John Wu, Daniel Zhang, Anson Chen, Dian Jia, Kevin Logan, Janet Yu Jin, Yongzhen Qiu, Patrick Liu, Ziyu Guo, Chris Green, Karl Rehm, Yunze Zeng, Nameer Hirschkind, Anphu Dong, David O'Sullivan, Qi Wu, Jack Boever, Jesse Delan, Xiao Yu, Kyle Spence, Wenzhe Shi",
-          "arxiv_url": "https://arxiv.org/abs/2612.29176v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29176v1",
-          "project_url": ""
-        },
-        {
-          "title": "Some Robots Downstairs: Do robots have a place in Sterile Processing?",
-          "link": "https://arxiv.org/abs/2612.29047v1",
-          "pubDate": "2026-12-17T16:15:17Z",
-          "summary": "The Sterile Processing Department (SPD) is one of the most critical yet persistently under-automated components of hospital operations, responsible for reprocessing reusable surgical instruments. While robotics and automation have become deeply integrated into operating rooms, their adoption within the SPD remains limited, despite the growing demands for efficiency, workload reduction, and safety. This gap is reinforced by the historical undervaluation of the SPD labor, which has limited visibility, investment, and technological adoption. This paper presents a narrative review of robotics and…",
-          "authors": "Raghavasimhan Sankaranarayanan, Mohammad Hadi Masoudi, Justin Fordeck, Paul Stuart, Nicholas Ahn, Jiyoung Noh, Jan Heibeyn, Seokhwan Jeong, Arno Sungarian, Yash Chitalia",
-          "arxiv_url": "https://arxiv.org/abs/2612.29047v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29047v1",
-          "project_url": ""
-        },
-        {
-          "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
-          "link": "https://arxiv.org/abs/2612.29037v1",
-          "pubDate": "2026-12-17T16:11:43Z",
-          "summary": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations. DirectAct requires a single forward pass, with no noise sampling, velocity integration, or t…",
-          "authors": "Yuanhao Guo, Junhao Tan, Hejun Zhang, Boxuan Dong, Bin Xiao, Junyi Hu, Zhenxiong Tan, Weihao Yu",
-          "arxiv_url": "https://arxiv.org/abs/2612.29037v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29037v1",
-          "project_url": ""
-        },
-        {
-          "title": "What Does Logit Distillation Preserve in Pre-Trained Class-Incremental Learning?",
-          "link": "https://arxiv.org/abs/2612.29026v1",
-          "pubDate": "2026-12-17T16:05:43Z",
-          "summary": "Stored-logit replay mitigates forgetting in class-incremental learning by caching earlier outputs of the model and regressing to them during later training. With a fixed classification head, however, every saved example also carries outputs for classes that had no positive training examples at the time of storage. Discarding those coordinates and distilling only over classes already observed appears to be a harmless simplification. We investigate what these omitted constraints preserve and show that the simplification is not harmless. Removing them consistently eases the acquisition of new cl…",
-          "authors": "Chaofan Pan, Yonghao Li, Xin Yang",
-          "arxiv_url": "https://arxiv.org/abs/2612.29026v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29026v1",
-          "project_url": ""
-        },
-        {
-          "title": "Form, Shape, Alignment: What Should 3D Face Distances Preserve?",
-          "link": "https://arxiv.org/abs/2612.29015v1",
-          "pubDate": "2026-12-17T16:01:35Z",
-          "summary": "Comparing face meshes is essential for studying facial variation, retrieving similar faces and recognizing individuals. As differences in mesh topology make direct comparison difficult, existing methods typically align surfaces before comparing them. Yet, alignment can conceal meaningful differences in size and shape. We investigate this problem and define two geometric references without pairwise registration: form, which preserves physical size, and shape, which removes it. We show that standard alignment choices dictate whether a distance measures form or shape: on unseen real subjects, re…",
-          "authors": "Leonardo Pampaloni, Claudio Ferrari, Federico Nocentini, Andrea Cavallaro, Birkan Tunc, Stefano Berretti, Andreas Møgelmose",
-          "arxiv_url": "https://arxiv.org/abs/2612.29015v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29015v1",
-          "project_url": ""
-        },
-        {
-          "title": "Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling",
-          "link": "https://arxiv.org/abs/2612.29009v1",
-          "pubDate": "2026-12-17T15:59:49Z",
-          "summary": "Articulable object modeling is fundamental for interactive digital twins in VR/AR, robotics, and simulation. While 3D Gaussian Splatting enables high-fidelity novel-view rendering, existing methods are largely designed for static scenes and struggle to provide controllable, part-level articulation with compact model size. This gap is especially critical for real-world objects, where multi-part structures, cross-state occlusion, and mixed joint types make joint learning and geometry reconstruction difficult. In this work, we present Multi-Part Triplane-based Gaussian Splatting (MP-TVGS), a uni…",
-          "authors": "Pingping Cai, Guan-Ming Su",
-          "arxiv_url": "https://arxiv.org/abs/2612.29009v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29009v1",
-          "project_url": ""
-        },
-        {
-          "title": "Feature-Based Transfer Learning via Dependence-Adjusted False Negative Control",
-          "link": "https://arxiv.org/abs/2612.29006v1",
-          "pubDate": "2026-12-17T15:58:46Z",
-          "summary": "Transfer learning improves prediction in a target domain by leveraging information from related source domains. We study a feature-based transfer framework for high-dimensional linear regression that uses only source-domain summary statistics. Source information is first used to construct a reduced predictor set through false negative control (FNC), after which the retained predictors are refitted in the target domain using ridge or ridgeless regression. We develop a general prediction theory for subset-based feature transfer and derive explicit results for ridge and ridgeless regression. The…",
-          "authors": "Xinge Jessie Jeng, Jingtian Bai",
-          "arxiv_url": "https://arxiv.org/abs/2612.29006v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29006v1",
-          "project_url": ""
-        },
-        {
-          "title": "AdMuse Video: A Video Agent for End-to-End Advertising Video Production",
-          "link": "https://arxiv.org/abs/2612.28881v1",
-          "pubDate": "2026-12-17T15:10:22Z",
-          "summary": "We present AdMuse Video, an agentic system for automated advertising video production. Given multimodal information about the promoted product, the system aims to generate a comprehensive creative narrative and a set of marketing assets, then compose them into an engaging advertising video. While existing video agents primarily focus on general-purpose video creation, we propose to learn from the collection of real-world advertisements and develop effective advertising practices as a library of marketing skills and creative examples, thus maximizing campaign performance via domain-specific kn…",
-          "authors": "Yuang Zhang, Haoran Wang, Junqi Cheng, Tianyi Wang, Rong Wang, Lingxiao Lu, Zeyu Chen, Jiaxi Gu, Qiyao Wang, Chunhao Tian, Hongyi Yang, Zixun Zhan, Yihang Li, Qinglin Lu",
-          "arxiv_url": "https://arxiv.org/abs/2612.28881v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28881v1",
-          "project_url": ""
-        },
-        {
-          "title": "Kwen: From Post-Trained Qwen to Fixed-State Recurrence",
-          "link": "https://arxiv.org/abs/2612.28848v1",
-          "pubDate": "2026-12-17T14:55:13Z",
-          "summary": "Full attention lets language models access any past token, but its key-value (KV) cache grows with context length. Kimi Delta Attention (KDA) avoids this growth by compressing key-value pairs into a fixed-size recurrent state, but later updates can overwrite earlier associations before a relevant query arrives, impairing long-range retrieval. We propose Kwen (KDA reborn in Qwen), a fully recurrent model obtained by converting post-trained Qwen3.5 teachers. Kwen replaces the teacher's Gated Delta Network (GDN) layers with ordinary KDA and the teacher's full-attention layers with expanded-state…",
-          "authors": "Jiajun Huang, Chengyuan Li, Feiyu Yin, TungYu Yeung",
-          "arxiv_url": "https://arxiv.org/abs/2612.28848v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28848v1",
-          "project_url": ""
-        },
-        {
-          "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
-          "link": "https://arxiv.org/abs/2612.28819v1",
-          "pubDate": "2026-12-17T14:41:16Z",
-          "summary": "Latent chain-of-thought (CoT) reasoning methods train LLMs to reason with continuous latent states, reducing language CoT tokens to a small fixed budget. However, many latent reasoning methods rely solely on outcome-rewarding objectives which mainly supervise whether the latent chain reaches an answer state while giving little guidance to the reasoning space itself. In this paper, we study latent reasoning from the perspective of global reasoning geometry. Based on compact singular value decomposition, we introduce a geometric decomposition of the latent reasoning chain, separating the reason…",
-          "authors": "Ziwen Zhao, Haowei He, Shuangyong Song, Menglin Yang",
-          "arxiv_url": "https://arxiv.org/abs/2612.28819v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28819v1",
-          "project_url": "https://github.com/Newiz430/Geometric-Decomposition"
-        },
-        {
-          "title": "Black-Box Parameter Recovery of Multilayer Transformers in FP16: Attack on Pythia-14M",
-          "link": "https://arxiv.org/abs/2612.28787v1",
-          "pubDate": "2026-12-17T14:30:16Z",
-          "summary": "We demonstrate end-to-end black-box parameter extraction of a pretrained multilayer Transformer under native FP16 inference. Our attack requires only continuous input embeddings and the corresponding residual outputs before the final LayerNorm. To overcome FP16 rounding errors, we introduce zero-carrier and asymmetric-scale probing to isolate attention signals and reconstruct intermediate hidden states. We further exploit the even--odd decomposition of GELU to recover feed-forward parameters. Using $408,640$ query sequences on Pythia-14M, we recover the exact six-layer ordering, correctly ass…",
-          "authors": "Jiaqi Zheng, Shi Tang, Zirui Chen, Xiaoyang Dong",
-          "arxiv_url": "https://arxiv.org/abs/2612.28787v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28787v1",
-          "project_url": ""
-        },
-        {
-          "title": "FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding",
-          "link": "https://arxiv.org/abs/2612.28739v1",
-          "pubDate": "2026-12-17T14:12:10Z",
-          "summary": "Linear attention replaces the growing key-value cache of Transformers with a fixed-size recurrent state, but repeatedly accessing this state can still incur substantial memory traffic during batched decoding. Low-rank approximation offers a natural way to reduce this cost. However, maintaining such representations online is challenging due to the cost of repeated singular value decompositions (SVDs). To address this, we introduce FastRebase, which selectively compresses recurrent states into a hybrid low-rank representation throughout inference without online SVDs. Our key insight is that ran…",
-          "authors": "Sangheon Lee, Hyuk-Jae Lee",
-          "arxiv_url": "https://arxiv.org/abs/2612.28739v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28739v1",
-          "project_url": ""
-        },
-        {
-          "title": "LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education",
-          "link": "https://arxiv.org/abs/2612.28730v1",
-          "pubDate": "2026-12-17T14:07:47Z",
-          "summary": "Multimodal mathematical error diagnosis and instructional feedback remain challenging for frontier large language models: despite strong problem-solving accuracy, existing models struggle to ground error localization in visible handwritten work and diagrams, deliver targeted remediation, and undergo verifiable pedagogical evaluation. To address these gaps, we introduce PRECDU, a six-dimension, 18-criterion evaluation framework with full-score gates; MathTrace, a multimodal benchmark of 1,419 real-world K-12 student submissions; and LAM-MathDiag, a 27B multimodal model specialized for mathemat…",
-          "authors": "Hao Wu, Zhenhong Zhou, Zherui Li, Tianlong Xu, Haoyang Li, Xing Fan, Qingsong Wen",
-          "arxiv_url": "https://arxiv.org/abs/2612.28730v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28730v1",
-          "project_url": ""
-        },
-        {
-          "title": "TwinCore: Native-Exact Heterogeneous CPU-GPU Serving for Memory-Constrained MoE Models",
-          "link": "https://arxiv.org/abs/2612.28716v1",
-          "pubDate": "2026-12-17T13:58:43Z",
-          "summary": "Offloading cold experts of Mixture-of-Experts (MoE) models to the CPU avoids PCIe transfers under tight VRAM budgets, yet standard CPU kernels differ subtly from GPU Tensor Core math, altering greedy trajectories and invalidating cached GPU prefixes. We ask whether a CPU can run cold experts at serving speed while matching a deployed GPU's pre-sampling logits bit-for-bit. We present TwinCore, which maps output channels onto AVX2 lanes to mirror native Tensor Core and fused-activation arithmetic, shares one host weight layout with the GPU to avoid duplication and repacking, and pairs an eligib…",
-          "authors": "Can Xiao, Kangda Cui, Renpeng Zhang, Huage Deng, Bo Jiang, Lei Wang",
-          "arxiv_url": "https://arxiv.org/abs/2612.28716v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28716v1",
-          "project_url": ""
-        },
-        {
-          "title": "Don't Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models",
-          "link": "https://arxiv.org/abs/2612.28714v1",
-          "pubDate": "2026-12-17T13:58:12Z",
-          "summary": "Large-scale vision-language pretraining strongly benefits from data filtering, as poorly aligned image-text pairs provide noisy contrastive supervision and are often better discarded. We show that this intuition does not fully carry over to vision-language distillation. During distillation, weakly aligned pairs may indeed be harmful to the image-text contrastive objective but still provide valuable teacher supervision through feature, relation, or representation distillation. Rather than removing such samples, we propose to adapt how they are used. Specifically, we introduce Alignment-aWare D…",
-          "authors": "Marc Lafon, Elias Ramzi, Monika Wysoczańska, Spyros Gidaris, Renaud Marlet",
-          "arxiv_url": "https://arxiv.org/abs/2612.28714v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28714v1",
-          "project_url": ""
-        },
-        {
-          "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
-          "link": "https://arxiv.org/abs/2612.28663v1",
-          "pubDate": "2026-12-17T13:31:10Z",
-          "summary": "Small vision models running on the sub-100 mW microcontroller units (MCUs) of gram-scale robots generalize poorly, so their accuracy often drops under domain shift. On-device fine-tuning can mitigate domain shift, but requires a supervisory signal during the in-field mission. We propose on-device knowledge distillation, where a 23.77 M-param DINOv3 vision transformer (ViT) teacher, running at 1.07 Hz, generates pseudo-labels to fine-tune a 98 k-param convolutional neural network student, running at 140.6 Hz, both on the same ultra-low-power GWT GAP9 MCU. We quantize DINOv3 to INT8 with per-to…",
-          "authors": "Elia Cereda, Daniele Palossi",
-          "arxiv_url": "https://arxiv.org/abs/2612.28663v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28663v1",
-          "project_url": ""
-        },
-        {
-          "title": "Noise Robustness of Deep-Learning-Based Stress Concentration Factor Estimation from Weld Bead Point Clouds",
-          "link": "https://arxiv.org/abs/2612.28650v1",
-          "pubDate": "2026-12-17T13:26:00Z",
-          "summary": "Accurate estimation of the stress concentration factor (SCF) at weld toes is essential for fatigue assessment of welded structures, but the weld toe radius is difficult to measure reliably. In previous work, the authors proposed a Late-Fusion PointNet that predicts the SCF of cruciform joints directly from cross-section point clouds, trained on 100,000 FEM samples (R2 = 0.998 on noise-free data). This paper examines whether such an end-to-end model still works under the measurement noise of smartphone-based 3D scanning. Gaussian noise with standard deviations of 0.05, 0.1, and 0.2 mm is added…",
-          "authors": "Mao Yokoyama, Minato Akahori, Tetsuo Okada, Yasumi Kawamura, Ginga Hayakawa",
-          "arxiv_url": "https://arxiv.org/abs/2612.28650v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28650v1",
-          "project_url": ""
-        },
-        {
-          "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-          "link": "https://arxiv.org/abs/2612.28590v1",
-          "pubDate": "2026-12-17T13:00:36Z",
-          "summary": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a streaming action-conditioned video world model trained jointly on human and robot interaction videos…",
-          "authors": "Runjia Qian, Yunhan Zhou, Fan Wu, Jiaxing Li, Fan Xie, Zile Wang, Guanjie Chen, Kai Zou, Yaokun Li, Zidong Wang, Jihai Zhang, Yunyi Li, Xingyu Lai, Bolun Wang, Zexiang Liu, Yuzhong Wu, Fei Kang, Mengyin An, Hua Xue, Boyi Jiang, Yaohui Wang, Yang Liu, Yangguang Li",
-          "arxiv_url": "https://arxiv.org/abs/2612.28590v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28590v1",
-          "project_url": ""
-        }
-      ]
+      "ok": false,
+      "items": []
     }
   }
 }
