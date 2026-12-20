@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T02:40:49Z",
+  "generated_at": "2026-12-20T11:19:31Z",
   "feeds": {
     "Science Robotics": {
       "ok": true,
@@ -145,8 +145,8 @@
           "pubDate": "2026-12-16T00:00:00Z",
           "summary": "Nature Machine Intelligence, Published online: 16 December 2026; doi:10.1038/s42256-026-01357-y In this Perspective, Stölzle et al. outline how soft robots can be designed for better performance through evaluation, prototyping and co-design.",
           "authors": "Maximilian Stölzle",
-          "arxiv_url": "",
-          "pdf_url": "",
+          "arxiv_url": "https://arxiv.org/abs/2505.03761v2",
+          "pdf_url": "https://arxiv.org/pdf/2505.03761v2.pdf",
           "project_url": ""
         },
         {
@@ -274,7 +274,7 @@
           "pubDate": "2026-11-17T00:00:00Z",
           "summary": "Mobile robotic gas distribution mapping (GDM) provides critical situational awareness during emergency responses to hazardous gas releases. However, most systems still rely on teleoperation, limiting scalability and response speed. Autonomous active GDM is challenging in unknown and cluttered environments, because the robot must simultaneously explore traversable space, map the environment, and infer the gas distribution belief from sparse chemical measurements. We address this by formulating active GDM as a next-best-trajectory informative path planning (IPP) problem and develop XIT (Explora…",
           "authors": "Mal Fazliu, Matthew J. Coombes, Sen Wang, Cunjia Liu",
-          "arxiv_url": "https://arxiv.org/abs/2602.13739v3",
+          "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2602.13739",
           "project_url": "",
           "author_affiliations": {
@@ -941,7 +941,7 @@
           "pubDate": "2026-12-10T00:00:00Z",
           "summary": "On a known occupancy map, a car-like robot must reach its goal without collision while respecting a minimum turning radius. Tight spaces demand fine control of straight lengths and turn angles in forward and reverse. We propose RS-MoE, a closed-loop policy that predicts one complete Reeds–Shepp primitive per decision, parameterized by maneuver type, direction, and magnitude. Each decoded primitive is kinematically admissible by construction, and geometric masking restricts selection to collision-free magnitudes. Coarse-to-fine bins let the policy assign probability over a broad range of strai…",
           "authors": "Ibrahim Ibrahim, Wilm Decré",
-          "arxiv_url": "https://arxiv.org/abs/2612.07732v1",
+          "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2612.07732",
           "project_url": "",
           "author_affiliations": {
@@ -4365,259 +4365,8 @@
       ]
     },
     "端到端小模型 (Edge)": {
-      "ok": true,
-      "items": [
-        {
-          "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-          "link": "https://arxiv.org/abs/2612.29444v1",
-          "pubDate": "2026-12-17T18:59:57Z",
-          "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outputs from recent anchors using latent-state and timestep geometry, calibrates this predictor from pr…",
-          "authors": "Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker, Muhammad Haris Khan, Salman Khan, Fahad Shahbaz Khan",
-          "arxiv_url": "https://arxiv.org/abs/2612.29444v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29444v1",
-          "project_url": ""
-        },
-        {
-          "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-          "link": "https://arxiv.org/abs/2612.29408v1",
-          "pubDate": "2026-12-17T18:54:49Z",
-          "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert…",
-          "authors": "Hanoona Rasheed, Mohammed Irfan Kurpath, Mohamed Atef Abouelhadid, Ankan Deria, Diaa Addeen Abuhani, Mazen Hany, Jaseel Muhammad, Fadillah Adamsyah Maani, Md Haider Zama, Bin Ren, Mubarak Shah, Ming-Hsuan Yang, Hisham Cholakkal, Fahad Shahbaz Khan, Salman Khan",
-          "arxiv_url": "https://arxiv.org/abs/2612.29408v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29408v1",
-          "project_url": ""
-        },
-        {
-          "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
-          "link": "https://arxiv.org/abs/2612.29397v1",
-          "pubDate": "2026-12-17T18:52:00Z",
-          "summary": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as GRPO generate and optimize multiple trajectories sharing the same visual prompts, incurring substantial computational redundancy across execution stages. Existing systems lack a unified approach to reusing computation across training trajectories, execution engines, and inference replicas. In this paper, we present EVidRL, a redundancy-aware execution frame…",
-          "authors": "Fanzhe Yan, An Wang, Hankun Dai, Ming Hu, Jiaqi Yu, Xuanyu Zheng, Kaiyu Jiang, Bin Wen, Lin Wang, Chengru Song",
-          "arxiv_url": "https://arxiv.org/abs/2612.29397v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29397v1",
-          "project_url": ""
-        },
-        {
-          "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
-          "link": "https://arxiv.org/abs/2612.29351v1",
-          "pubDate": "2026-12-17T18:38:59Z",
-          "summary": "Egocentric human videos capture everyday manipulation at scale, providing diverse interactions and environmental contexts for robot policy learning. However, unlike robot teleoperation data, they lack reliable action labels and differ in visual perspective and end-effector kinematics. Hence, careful design is required to harness the full potential of egocentric data. In this work, we investigate how to comprehensively incorporate egocentric data to effectively transfer human experience into robot skills. To begin with, we devise an automated data processing pipeline, which transforms raw reco…",
-          "authors": "Yan Huang, Linqing Zhong, Yang Zhao, Yingqiao Wang, Xinyue Zhang, Yuan Xu, Ziyu Xiong, Jing Wu, Renxue Wan, Bingcheng Peng, Aogelijiang Niyazi, Daizhen Lv, Lianjin Ye, Zhiwen Hou, Bowen Jiang, Kunyu Yu, Guanghui Ren, Xuan Hu, Zhikai Cai, Geng Xi, Wenbo Ding, Maoqing Yao",
-          "arxiv_url": "https://arxiv.org/abs/2612.29351v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29351v1",
-          "project_url": ""
-        },
-        {
-          "title": "DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training",
-          "link": "https://arxiv.org/abs/2612.29272v1",
-          "pubDate": "2026-12-17T17:58:32Z",
-          "summary": "Obtaining high-performance, deployable robot policies from real-world interaction remains costly in time, computation, and human effort. We present DexLoop, an asynchronous edge-cloud infrastructure for efficient real-robot policy post-training. DexLoop decouples robot execution from cloud-side learning, enabling asynchronous real-world interaction and policy improvement. In single-task evaluations on Dexmal Mirror robots, policies post-trained with DexLoop achieve 95.0% average autonomous success on 10 tasks from RoboChallenge Table30 V2 and 93.1% across 16 challenging manipulation tasks spa…",
-          "authors": "Long Yang, Xiaohang Shi, Xianchi Deng, Chao Wang, Siyu Zhang, Biao Wang, Zhiyu Duan, Ze Yu, Botao Liu, Kangjun Guo, Jie Zhao, Kai Liu, Bin Xie, Tiancai Wang",
-          "arxiv_url": "https://arxiv.org/abs/2612.29272v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29272v1",
-          "project_url": ""
-        },
-        {
-          "title": "Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving",
-          "link": "https://arxiv.org/abs/2612.29249v1",
-          "pubDate": "2026-12-17T17:50:37Z",
-          "summary": "End-to-end driving policies are mostly trained by behavior cloning (BC) with human data. When such a policy drives on its own, small mistakes can take it into states its demonstrations rarely cover, and errors compound. Closed-loop training addresses this mismatch but remains rare for two reasons: scalable infrastructure is lacking, and the training recipe is tricky, especially for flow-matching (FM) action heads widely used by the strongest driving policies. We address both. First, we build a scalable, model-agnostic closed-loop training infrastructure, supporting the high throughput needed…",
-          "authors": "Yuxiao Chen, Maximilian Igl, Peter Karkus, Alexander Naumann, Jef Packer, Bertrand Douillard, Michael Watson, Lan Feng, Boris Ivanovic, Marco Pavone",
-          "arxiv_url": "https://arxiv.org/abs/2612.29249v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29249v1",
-          "project_url": ""
-        },
-        {
-          "title": "Logical Distillation of Transformer Encoders",
-          "link": "https://arxiv.org/abs/2612.29214v1",
-          "pubDate": "2026-12-17T17:31:52Z",
-          "summary": "We present an algorithm that distills transformer encoders into logical formulas. Interpretable surrogates for transformers are important for safety and scientific knowledge discovery. Recent work extracts sparse latent features from transformer activations, but these features alone do not express how information is composed across a sequence. Building on theoretical connections between transformer expressivity and linear temporal logic (LTL), we introduce iterated temporal decision trees (ITDTs), a model that can express any LTL formula as a sequence of decision trees. Each decision tree bui…",
-          "authors": "Matteo Forasassi, Thomas Gärtner, Thomas Lukasiewicz, Sagar Malhotra",
-          "arxiv_url": "https://arxiv.org/abs/2612.29214v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29214v1",
-          "project_url": ""
-        },
-        {
-          "title": "RoPlay: Scaling Imitation Learning Creates Human-Like Agents in Multiplayer 3D Environments",
-          "link": "https://arxiv.org/abs/2612.29176v1",
-          "pubDate": "2026-12-17T17:15:56Z",
-          "summary": "The progress of artificial intelligence is commonly measured by the ability to match or surpass human performance. However, in multiplayer games, an agent must play competently and in a manner that resembles human play. Despite recent advances in generalist game-playing agents, their evaluation has focused almost exclusively on competency. In this paper, we investigate a question that remains open: how do competency and human likeness scale with training data? We present RoPlay, a behavior model that observes the state of the game engine rather than pixels. We train it on 1M hours of human ga…",
-          "authors": "David Durst, Yuguang Yue, Alex Ustimenko, Thomas Lane, Bo Deng, John Wu, Daniel Zhang, Anson Chen, Dian Jia, Kevin Logan, Janet Yu Jin, Yongzhen Qiu, Patrick Liu, Ziyu Guo, Chris Green, Karl Rehm, Yunze Zeng, Nameer Hirschkind, Anphu Dong, David O'Sullivan, Qi Wu, Jack Boever, Jesse Delan, Xiao Yu, Kyle Spence, Wenzhe Shi",
-          "arxiv_url": "https://arxiv.org/abs/2612.29176v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29176v1",
-          "project_url": ""
-        },
-        {
-          "title": "Some Robots Downstairs: Do robots have a place in Sterile Processing?",
-          "link": "https://arxiv.org/abs/2612.29047v1",
-          "pubDate": "2026-12-17T16:15:17Z",
-          "summary": "The Sterile Processing Department (SPD) is one of the most critical yet persistently under-automated components of hospital operations, responsible for reprocessing reusable surgical instruments. While robotics and automation have become deeply integrated into operating rooms, their adoption within the SPD remains limited, despite the growing demands for efficiency, workload reduction, and safety. This gap is reinforced by the historical undervaluation of the SPD labor, which has limited visibility, investment, and technological adoption. This paper presents a narrative review of robotics and…",
-          "authors": "Raghavasimhan Sankaranarayanan, Mohammad Hadi Masoudi, Justin Fordeck, Paul Stuart, Nicholas Ahn, Jiyoung Noh, Jan Heibeyn, Seokhwan Jeong, Arno Sungarian, Yash Chitalia",
-          "arxiv_url": "https://arxiv.org/abs/2612.29047v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29047v1",
-          "project_url": ""
-        },
-        {
-          "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
-          "link": "https://arxiv.org/abs/2612.29037v1",
-          "pubDate": "2026-12-17T16:11:43Z",
-          "summary": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations. DirectAct requires a single forward pass, with no noise sampling, velocity integration, or t…",
-          "authors": "Yuanhao Guo, Junhao Tan, Hejun Zhang, Boxuan Dong, Bin Xiao, Junyi Hu, Zhenxiong Tan, Weihao Yu",
-          "arxiv_url": "https://arxiv.org/abs/2612.29037v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29037v1",
-          "project_url": ""
-        },
-        {
-          "title": "What Does Logit Distillation Preserve in Pre-Trained Class-Incremental Learning?",
-          "link": "https://arxiv.org/abs/2612.29026v1",
-          "pubDate": "2026-12-17T16:05:43Z",
-          "summary": "Stored-logit replay mitigates forgetting in class-incremental learning by caching earlier outputs of the model and regressing to them during later training. With a fixed classification head, however, every saved example also carries outputs for classes that had no positive training examples at the time of storage. Discarding those coordinates and distilling only over classes already observed appears to be a harmless simplification. We investigate what these omitted constraints preserve and show that the simplification is not harmless. Removing them consistently eases the acquisition of new cl…",
-          "authors": "Chaofan Pan, Yonghao Li, Xin Yang",
-          "arxiv_url": "https://arxiv.org/abs/2612.29026v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29026v1",
-          "project_url": ""
-        },
-        {
-          "title": "Form, Shape, Alignment: What Should 3D Face Distances Preserve?",
-          "link": "https://arxiv.org/abs/2612.29015v1",
-          "pubDate": "2026-12-17T16:01:35Z",
-          "summary": "Comparing face meshes is essential for studying facial variation, retrieving similar faces and recognizing individuals. As differences in mesh topology make direct comparison difficult, existing methods typically align surfaces before comparing them. Yet, alignment can conceal meaningful differences in size and shape. We investigate this problem and define two geometric references without pairwise registration: form, which preserves physical size, and shape, which removes it. We show that standard alignment choices dictate whether a distance measures form or shape: on unseen real subjects, re…",
-          "authors": "Leonardo Pampaloni, Claudio Ferrari, Federico Nocentini, Andrea Cavallaro, Birkan Tunc, Stefano Berretti, Andreas Møgelmose",
-          "arxiv_url": "https://arxiv.org/abs/2612.29015v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29015v1",
-          "project_url": ""
-        },
-        {
-          "title": "Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling",
-          "link": "https://arxiv.org/abs/2612.29009v1",
-          "pubDate": "2026-12-17T15:59:49Z",
-          "summary": "Articulable object modeling is fundamental for interactive digital twins in VR/AR, robotics, and simulation. While 3D Gaussian Splatting enables high-fidelity novel-view rendering, existing methods are largely designed for static scenes and struggle to provide controllable, part-level articulation with compact model size. This gap is especially critical for real-world objects, where multi-part structures, cross-state occlusion, and mixed joint types make joint learning and geometry reconstruction difficult. In this work, we present Multi-Part Triplane-based Gaussian Splatting (MP-TVGS), a uni…",
-          "authors": "Pingping Cai, Guan-Ming Su",
-          "arxiv_url": "https://arxiv.org/abs/2612.29009v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29009v1",
-          "project_url": ""
-        },
-        {
-          "title": "Feature-Based Transfer Learning via Dependence-Adjusted False Negative Control",
-          "link": "https://arxiv.org/abs/2612.29006v1",
-          "pubDate": "2026-12-17T15:58:46Z",
-          "summary": "Transfer learning improves prediction in a target domain by leveraging information from related source domains. We study a feature-based transfer framework for high-dimensional linear regression that uses only source-domain summary statistics. Source information is first used to construct a reduced predictor set through false negative control (FNC), after which the retained predictors are refitted in the target domain using ridge or ridgeless regression. We develop a general prediction theory for subset-based feature transfer and derive explicit results for ridge and ridgeless regression. The…",
-          "authors": "Xinge Jessie Jeng, Jingtian Bai",
-          "arxiv_url": "https://arxiv.org/abs/2612.29006v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29006v1",
-          "project_url": ""
-        },
-        {
-          "title": "AdMuse Video: A Video Agent for End-to-End Advertising Video Production",
-          "link": "https://arxiv.org/abs/2612.28881v1",
-          "pubDate": "2026-12-17T15:10:22Z",
-          "summary": "We present AdMuse Video, an agentic system for automated advertising video production. Given multimodal information about the promoted product, the system aims to generate a comprehensive creative narrative and a set of marketing assets, then compose them into an engaging advertising video. While existing video agents primarily focus on general-purpose video creation, we propose to learn from the collection of real-world advertisements and develop effective advertising practices as a library of marketing skills and creative examples, thus maximizing campaign performance via domain-specific kn…",
-          "authors": "Yuang Zhang, Haoran Wang, Junqi Cheng, Tianyi Wang, Rong Wang, Lingxiao Lu, Zeyu Chen, Jiaxi Gu, Qiyao Wang, Chunhao Tian, Hongyi Yang, Zixun Zhan, Yihang Li, Qinglin Lu",
-          "arxiv_url": "https://arxiv.org/abs/2612.28881v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28881v1",
-          "project_url": ""
-        },
-        {
-          "title": "Kwen: From Post-Trained Qwen to Fixed-State Recurrence",
-          "link": "https://arxiv.org/abs/2612.28848v1",
-          "pubDate": "2026-12-17T14:55:13Z",
-          "summary": "Full attention lets language models access any past token, but its key-value (KV) cache grows with context length. Kimi Delta Attention (KDA) avoids this growth by compressing key-value pairs into a fixed-size recurrent state, but later updates can overwrite earlier associations before a relevant query arrives, impairing long-range retrieval. We propose Kwen (KDA reborn in Qwen), a fully recurrent model obtained by converting post-trained Qwen3.5 teachers. Kwen replaces the teacher's Gated Delta Network (GDN) layers with ordinary KDA and the teacher's full-attention layers with expanded-state…",
-          "authors": "Jiajun Huang, Chengyuan Li, Feiyu Yin, TungYu Yeung",
-          "arxiv_url": "https://arxiv.org/abs/2612.28848v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28848v1",
-          "project_url": ""
-        },
-        {
-          "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
-          "link": "https://arxiv.org/abs/2612.28819v1",
-          "pubDate": "2026-12-17T14:41:16Z",
-          "summary": "Latent chain-of-thought (CoT) reasoning methods train LLMs to reason with continuous latent states, reducing language CoT tokens to a small fixed budget. However, many latent reasoning methods rely solely on outcome-rewarding objectives which mainly supervise whether the latent chain reaches an answer state while giving little guidance to the reasoning space itself. In this paper, we study latent reasoning from the perspective of global reasoning geometry. Based on compact singular value decomposition, we introduce a geometric decomposition of the latent reasoning chain, separating the reason…",
-          "authors": "Ziwen Zhao, Haowei He, Shuangyong Song, Menglin Yang",
-          "arxiv_url": "https://arxiv.org/abs/2612.28819v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28819v1",
-          "project_url": "https://github.com/Newiz430/Geometric-Decomposition"
-        },
-        {
-          "title": "Black-Box Parameter Recovery of Multilayer Transformers in FP16: Attack on Pythia-14M",
-          "link": "https://arxiv.org/abs/2612.28787v1",
-          "pubDate": "2026-12-17T14:30:16Z",
-          "summary": "We demonstrate end-to-end black-box parameter extraction of a pretrained multilayer Transformer under native FP16 inference. Our attack requires only continuous input embeddings and the corresponding residual outputs before the final LayerNorm. To overcome FP16 rounding errors, we introduce zero-carrier and asymmetric-scale probing to isolate attention signals and reconstruct intermediate hidden states. We further exploit the even--odd decomposition of GELU to recover feed-forward parameters. Using $408,640$ query sequences on Pythia-14M, we recover the exact six-layer ordering, correctly ass…",
-          "authors": "Jiaqi Zheng, Shi Tang, Zirui Chen, Xiaoyang Dong",
-          "arxiv_url": "https://arxiv.org/abs/2612.28787v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28787v1",
-          "project_url": ""
-        },
-        {
-          "title": "FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding",
-          "link": "https://arxiv.org/abs/2612.28739v1",
-          "pubDate": "2026-12-17T14:12:10Z",
-          "summary": "Linear attention replaces the growing key-value cache of Transformers with a fixed-size recurrent state, but repeatedly accessing this state can still incur substantial memory traffic during batched decoding. Low-rank approximation offers a natural way to reduce this cost. However, maintaining such representations online is challenging due to the cost of repeated singular value decompositions (SVDs). To address this, we introduce FastRebase, which selectively compresses recurrent states into a hybrid low-rank representation throughout inference without online SVDs. Our key insight is that ran…",
-          "authors": "Sangheon Lee, Hyuk-Jae Lee",
-          "arxiv_url": "https://arxiv.org/abs/2612.28739v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28739v1",
-          "project_url": ""
-        },
-        {
-          "title": "LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education",
-          "link": "https://arxiv.org/abs/2612.28730v1",
-          "pubDate": "2026-12-17T14:07:47Z",
-          "summary": "Multimodal mathematical error diagnosis and instructional feedback remain challenging for frontier large language models: despite strong problem-solving accuracy, existing models struggle to ground error localization in visible handwritten work and diagrams, deliver targeted remediation, and undergo verifiable pedagogical evaluation. To address these gaps, we introduce PRECDU, a six-dimension, 18-criterion evaluation framework with full-score gates; MathTrace, a multimodal benchmark of 1,419 real-world K-12 student submissions; and LAM-MathDiag, a 27B multimodal model specialized for mathemat…",
-          "authors": "Hao Wu, Zhenhong Zhou, Zherui Li, Tianlong Xu, Haoyang Li, Xing Fan, Qingsong Wen",
-          "arxiv_url": "https://arxiv.org/abs/2612.28730v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28730v1",
-          "project_url": ""
-        },
-        {
-          "title": "TwinCore: Native-Exact Heterogeneous CPU-GPU Serving for Memory-Constrained MoE Models",
-          "link": "https://arxiv.org/abs/2612.28716v1",
-          "pubDate": "2026-12-17T13:58:43Z",
-          "summary": "Offloading cold experts of Mixture-of-Experts (MoE) models to the CPU avoids PCIe transfers under tight VRAM budgets, yet standard CPU kernels differ subtly from GPU Tensor Core math, altering greedy trajectories and invalidating cached GPU prefixes. We ask whether a CPU can run cold experts at serving speed while matching a deployed GPU's pre-sampling logits bit-for-bit. We present TwinCore, which maps output channels onto AVX2 lanes to mirror native Tensor Core and fused-activation arithmetic, shares one host weight layout with the GPU to avoid duplication and repacking, and pairs an eligib…",
-          "authors": "Can Xiao, Kangda Cui, Renpeng Zhang, Huage Deng, Bo Jiang, Lei Wang",
-          "arxiv_url": "https://arxiv.org/abs/2612.28716v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28716v1",
-          "project_url": ""
-        },
-        {
-          "title": "Don't Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models",
-          "link": "https://arxiv.org/abs/2612.28714v1",
-          "pubDate": "2026-12-17T13:58:12Z",
-          "summary": "Large-scale vision-language pretraining strongly benefits from data filtering, as poorly aligned image-text pairs provide noisy contrastive supervision and are often better discarded. We show that this intuition does not fully carry over to vision-language distillation. During distillation, weakly aligned pairs may indeed be harmful to the image-text contrastive objective but still provide valuable teacher supervision through feature, relation, or representation distillation. Rather than removing such samples, we propose to adapt how they are used. Specifically, we introduce Alignment-aWare D…",
-          "authors": "Marc Lafon, Elias Ramzi, Monika Wysoczańska, Spyros Gidaris, Renaud Marlet",
-          "arxiv_url": "https://arxiv.org/abs/2612.28714v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28714v1",
-          "project_url": ""
-        },
-        {
-          "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
-          "link": "https://arxiv.org/abs/2612.28663v1",
-          "pubDate": "2026-12-17T13:31:10Z",
-          "summary": "Small vision models running on the sub-100 mW microcontroller units (MCUs) of gram-scale robots generalize poorly, so their accuracy often drops under domain shift. On-device fine-tuning can mitigate domain shift, but requires a supervisory signal during the in-field mission. We propose on-device knowledge distillation, where a 23.77 M-param DINOv3 vision transformer (ViT) teacher, running at 1.07 Hz, generates pseudo-labels to fine-tune a 98 k-param convolutional neural network student, running at 140.6 Hz, both on the same ultra-low-power GWT GAP9 MCU. We quantize DINOv3 to INT8 with per-to…",
-          "authors": "Elia Cereda, Daniele Palossi",
-          "arxiv_url": "https://arxiv.org/abs/2612.28663v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28663v1",
-          "project_url": ""
-        },
-        {
-          "title": "Noise Robustness of Deep-Learning-Based Stress Concentration Factor Estimation from Weld Bead Point Clouds",
-          "link": "https://arxiv.org/abs/2612.28650v1",
-          "pubDate": "2026-12-17T13:26:00Z",
-          "summary": "Accurate estimation of the stress concentration factor (SCF) at weld toes is essential for fatigue assessment of welded structures, but the weld toe radius is difficult to measure reliably. In previous work, the authors proposed a Late-Fusion PointNet that predicts the SCF of cruciform joints directly from cross-section point clouds, trained on 100,000 FEM samples (R2 = 0.998 on noise-free data). This paper examines whether such an end-to-end model still works under the measurement noise of smartphone-based 3D scanning. Gaussian noise with standard deviations of 0.05, 0.1, and 0.2 mm is added…",
-          "authors": "Mao Yokoyama, Minato Akahori, Tetsuo Okada, Yasumi Kawamura, Ginga Hayakawa",
-          "arxiv_url": "https://arxiv.org/abs/2612.28650v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28650v1",
-          "project_url": ""
-        },
-        {
-          "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-          "link": "https://arxiv.org/abs/2612.28590v1",
-          "pubDate": "2026-12-17T13:00:36Z",
-          "summary": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a streaming action-conditioned video world model trained jointly on human and robot interaction videos…",
-          "authors": "Runjia Qian, Yunhan Zhou, Fan Wu, Jiaxing Li, Fan Xie, Zile Wang, Guanjie Chen, Kai Zou, Yaokun Li, Zidong Wang, Jihai Zhang, Yunyi Li, Xingyu Lai, Bolun Wang, Zexiang Liu, Yuzhong Wu, Fei Kang, Mengyin An, Hua Xue, Boyi Jiang, Yaohui Wang, Yang Liu, Yangguang Li",
-          "arxiv_url": "https://arxiv.org/abs/2612.28590v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.28590v1",
-          "project_url": ""
-        }
-      ]
+      "ok": false,
+      "items": []
     }
   }
 }
