@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:40:14Z",
+  "generated_at": "2026-12-20T02:40:49Z",
   "feeds": {
     "Science Robotics": {
       "ok": true,
@@ -274,7 +274,7 @@
           "pubDate": "2026-11-17T00:00:00Z",
           "summary": "Mobile robotic gas distribution mapping (GDM) provides critical situational awareness during emergency responses to hazardous gas releases. However, most systems still rely on teleoperation, limiting scalability and response speed. Autonomous active GDM is challenging in unknown and cluttered environments, because the robot must simultaneously explore traversable space, map the environment, and infer the gas distribution belief from sparse chemical measurements. We address this by formulating active GDM as a next-best-trajectory informative path planning (IPP) problem and develop XIT (Explora…",
           "authors": "Mal Fazliu, Matthew J. Coombes, Sen Wang, Cunjia Liu",
-          "arxiv_url": "",
+          "arxiv_url": "https://arxiv.org/abs/2602.13739v3",
           "pdf_url": "https://arxiv.org/pdf/2602.13739",
           "project_url": "",
           "author_affiliations": {
@@ -910,7 +910,7 @@
           "pubDate": "2026-12-10T00:00:00Z",
           "summary": "LiDAR-based 3D Single Object Tracking (3D SOT) is critical for robotic perception and navigation and aims to localize dynamic objects across frames in sparse point clouds. Existing methods, rooted in the Siamese tracking paradigm from 2D vision, rely on costly dual-input designs and excessive motion modeling guided by template priors, hindering their efficiency. Our in-depth analysis reveals: (i) the template paradigm is redundant, as the previous bounding box center encodes sufficient historical context; (ii) complex motion modeling is unnecessary, as geometric alignment provides adequate mo…",
           "authors": "Zhaofeng Hu, Sifan Zhou, Jiahao Nie, Ziyu Zhao, Weizi Li, Ci‐Jyun Liang",
-          "arxiv_url": "",
+          "arxiv_url": "https://arxiv.org/abs/2609.07738v1",
           "pdf_url": "https://arxiv.org/pdf/2609.07738",
           "project_url": "",
           "author_affiliations": {
@@ -941,7 +941,7 @@
           "pubDate": "2026-12-10T00:00:00Z",
           "summary": "On a known occupancy map, a car-like robot must reach its goal without collision while respecting a minimum turning radius. Tight spaces demand fine control of straight lengths and turn angles in forward and reverse. We propose RS-MoE, a closed-loop policy that predicts one complete Reeds–Shepp primitive per decision, parameterized by maneuver type, direction, and magnitude. Each decoded primitive is kinematically admissible by construction, and geometric masking restricts selection to collision-free magnitudes. Coarse-to-fine bins let the policy assign probability over a broad range of strai…",
           "authors": "Ibrahim Ibrahim, Wilm Decré",
-          "arxiv_url": "",
+          "arxiv_url": "https://arxiv.org/abs/2612.07732v1",
           "pdf_url": "https://arxiv.org/pdf/2612.07732",
           "project_url": "",
           "author_affiliations": {
