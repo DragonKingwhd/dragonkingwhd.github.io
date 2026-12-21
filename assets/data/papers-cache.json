@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:43:36Z",
+  "generated_at": "2026-12-21T23:53:29Z",
   "feeds": {
     "Science Robotics": {
       "ok": true,
@@ -274,7 +274,7 @@
           "pubDate": "2026-11-17T00:00:00Z",
           "summary": "Mobile robotic gas distribution mapping (GDM) provides critical situational awareness during emergency responses to hazardous gas releases. However, most systems still rely on teleoperation, limiting scalability and response speed. Autonomous active GDM is challenging in unknown and cluttered environments, because the robot must simultaneously explore traversable space, map the environment, and infer the gas distribution belief from sparse chemical measurements. We address this by formulating active GDM as a next-best-trajectory informative path planning (IPP) problem and develop XIT (Explora…",
           "authors": "Mal Fazliu, Matthew J. Coombes, Sen Wang, Cunjia Liu",
-          "arxiv_url": "https://arxiv.org/abs/2602.13739v3",
+          "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2602.13739",
           "project_url": "",
           "author_affiliations": {
