@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:06:44Z",
+  "generated_at": "2026-12-22T22:36:08Z",
   "feeds": {
     "Science Robotics": {
       "ok": true,
@@ -145,8 +145,8 @@
           "pubDate": "2026-12-21T00:00:00Z",
           "summary": "Nature Machine Intelligence, Published online: 21 December 2026; doi:10.1038/s42256-026-01361-2 Li et al. develop a variational generative framework that maps differentiable free-energy surfaces from molecular energy and directly generates rare-event configurations without simulation data, revealing reaction pathways and protein-folding states.",
           "authors": "Shuo-Hui Li",
-          "arxiv_url": "",
-          "pdf_url": "",
+          "arxiv_url": "https://arxiv.org/abs/2604.09769v2",
+          "pdf_url": "https://arxiv.org/pdf/2604.09769v2.pdf",
           "project_url": ""
         },
         {
@@ -310,7 +310,7 @@
           "pubDate": "2026-11-17T00:00:00Z",
           "summary": "Mobile robotic gas distribution mapping (GDM) provides critical situational awareness during emergency responses to hazardous gas releases. However, most systems still rely on teleoperation, limiting scalability and response speed. Autonomous active GDM is challenging in unknown and cluttered environments, because the robot must simultaneously explore traversable space, map the environment, and infer the gas distribution belief from sparse chemical measurements. We address this by formulating active GDM as a next-best-trajectory informative path planning (IPP) problem and develop XIT (Explora…",
           "authors": "Mal Fazliu, Matthew J. Coombes, Sen Wang, Cunjia Liu",
-          "arxiv_url": "https://arxiv.org/abs/2602.13739v3",
+          "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2602.13739",
           "project_url": "",
           "author_affiliations": {
@@ -4849,259 +4849,8 @@
       ]
     },
     "端到端小模型 (Edge)": {
-      "ok": true,
-      "items": [
-        {
-          "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
-          "link": "https://arxiv.org/abs/2612.35525v1",
-          "pubDate": "2026-12-21T18:59:53Z",
-          "summary": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, directly applying it to causal world models causes severe visual degradation over long-horizon rollouts. We trace this temporal drift to causal context propagation: key/value (K/V) projections commit each video chunk into the KV cache once, which is then repeatedly queried by subs…",
-          "authors": "Yufeng Yuan, Shuaiting Li, Jiahao Wang, Jingye Chen, Qiuyu Wang, Hao Ouyang, Yujun Shen, Haibin Shen, Yao Yao",
-          "arxiv_url": "https://arxiv.org/abs/2612.35525v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.35525v1",
-          "project_url": ""
-        },
-        {
-          "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-          "link": "https://arxiv.org/abs/2612.35514v1",
-          "pubDate": "2026-12-21T18:59:02Z",
-          "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body mot…",
-          "authors": "Runpei Dong, Xialin He, Saurabh Gupta, C. Karen Liu",
-          "arxiv_url": "https://arxiv.org/abs/2612.35514v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.35514v1",
-          "project_url": ""
-        },
-        {
-          "title": "SyncStream: Implicit Two-View Video Streaming",
-          "link": "https://arxiv.org/abs/2612.35477v1",
-          "pubDate": "2026-12-21T18:50:11Z",
-          "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a second. One network streams both text-to-two-view generation and video re-angling, which existing streaming methods treat separately. It reconstructs no scene geometry at inference: a 3D network is used only in training, to reward the relative pose of the generated views. Training combines DMD distillation from a bidirectional two-view teacher with GRPO on the relative pose rewa…",
-          "authors": "Edward Bartrum, Wonbong Jang, Iasonas Kokkinos, Jong Chul Ye",
-          "arxiv_url": "https://arxiv.org/abs/2612.35477v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.35477v1",
-          "project_url": ""
-        },
-        {
-          "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
-          "link": "https://arxiv.org/abs/2612.35476v1",
-          "pubDate": "2026-12-21T18:49:51Z",
-          "summary": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL ($+41.9 \\pm 5.9$ pp HarmBench across three seeds) where static localization baselines stall ($\\le +2.1$ pp), sequentially peeling four nearly…",
-          "authors": "Baiyang Dai, Yuanda Xu",
-          "arxiv_url": "https://arxiv.org/abs/2612.35476v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.35476v1",
-          "project_url": "https://github.com/xuyd16shenqi/wsp-safety"
-        },
-        {
-          "title": "Learning Hierarchical Matrix Operators for Spatially-Varying Deconvolution",
-          "link": "https://arxiv.org/abs/2612.35469v1",
-          "pubDate": "2026-12-21T18:48:15Z",
-          "summary": "Spatially-varying imaging operators arise naturally in many computational imaging systems, including miniaturized microscopes, metalenses, and atmospheric turbulence, where the point spread function (PSF) varies across the field of view. Accurately modeling such operators is critical for high-quality image reconstruction, yet the full operator is prohibitively expensive to store and apply explicitly. Existing approaches approximate operators using a large number of masked convolutions or (nonlinear) deep networks. We propose learning a compressed hierarchical matrix (H-matrix) representation…",
-          "authors": "Nebiyou Yismaw, M. Salman Asif",
-          "arxiv_url": "https://arxiv.org/abs/2612.35469v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.35469v1",
-          "project_url": ""
-        },
-        {
-          "title": "$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale",
-          "link": "https://arxiv.org/abs/2612.35451v1",
-          "pubDate": "2026-12-21T18:44:42Z",
-          "summary": "Computational modeling underpins advances across physics, chemistry, and materials science, and growing quantum mechanical datasets and compute create an opportunity for more general atomistic models. We show that empirical laws can systematically guide this scaling of resources, informing chemistry-dependent data sampling, compute-optimal model sizes, and hyperparameters, while also predicting how learned physical properties improve with scale. To study these scaling laws and efficiently leverage modern hardware, we develop $χ_0$, a graph-free model that learns atomic locality from data. Wit…",
-          "authors": "Eric Qu, Tobias Kreiman, Kelvin Lee, Atul Thakur, Yutong Bai, Aditi S. Krishnapriyan",
-          "arxiv_url": "https://arxiv.org/abs/2612.35451v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.35451v1",
-          "project_url": "https://ask-berkeley.github.io/chi"
-        },
-        {
-          "title": "Optimal LLM Scheduling: What Is Impossible vs. What Is Achievable",
-          "link": "https://arxiv.org/abs/2612.35423v1",
-          "pubDate": "2026-12-21T18:30:35Z",
-          "summary": "Up to now, formulating an LLM scheduling algorithm that approaches the mean end-to-end request latency of the optimal scheduler has remained an open problem. Currently, the strongest-known performance guarantees are achieved by clairvoyant schedulers, which are schedulers that know the output lengths of requests ahead of time. However, even the Smallest Volume First (SVF) scheduling algorithm, a state-of-the-art clairvoyant scheduler, only guarantees that its latency is no more than approximately $3\\times$ that of the optimal scheduler -- a relatively loose bound. In this paper, we investigat…",
-          "authors": "Jerry Bao",
-          "arxiv_url": "https://arxiv.org/abs/2612.35423v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.35423v1",
-          "project_url": ""
-        },
-        {
-          "title": "Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks",
-          "link": "https://arxiv.org/abs/2612.35406v1",
-          "pubDate": "2026-12-21T18:22:07Z",
-          "summary": "Self-distillation has emerged as a strong alternative to reinforcement learning with verifiable rewards (RLVR). A self-teacher with privileged information (e.g., a reference solution) provides dense token-level supervision on hard problems where RLVR rarely receives positive reward. In practice, however, on-policy self-distillation (on-policy SD) often fails on long chain-of-thought tasks such as mathematical reasoning. Privileged information induces a distribution gap -- the teacher reasons very differently than the student, causing the student's reasoning to collapse. Prior methods constrai…",
-          "authors": "Jingwu Tang, Xingzhi Guo, Chen Henry Wu, Zhiwei Steven Wu, Fei Fang, Joo-Kyung Kim",
-          "arxiv_url": "https://arxiv.org/abs/2612.35406v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.35406v1",
-          "project_url": ""
-        },
-        {
-          "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
-          "link": "https://arxiv.org/abs/2612.35372v1",
-          "pubDate": "2026-12-21T18:05:17Z",
-          "summary": "Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unified framework that jointly localizes visible speakers and predicts their speaking activity directly from full-frame video. Building on the observation that audio-visual synchronization provides spatial cues for speaker localization, we pretrain dense synchronization across image regions. A query-based decoder then enables end-to-end speak…",
-          "authors": "Zhongrui Gui, Junyu Xie, Tengda Han, Weidi Xie, Andrew Zisserman",
-          "arxiv_url": "https://arxiv.org/abs/2612.35372v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.35372v1",
-          "project_url": ""
-        },
-        {
-          "title": "Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolutionary Prototype Generation",
-          "link": "https://arxiv.org/abs/2612.35368v1",
-          "pubDate": "2026-12-21T18:02:22Z",
-          "summary": "Tabular foundation models use labeled examples as context, with the computational cost of standard attention growing quadratically with context size. Smaller contexts can reduce inference costs, and at a fixed size, synthetic examples may preserve predictive performance better than selected training instances. Prior work has relied on predictor gradients or model-specific context representations, leaving open whether class probabilities suffice to learn a compact synthetic context in the original feature space. We introduce PICS (Portable In-Context Sets), a derivative-free dataset distillati…",
-          "authors": "Oroel Ipas, Guillermo Gomez-Trenado, Rocío Romero-Zaliz, Isaac Triguero",
-          "arxiv_url": "https://arxiv.org/abs/2612.35368v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.35368v1",
-          "project_url": "https://github.com/oroelipas/PICS"
-        },
-        {
-          "title": "EgoWhale: High-Throughput Ego2Robot Data Synthesis",
-          "link": "https://arxiv.org/abs/2612.35170v1",
-          "pubDate": "2026-12-21T16:40:21Z",
-          "summary": "Egocentric human-manipulation data has been widely used for robot task training due to its easy collection and large scale. However, the graphical gap between human arms and robots has led to worse training performance. To bridge this gap, a pipeline has been built to convert egocentric human data to synthesized robot data, but this serial execution pipeline cannot efficiently and continuously process the large-scale data stream. To establish a sustainable data processing pipeline and accelerate it, we present EgoWhale, a high-throughput pipeline that combines asynchronous pipeline parallelis…",
-          "authors": "Qijun He, Youcheng Fang, Binghua Ren, Mingqi Yuan, Jiayu Chen",
-          "arxiv_url": "https://arxiv.org/abs/2612.35170v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.35170v1",
-          "project_url": ""
-        },
-        {
-          "title": "What Dice Misses: Small-Lesion Loss in Compressed Whole-Body PET/CT Segmentation",
-          "link": "https://arxiv.org/abs/2612.35162v1",
-          "pubDate": "2026-12-21T16:35:36Z",
-          "summary": "Compressed segmentation networks are judged by a global overlap metric and a theoretical compute count, yet in oncologic PET/CT the error that matters clinically is a missed small lesion, which a volume-weighted score barely registers. We compressed a leakage-controlled ResEnc-L nnU-Net teacher to 50% and 30% of its multiply--accumulate operations (MACs) by structured pruning or by compact students trained from scratch, recovered every student with knowledge distillation (KD) under one protocol, and evaluated all models once on a sealed cohort of 304 FDG and PSMA studies (5,309 lesions) under…",
-          "authors": "Marouane Tliba, Taifour Yousra, Mohammed Oussama Benyahia, Mohamed Amine Kerkouri, Nour Aburaed, Alessandro Bruno, Azeddine Beghdadi, Aladine Chetouani",
-          "arxiv_url": "https://arxiv.org/abs/2612.35162v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.35162v1",
-          "project_url": "https://github.com/mtliba/beyond-dice-petct.git"
-        },
-        {
-          "title": "PTQ4SAM3D: Post-Training Quantization for 3Dfying Anything Model",
-          "link": "https://arxiv.org/abs/2612.35145v1",
-          "pubDate": "2026-12-21T16:30:44Z",
-          "summary": "Despite its remarkable 3D object reconstruction capabilities, SAM3D incurs substantial computational costs that hinder practical deployment. Post-Training Quantization (PTQ) offers a promising solution, yet existing methods exhibit considerable performance degradation. Our investigation reveals two distinctive quantization challenges: distributional heterogeneity within the Mixture-of-Transformers architecture and nonuniform geometric sensitivity to quantization errors. To address these challenges, we propose PTQ4SAM3D, an architecture- and geometry-aware PTQ framework. Cross-Stream Reparamet…",
-          "authors": "Wenlun Zhang, Yunshan Zhong, Zihao Ding, Zhen Xu, Xinghao Lu, Kentaro Yoshioka",
-          "arxiv_url": "https://arxiv.org/abs/2612.35145v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.35145v1",
-          "project_url": ""
-        },
-        {
-          "title": "What Matters When Distilling a Chest X-Ray Foundation Model into an Efficient Student? A Controlled Study under Teacher-Familiar and Teacher-Unseen Cohorts",
-          "link": "https://arxiv.org/abs/2612.35144v1",
-          "pubDate": "2026-12-21T16:30:31Z",
-          "summary": "Distilling domain-pretrained Vision Transformers into compact backbones offers a practical path to efficient chest X-ray (CXR) deployment, yet what actually drives cross-hospital generalization remains unclear. We conduct a controlled empirical study of RAD-DINO ViT-B/14 distillation on CheXpert-small across six evaluation panels: unseen VinDr-CXR and teacher-familiar NIH, MIMIC-CXR (validation, manual, automatic), and BRAX. Under matched foundations and 6-epoch budgets, we compare clean distillation (Clean-KD), patient-bank Fourier amplitude mixing with view-matched teacher targets (PB-FKD),…",
-          "authors": "Muhammad Awais Tariq, Tehseen Zia, Iqrar Abbas",
-          "arxiv_url": "https://arxiv.org/abs/2612.35144v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.35144v1",
-          "project_url": ""
-        },
-        {
-          "title": "Vision-Aided IMU Calibrator: Robust On-body IMU Calibration from a Single Video",
-          "link": "https://arxiv.org/abs/2612.35134v1",
-          "pubDate": "2026-12-21T16:26:21Z",
-          "summary": "Inertial motion capture depends on expressing each IMU's orientations and accelerations in a shared world frame and knowing how each sensor is rotated relative to the body segment it is attached to. However, in practice, this requires careful placement and manual calibration routines (T-Pose) that do not scale to arbitrary sensor sets or in-the-wild use. We present VAIC, a visual-inertial calibration method that uses a few seconds of monocular video of arbitrary user motion plus uncalibrated IMU streams to jointly recover (1) each sensor's body location (as a vertex on an SMPL mesh), (2) its…",
-          "authors": "Dominik Hollidt, Christian Holz",
-          "arxiv_url": "https://arxiv.org/abs/2612.35134v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.35134v1",
-          "project_url": "https://siplab.org/projects/vaic"
-        },
-        {
-          "title": "Spherical Möbius-Poisson Density Networks: Native Probability-Density Representations, Hyperbolic Group Evolution, and Multi-Sphere Factorization",
-          "link": "https://arxiv.org/abs/2612.35132v1",
-          "pubDate": "2026-12-21T16:26:11Z",
-          "summary": "Standard autoregressive models like Transformers represent hidden states as unbounded Euclidean vectors without concentration semantics, estimating uncertainty via Softmax entropy or external probes. Building on the Möbius group reduction of spherical Kuramoto oscillators, we introduce MobiusPDN, an end-to-end sequence model in a multi-sphere density space without Euclidean residuals or linear heads. Tokens initialize as hyperbolic Poisson kernel densities and evolve inside $(\\mathbb{B}^d)^M$, where $a_m\\in\\mathbb{B}^d$ encodes direction $a_m/\\|a_m\\|_2$ and concentration $r_m=\\|a_m\\|_2\\in(0,1…",
-          "authors": "Huazhen Ding, Ben Niu",
-          "arxiv_url": "https://arxiv.org/abs/2612.35132v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.35132v1",
-          "project_url": ""
-        },
-        {
-          "title": "DyFlow: Learning Motion-aware Representations for Vision-Language-Action Flow Policies",
-          "link": "https://arxiv.org/abs/2612.35065v1",
-          "pubDate": "2026-12-21T15:52:33Z",
-          "summary": "Vision-Language-Action (VLA) models have recently achieved remarkable success in robotic manipulation. However, most existing methods either ignore explicit manipulation dynamics or require adjacent observations to learn motion representations during training, which are unavailable at inference time, resulting in a train--inference mismatch and suboptimal policy learning. To address this issue, we propose DyFlow, a Dynamics-aware Flow policy that explicitly models manipulation dynamics while preserving train--inference consistency. DyFlow first pretrains a semantic--motion disentangled repres…",
-          "authors": "Qiyu Sun, Zhewen Zhang, Xun Liu, Tianli Feng, JingXu, Yang Tang",
-          "arxiv_url": "https://arxiv.org/abs/2612.35065v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.35065v1",
-          "project_url": ""
-        },
-        {
-          "title": "Analyzing and Stabilizing Classifier Score Distillation for Text-to-Image Synthesis",
-          "link": "https://arxiv.org/abs/2612.35009v1",
-          "pubDate": "2026-12-21T15:25:34Z",
-          "summary": "Distribution Matching Distillation (DMD) accelerates diffusion and flow-matching models by compressing their iterative sampling process into a few steps. Recent work shows that its gradient can be decomposed into a DM term and a CFG-augmentation (CA) term, with CA providing a particularly strong distillation signal in text-to-image generation. Yet why CA is effective, and what constraints are needed to stabilize it, remain underexplored. To analyze its effectiveness, we first conduct synthetic experiments illustrating that finer condition groupings yield more discriminative classifier-score d…",
-          "authors": "Liangyu Yuan, Dongyang Liu, Zheng Xiong",
-          "arxiv_url": "https://arxiv.org/abs/2612.35009v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.35009v1",
-          "project_url": "https://github.com/851695e35/ASCSD"
-        },
-        {
-          "title": "Laminar Latent Diffusion",
-          "link": "https://arxiv.org/abs/2612.34917v1",
-          "pubDate": "2026-12-21T14:41:56Z",
-          "summary": "Mapping discrete sequences and sensory inputs into a smooth, learnable continuous latent space remains challenging: over-regularized embeddings collapse to noise, whereas unconstrained Gaussian-channel autoencoders exhibit cryptographic Gaussianity---matching a Gaussian marginal while hiding structure in high-frequency codes invisible to any denoiser. We introduce Laminar Latent Diffusion (LLD), a parameter-free variational framework grounded in an exact identity linking mutual information, denoising error, and stochastic change of measure. Jointly training an encoder-decoder with a continuou…",
-          "authors": "Ivan Oseledets",
-          "arxiv_url": "https://arxiv.org/abs/2612.34917v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.34917v1",
-          "project_url": ""
-        },
-        {
-          "title": "Form, Definitions, Structure: What an Ontology Adds for Small Language Models on Manufacturing Logs",
-          "link": "https://arxiv.org/abs/2612.34915v1",
-          "pubDate": "2026-12-21T14:41:35Z",
-          "summary": "Open small language models can turn shop-floor text into a knowledge graph inside the plant, usually grounded by the domain's ontology in their prompt; how much the ontology itself adds, beyond the names of its terms, is rarely isolated. We measure it on the CiP-DMD production logs, where five open models of at most 10B parameters map each entry to its actions and components; each model, prompted in three styles, receives the ontology's names or the full ontology and is scored on real rows, on paraphrases without the vocabulary's trigger words, and on quality data. None of the three pre-regis…",
-          "authors": "Martino M. L. Pulici, Diego Rincon-Yanez, Wilma J. Schmidt, Cuong Xuan Chu, Evgeny Kharlamov, Volker Tresp",
-          "arxiv_url": "https://arxiv.org/abs/2612.34915v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.34915v1",
-          "project_url": ""
-        },
-        {
-          "title": "ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation",
-          "link": "https://arxiv.org/abs/2612.34907v1",
-          "pubDate": "2026-12-21T14:38:12Z",
-          "summary": "Online reinforcement learning (RL) has emerged as an effective approach to improving vision-and-language navigation beyond imitation learning. However, extending RL to multiple navigation tasks can undermine the performance of individual tasks. Empirically, a policy trained jointly on instruction following, object goal navigation and embodied visual tracking underperforms its single-task counterparts. To address this, we present ConfluxNav, a framework that decouples task specialization from policy unification. We first train a dedicated RL specialist for each task family and subsequently dis…",
-          "authors": "Aocheng Luo, Shaoan Wang, Shihan Kong, Xiheng Yu, Yifei Wang, Xingyu Chen, Dongyue Li, Weixin Wang, Tingxiang Fan, Junzhi Yu",
-          "arxiv_url": "https://arxiv.org/abs/2612.34907v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.34907v1",
-          "project_url": ""
-        },
-        {
-          "title": "DTD-Amodal: Structure-and-Detail Dual-Teacher Distillation for Fast and High-Quality Amodal Completion",
-          "link": "https://arxiv.org/abs/2612.34863v1",
-          "pubDate": "2026-12-21T14:15:51Z",
-          "summary": "Amodal completion aims to reconstruct plausible content for occluded regions. Although diffusion models exhibit strong generative ability, their application to amodal completion is limited by scarce ground-truth occlusion data and expensive iterative sampling. We propose DTD-Amodal, a novel Structure-and-Detail Dual-Teacher Distillation framework for fast and high-quality amodal completion. A structure-aware teacher provides structural completion guidance, while a detail-rich generative teacher enhances visual realism. Notably, the student distillation stage requires no paired amodal annotati…",
-          "authors": "Chengjie Yi, Xinyang Li, Zhangyu Lai, Shengchuan Zhang",
-          "arxiv_url": "https://arxiv.org/abs/2612.34863v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.34863v1",
-          "project_url": ""
-        },
-        {
-          "title": "Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs",
-          "link": "https://arxiv.org/abs/2612.34850v1",
-          "pubDate": "2026-12-21T14:10:28Z",
-          "summary": "Vision-language models (VLMs) have achieved remarkable progress. However, processing high-resolution images and long videos generates a massive number of vision tokens, creating a severe inference bottleneck due to the quadratic complexity of attention mechanisms. Previous efforts to mitigate this issue have primarily focused on accelerating the prefill stage by reducing the number of vision tokens, often yielding limited practical speedups while neglecting the increasingly time-consuming decoding stage when the generated response is long. In addition, existing approaches heavily rely on atte…",
-          "authors": "Shuai Wang, Shitong Shao, Qi Xuan, Zhaowei Zhu, Jiaheng Wei",
-          "arxiv_url": "https://arxiv.org/abs/2612.34850v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.34850v1",
-          "project_url": ""
-        },
-        {
-          "title": "LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents",
-          "link": "https://arxiv.org/abs/2612.34811v1",
-          "pubDate": "2026-12-21T13:52:24Z",
-          "summary": "Robot-use agents (RUAs) use vision-language models (VLMs) to write manipulation code, but run open-loop once motion starts, leaving robots blind to disturbances and deaf to speech. Existing work leaves this gap open: faster planners stay open-loop, prior monitors emit bare stops or couple to VLAs, and reactive policies need end-to-end retraining instead of wrapping modular planners. Making unmodified RUAs live is hard: VLMs up to 32B miss over half of stops, unified 7B-27B models hit a capacity-latency-precision trade-off while tested 7B-9B checkpoints fail at goal switching without replannin…",
-          "authors": "Yixiang Zhu, Chenxi Xu, Jiangtao Xu, Yusong Hu, Xinyu Chen",
-          "arxiv_url": "https://arxiv.org/abs/2612.34811v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.34811v1",
-          "project_url": ""
-        },
-        {
-          "title": "AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving",
-          "link": "https://arxiv.org/abs/2612.34776v1",
-          "pubDate": "2026-12-21T13:34:25Z",
-          "summary": "End-to-end driving models rely heavily on large datasets but make limited use of their own planning experience. Can they continue to improve without collecting new driving data? AutoRSI is a framework for recursive selfimprovement in end-to-end autonomous driving. Its Future Motion Encoder (FME) maps current observations to a representation of future motion, enabling the planner to retrieve past driving experiences relevant to the current scene. Simulation-verified trajectories from these experiences guide the search for new plans, while a Recursive Score Corrector (RSC) learns to reduce bias…",
-          "authors": "Jiwei Yang, Zhengxian Chen, Pengyi Xiao, Chaosheng Huang, Jun Li",
-          "arxiv_url": "https://arxiv.org/abs/2612.34776v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.34776v1",
-          "project_url": ""
-        }
-      ]
+      "ok": false,
+      "items": []
     }
   }
 }
