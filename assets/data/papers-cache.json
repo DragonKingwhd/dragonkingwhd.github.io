@@ -1,9 +1,39 @@
 {
-  "generated_at": "2026-12-23T12:49:57Z",
+  "generated_at": "2026-12-23T22:23:05Z",
   "feeds": {
     "Science Robotics": {
       "ok": true,
       "items": [
+        {
+          "title": "Legged robots for the next decade: From locomotion to mission-ready systems",
+          "link": "https://www.science.org/doi/abs/10.1126/scirobotics.aej8964?af=R",
+          "pubDate": "2026-12-23T08:00:00Z",
+          "summary": "Science Robotics, Volume 11, Issue 121, December 2026.",
+          "authors": "Hyeongjun Kim, Moonkyu Jung, Filip Bjelonic, Andrei Cramariuc, Ioannis Dadiotis, Victor Klemm, Choongin Lee, Marco Hutter, Jemin Hwangbo",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": ""
+        },
+        {
+          "title": "Small drones: From agile flight to embodied autonomy",
+          "link": "https://www.science.org/doi/abs/10.1126/scirobotics.ael8602?af=R",
+          "pubDate": "2026-12-23T08:00:00Z",
+          "summary": "Science Robotics, Volume 11, Issue 121, December 2026.",
+          "authors": "Davide Scaramuzza and Dario Floreano",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": ""
+        },
+        {
+          "title": "Reflecting on a decade of Science Robotics",
+          "link": "https://www.science.org/doi/abs/10.1126/scirobotics.aeo3622?af=R",
+          "pubDate": "2026-12-23T08:00:00Z",
+          "summary": "Science Robotics, Volume 11, Issue 121, December 2026.",
+          "authors": "Amos Matsiko",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": ""
+        },
         {
           "title": "Ten years of advances in field robotics",
           "link": "https://www.science.org/doi/abs/10.1126/scirobotics.aem4746?af=R",
@@ -905,7 +935,7 @@
           "pubDate": "2026-12-15T00:00:00Z",
           "summary": "Adverse weather degrades LiDAR measurements nonuniformly, leaving distant regions and missing-return locations weakly constrained by the corrupted observation. Effective restoration must therefore suppress weather-induced clutter while reconstructing clean geometry that is poorly observed or absent. We introduce Adverse-to-Clear Flow (A2CFlow), a conditional rectified-flow framework that generates a clean range-and-reflectance scan from Gaussian noise conditioned on a single adverse-weather observation. To account for spatially varying restoration difficulty, we propose Range-Aware Flow Sched…",
           "authors": "Peiyang Ni, Xiaorui Sun, Lu Zhang, Heng Tao Shen, Xiaofeng Zhu, Ping Hu",
-          "arxiv_url": "",
+          "arxiv_url": "https://arxiv.org/abs/2612.10841v1",
           "pdf_url": "https://arxiv.org/pdf/2612.10841",
           "project_url": "",
           "author_affiliations": {
