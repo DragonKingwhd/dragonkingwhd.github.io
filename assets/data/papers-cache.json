@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:08:37Z",
+  "generated_at": "2026-12-29T22:55:25Z",
   "feeds": {
     "Science Robotics": {
       "ok": true,
@@ -117,8 +117,89 @@
       ]
     },
     "Nature Machine Intelligence": {
-      "ok": false,
-      "items": []
+      "ok": true,
+      "items": [
+        {
+          "title": "Biologically informed variational inference enables interpretable cell phenotyping and discovery",
+          "link": "https://www.nature.com/articles/s42256-026-01346-1",
+          "pubDate": "2026-12-23T00:00:00Z",
+          "summary": "Nature Machine Intelligence, Published online: 23 December 2026; doi:10.1038/s42256-026-01346-1 Arnoldt et al. introduce NetworkVI, a deep learning model that builds biological knowledge into its architecture to integrate single-cell multi-omics data. It reveals immune cell substates, ageing signatures and CRISPR perturbation effects.",
+          "authors": "Lucas Arnoldt",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": ""
+        },
+        {
+          "title": "Physics-inspired neural networks enable efficient graph colouring",
+          "link": "https://www.nature.com/articles/s42256-026-01360-3",
+          "pubDate": "2026-12-22T00:00:00Z",
+          "summary": "Nature Machine Intelligence, Published online: 22 December 2026; doi:10.1038/s42256-026-01360-3 A physics-inspired neural network solves challenging graph-colouring problems, assigning different colours to connected nodes. It outperforms tested neural methods and handles graphs up to 20 times larger than its training examples.",
+          "authors": "Lorenzo Colantonio",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": ""
+        },
+        {
+          "title": "FLARE enables fine-grained alignment of spectral and molecular representations for enhanced metabolite annotation",
+          "link": "https://www.nature.com/articles/s42256-026-01366-x",
+          "pubDate": "2026-12-22T00:00:00Z",
+          "summary": "Nature Machine Intelligence, Published online: 22 December 2026; doi:10.1038/s42256-026-01366-x Chen et al. present FLARE, an artificial intelligence model that identifies metabolites from mass spectrometry data by mapping individual spectral peaks to specific molecular substructures.",
+          "authors": "Yan Zhou Chen",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": ""
+        },
+        {
+          "title": "Unlocking diverse molecular binding modes using latent feature sampling",
+          "link": "https://www.nature.com/articles/s42256-026-01352-3",
+          "pubDate": "2026-12-22T00:00:00Z",
+          "summary": "Nature Machine Intelligence, Published online: 22 December 2026; doi:10.1038/s42256-026-01352-3 Lai et al. present DynaHelix, a framework that uses the latent features of biomolecular structure prediction models to guide the sampling of diverse binding modes. The approach improves the structural accuracy for antibody–antigen, protein–protein and protein–DNA complexes and reduces the computational sampling budget by an order of magnitude.",
+          "authors": "Houtim Lai",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": ""
+        },
+        {
+          "title": "Learning parallel decoding for real-time quantum error correction",
+          "link": "https://www.nature.com/articles/s42256-026-01337-2",
+          "pubDate": "2026-12-21T00:00:00Z",
+          "summary": "Nature Machine Intelligence, Published online: 21 December 2026; doi:10.1038/s42256-026-01337-2 A neural network that decodes quantum errors in parallel enables scalable, real-time quantum error correction, achieving high decoding accuracy on experimental data from multiple superconducting quantum processors and high decoding throughput on a single tensor processing unit at code distances up to 25.",
+          "authors": "Kai Zhang",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": ""
+        },
+        {
+          "title": "A forward look on AI foundation models in computational fluid dynamics",
+          "link": "https://www.nature.com/articles/s42256-026-01342-5",
+          "pubDate": "2026-12-21T00:00:00Z",
+          "summary": "Nature Machine Intelligence, Published online: 21 December 2026; doi:10.1038/s42256-026-01342-5 Ashton et al. establish a transparent scaling framework for computational fluid dynamics foundation models, quantifying when simulation data generation or model training dominates compute, storage and cost.",
+          "authors": "Neil Ashton",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": ""
+        },
+        {
+          "title": "Differentiable free-energy surface as a variational approach to directly observing rare events using generative deep learning models",
+          "link": "https://www.nature.com/articles/s42256-026-01361-2",
+          "pubDate": "2026-12-21T00:00:00Z",
+          "summary": "Nature Machine Intelligence, Published online: 21 December 2026; doi:10.1038/s42256-026-01361-2 Li et al. develop a variational generative framework that maps differentiable free-energy surfaces from molecular energy and directly generates rare-event configurations without simulation data, revealing reaction pathways and protein-folding states.",
+          "authors": "Shuo-Hui Li",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": ""
+        },
+        {
+          "title": "A thank you to our referees",
+          "link": "https://www.nature.com/articles/s42256-026-01371-0",
+          "pubDate": "2026-12-16T00:00:00Z",
+          "summary": "Nature Machine Intelligence, Published online: 16 December 2026; doi:10.1038/s42256-026-01371-0 AI tools are now used in most parts of the scientific process, including peer review. Here, we reflect on the enduring value of human judgement, expertise and community engagement in maintaining trust in science, and offer guidance for our referees.",
+          "authors": "",
+          "arxiv_url": "",
+          "pdf_url": "",
+          "project_url": ""
+        }
+      ]
     },
     "IEEE T-RO (Trans. Robotics)": {
       "ok": true,
@@ -4732,259 +4813,8 @@
       ]
     },
     "端到端小模型 (Edge)": {
-      "ok": true,
-      "items": [
-        {
-          "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
-          "link": "https://arxiv.org/abs/2612.45377v1",
-          "pubDate": "2026-12-28T18:57:20Z",
-          "summary": "Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) and world-action models (WAMs), entangle 3D geometry and kinematics inside their weights and degrade under spatial perturbations. Frontier-model agents incur high API costs and latency. Compact vision-language model (VLM) agents rely on external SAM 3 detectors and auxiliary VLAs, or discretize outputs into coarse step tokens. We introduce PodeRUA, a robot-use agent (RUA) built on code at every stag…",
-          "authors": "Chongyu Fan, Gaowen Liu, Ramana Rao Kompella, Sijia Liu",
-          "arxiv_url": "https://arxiv.org/abs/2612.45377v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.45377v1",
-          "project_url": ""
-        },
-        {
-          "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
-          "link": "https://arxiv.org/abs/2612.45373v1",
-          "pubDate": "2026-12-28T18:56:11Z",
-          "summary": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger model to the smaller student, whenever the larger model is queried. This creates a non-stationary system, with both the router and the student constantly adapting. The process trades off the overall performance of the system and the autonomy of the small model, which reflects the privacy of the com…",
-          "authors": "Yilun Hua, Yoav Artzi",
-          "arxiv_url": "https://arxiv.org/abs/2612.45373v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.45373v1",
-          "project_url": ""
-        },
-        {
-          "title": "Data-Computed Low-Order Predictors as Inductive Biases for Neural Network Training",
-          "link": "https://arxiv.org/abs/2612.45204v1",
-          "pubDate": "2026-12-28T17:32:15Z",
-          "summary": "Neural networks are known to learn low-complexity components of a target function preferentially during training. Motivated by this observation, we ask whether such components can instead be estimated directly from labelled training data and supplied to the network before training. We construct a convolutional low-degree Hermite predictor, in which Hermite polynomials act on the principal components of local image patches, their responses are pooled spatially, and the resulting coefficients are fitted to the labelled training data by ridge regression. The predictor is incorporated as a frozen…",
-          "authors": "A. Constantin, A. Lukas, L. A. Nutricati",
-          "arxiv_url": "https://arxiv.org/abs/2612.45204v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.45204v1",
-          "project_url": ""
-        },
-        {
-          "title": "There's Something Inside Me: Racing Through a Spiking Language Model",
-          "link": "https://arxiv.org/abs/2612.45098v1",
-          "pubDate": "2026-12-28T16:22:20Z",
-          "summary": "The idea is a game in which playing changes the weights of a neural network, while the network resists. The network is a small language model, Gemma 3 270M, converted so that its artificial neurons signal in spikes, short pulses like a brain's. Each player is an intruder, one extra spike racing through the model's layers, and the first across picks the next word of a sentence that starts \"There's something inside me\". Every finished run then teaches the model the word it arrived at, by one step of ordinary training. What pushes back is the model's own traffic: running into one of its spikes s…",
-          "authors": "Vova Zakharov",
-          "arxiv_url": "https://arxiv.org/abs/2612.45098v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.45098v1",
-          "project_url": ""
-        },
-        {
-          "title": "ST-JEPA: JEPA-Enhanced Temporal Scene-Trajectory Representation Learning for End-to-End Autonomous Driving",
-          "link": "https://arxiv.org/abs/2612.45081v1",
-          "pubDate": "2026-12-28T16:08:21Z",
-          "summary": "End-to-end autonomous driving requires compact representations that preserve planning-relevant spatial and temporal context. Recent ViT-based E2E planners often introduce trajectory queries only after visual feature extraction, which limits the interaction between planning intent and visual representation learning during encoding. In compact-token variants, scene tokens typically receive auxiliary supervision without direct self-supervision on their latent representations. To address these limitations, we present ST-JEPA, a temporal scene-trajectory representation learning framework with two…",
-          "authors": "Cheng Chi, Yun Wang, Kaixin Xiong, Jiayi Guan, Zhenxin Zhu, Guang Chen, Hangjun Ye, Xin Yang, Bing Wang",
-          "arxiv_url": "https://arxiv.org/abs/2612.45081v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.45081v1",
-          "project_url": ""
-        },
-        {
-          "title": "ReAscent: Recursive Self-Improvement Beyond Reinforcement Learning Plateaus",
-          "link": "https://arxiv.org/abs/2612.45062v1",
-          "pubDate": "2026-12-28T15:59:24Z",
-          "summary": "Recursive self-improvement (RSI) methods based on iterative weight updates typically construct training signals from the previous generation's problem-solving experience and rely primarily on reinforcement learning (RL) to update the language model's weights. During RL, however, gradient interference across problems causes the model to forget some solutions as it learns others. Performance plateaus when forgetting offsets the gains from learning new solutions. We introduce ReAscent, an RSI method that uses distillation to reduce forgetting during subsequent RL. In each round, we initialize th…",
-          "authors": "Guanyu Wang, Xu Chu",
-          "arxiv_url": "https://arxiv.org/abs/2612.45062v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.45062v1",
-          "project_url": ""
-        },
-        {
-          "title": "AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control",
-          "link": "https://arxiv.org/abs/2612.45040v1",
-          "pubDate": "2026-12-28T15:47:54Z",
-          "summary": "Scaling generalist vision-language-action (VLA) foundation models to diverse robots and long-horizon real-world tasks requires more than raw data volume. Existing policies remain constrained by noisy, unaligned multi-source trajectories that cap pretraining quality, closed language-only interfaces isolated from planning agents, and stateless or linearly growing history mechanisms that break down over extended horizons. We propose AlphaBrain 2.0, an embodied foundation model pairing a vision-language backbone with a geometry-aware flow-matching action expert via two-stage pretraining. First, t…",
-          "authors": "AI2 Robotics XLab Team",
-          "arxiv_url": "https://arxiv.org/abs/2612.45040v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.45040v1",
-          "project_url": ""
-        },
-        {
-          "title": "KV-Kashin: Codebook-Free Two-Bit KV-Cache Compression",
-          "link": "https://arxiv.org/abs/2612.44913v1",
-          "pubDate": "2026-12-28T14:27:55Z",
-          "summary": "Most two-bit KV-cache key quantizers either choose rotations under a white-noise assumption, which degrades sharply on hard two-bit retrieval, or rely on vector-quantization codebooks that add decode-time table lookups. We introduce KV-Kashin, a decode-lookup-free two-bit key quantizer that represents each key as two sign vectors plus packed scalar gains in fixed randomized-DCT bases (2.125 bits/element at head dimension d=128, extending to 3-4 bits). It combines a query-weighted sign-refinement encoder, which sharply improves over greedy encoding, with a closed-form per-head transform update…",
-          "authors": "Talgat Daulbaev, Ivan Oseledets",
-          "arxiv_url": "https://arxiv.org/abs/2612.44913v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.44913v1",
-          "project_url": ""
-        },
-        {
-          "title": "Demystifying Spatiotemporal Scaling Laws of Multimodal Video Embeddings",
-          "link": "https://arxiv.org/abs/2612.44878v1",
-          "pubDate": "2026-12-28T14:02:07Z",
-          "summary": "Long-video retrieval encompasses a wide spectrum of queries, from broad thematic summaries to fleeting moments. Yet video embedding models typically operate on sparsely sampled observations, making the allocation of visual tokens central to the quality of a representation. We introduce MG-LVR, a benchmark of multi-granular queries over 4,844 long videos, constructed via a sparse-to-dense, semantics-aware pipeline. Across 23 multimodal embedding models, fine-grained R@1 at eight sampled frames is on average 80.0% lower than coarse-grained R@1. We investigate spatiotemporal scaling and reveal h…",
-          "authors": "Zhuoning Guo, Tingyu Song, Mingxin Li, Yanzhao Zhang, Dingkun Long, Pengjun Xie, Xiaowen Chu",
-          "arxiv_url": "https://arxiv.org/abs/2612.44878v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.44878v1",
-          "project_url": ""
-        },
-        {
-          "title": "RePairDrive: Contrastive Supervision from Generator Failures for Safer Trajectory Proposals in End-to-End Driving",
-          "link": "https://arxiv.org/abs/2612.44827v1",
-          "pubDate": "2026-12-28T13:18:25Z",
-          "summary": "Selection-based planners have become a leading paradigm in end-to-end driving: a Generator produces multiple trajectory proposals, and a Scorer evaluates them to select one for execution. However, as long as unsafe proposals remain in the proposal set, a scoring error can lead the planner to choose an unsafe one. To address this problem, we propose RePairDrive, a contrastive post-training framework that reduces safety violations across the proposal set by training the Generator with corrective supervision tailored to individual unsafe proposals in the set. For a given unsafe proposal, we adju…",
-          "authors": "Mingyu Kim, Joonhee Lim, Dogun Kim, Junseong Kwak, Yongjae Lee, Seonmyeong Lee, Dongsuk Kum",
-          "arxiv_url": "https://arxiv.org/abs/2612.44827v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.44827v1",
-          "project_url": ""
-        },
-        {
-          "title": "Pair-IQA: Reference-based Image Quality Assessment via Guided Inspection",
-          "link": "https://arxiv.org/abs/2612.44806v1",
-          "pubDate": "2026-12-28T13:01:20Z",
-          "summary": "Owing to their strong semantic understanding and reasoning capabilities, vision-language models (VLMs) have been successfully employed for blind or no-reference image quality assessment (IQA). While these capabilities offer a basis for comparing an image with a content-aligned reference of it, existing VLM-based IQA methods often focus on their shared content while overlooking their differences in textures, edges, and artifacts that determine perceptual preference. To address this challenge, we propose Pair-IQA, a reference-based IQA framework integrating pairwise preference learning with que…",
-          "authors": "Guanyi Qin, Bohan Fu, Wenjie Liao, Fazhan Zhang, Runze Hu, Lei Zhang",
-          "arxiv_url": "https://arxiv.org/abs/2612.44806v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.44806v1",
-          "project_url": ""
-        },
-        {
-          "title": "HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation",
-          "link": "https://arxiv.org/abs/2612.44790v1",
-          "pubDate": "2026-12-28T12:52:39Z",
-          "summary": "Humanoid loco-manipulation requires whole-body skills that can be learned across embodiments and transferred across tasks. We rethink the design of hierarchies in embodied systems and propose HERON-E0, a unified framework for humanoid loco-manipulation. Central to our design is a unified, multi-skill humanoid policy that is pretrained end-to-end and connects the outputs of System 2 to low-level motion tracking in System 0. Within System 2, E0-Ground and E0-Select provide a mid-level spatial interface for grounding interactions in 3D and selecting subtasks based on task progress. We further in…",
-          "authors": "Puyue Wang, Zhiliang Zhu, Zijie Yang, Zihao Zhang, Yixuan Liu, Jiankun Yang, Yinhan Liu, Ruize Chen, Xiaobo Zhou, Yuxi Wu, Jiahui Yang, Ning Cheng, Shijie Zhao, Bangyu Qin, Shengtao Li, Miao Zhang, Zheyuan Jiang, Baorui Ma, Chen Yu",
-          "arxiv_url": "https://arxiv.org/abs/2612.44790v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.44790v1",
-          "project_url": ""
-        },
-        {
-          "title": "Rubrics as Selectors: Quality-Aware Trajectory Downsampling for Reinforcement Learning with Verifiable Rewards",
-          "link": "https://arxiv.org/abs/2612.44752v1",
-          "pubDate": "2026-12-28T12:24:49Z",
-          "summary": "Reinforcement Learning with Verifiable Rewards (RLVR) trains policies from automatically checked outcomes, yet answer correctness does not guarantee a sound solution process. Rigorous trajectories and those containing invalid intermediate steps, missing justification, or unnecessary detours can receive the same positive reward despite differing in training utility. This mismatch motivates selecting better trajectories for policy updates while preserving binary verification. We introduce Rubrics as Selectors (RaS), an online trajectory downsampling framework that uses a strong external LLM jud…",
-          "authors": "Jiaye Feng, Jie Huang, Yuankun Liu, Tong Mo, Weiping Li",
-          "arxiv_url": "https://arxiv.org/abs/2612.44752v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.44752v1",
-          "project_url": ""
-        },
-        {
-          "title": "FA-TPGDiff: Fine-Grained and Adaptive Triple-Prior Guided Diffusion for Image Restoration",
-          "link": "https://arxiv.org/abs/2612.44740v1",
-          "pubDate": "2026-12-28T12:19:26Z",
-          "summary": "All-in-one image restoration aims to address multiple types of image degradation with a single model. However, existing methods struggle to characterize degradation effects while maintaining the consistency of semantic and structural representations between clean and degraded images. The evolving restoration state further complicates the effective use of this information. To address these challenges, we propose FA-TPGDiff, a fine-grained and adaptive triple-prior guided diffusion framework. Specifically, fine-grained prior learning (FPL) characterizes local degradation effects through statist…",
-          "authors": "Yanjie Tu, Qingsen Yan, Wei Tang, Axi Niu, Haokui Zhang, Jiantao Zhou",
-          "arxiv_url": "https://arxiv.org/abs/2612.44740v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.44740v1",
-          "project_url": ""
-        },
-        {
-          "title": "RoboFlywheel: Towards a Data-Centric Foundation for Embodied AI",
-          "link": "https://arxiv.org/abs/2612.44705v1",
-          "pubDate": "2026-12-28T11:45:26Z",
-          "summary": "As embodied intelligence cycles through new model architectures and training paradigms, one question remains fundamental: what makes embodied data effective? We present RoboFlywheel, an open, reproducible, and continuously evolving data-centric foundation for embodied AI research. It aggregates over 156,500 hours of multi-source embodied data, including 11,179.94 hours of exclusive data contributed by eight leading industry partners, and characterizes its diversity across embodiments, tasks, scenes, skills, and collection modalities. A modular processing framework standardizes action represen…",
-          "authors": "Bo Zhao, Chaojian Li, Cong Yan, Ding Pan, Feiran Wu, Gen Li, Hao Zhao, Haoxiao Wang, Hu Wei, Jiancheng Zhu, Jiarui Guo, Jiawei Weng, Jingrun Du, Junhao Chen, Lan Yang, Minghu Wu, Qianhang Luo, Qianli Zhang, Saining Zhang, Tao Lin, Tong Zhu, Weiyi Lin, Wentao Lu, Wentian Shen, Yanpeng Liu, Yifan Jin, Yuanbo Lyu, Yuqian Fu, Yuxin Du, Zenan Meng, Zewei Ye, Zihao Nan, Zile Zhong, Zimeng Zeng",
-          "arxiv_url": "https://arxiv.org/abs/2612.44705v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.44705v1",
-          "project_url": ""
-        },
-        {
-          "title": "Bringing Imagination to Life in Generative Augmented Reality",
-          "link": "https://arxiv.org/abs/2612.44688v1",
-          "pubDate": "2026-12-28T11:34:30Z",
-          "summary": "How can we bring users' imagination to life? We study generative augmented reality (GenAR), which transforms live camera streams into augmented videos through natural-language instructions. Our goal is to make imagined content look, move, and persist as a natural part of the observed world. This requires overcoming two key challenges: (1) limited long-term stability under changing viewpoints and scenes, and (2) limited dynamic realism of generated content. To tackle these issues, we present Glimmer, an end-to-end framework built around three complementary designs. First, we propose Sync Flow,…",
-          "authors": "Wuyang Li, An Cheng, Zhongjian Wang, Wenyue Li, Kang Zhang, Jingjuan Zhao, Jialin Yang, Xiaojian Zhang, Jinjie Gu, Jingting Ding",
-          "arxiv_url": "https://arxiv.org/abs/2612.44688v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.44688v1",
-          "project_url": ""
-        },
-        {
-          "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
-          "link": "https://arxiv.org/abs/2612.44685v1",
-          "pubDate": "2026-12-28T11:33:29Z",
-          "summary": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen specialist (System 1) proposes candidates, which a reasoning language model (System 2) verifies and revises using chemical knowledge acquired during pretraining. A dual reward credits correct identificati…",
-          "authors": "Jiarun Liu, Yutang Ge, Xueqing Chen, Changhao Nai, Boxiao Wang, Zhaoran Feng, Yaning Cui, Hanzheng Li, Peng Jin, Fanjie Xu, Xiaohong Ji, Tianci Yangfeng, Junjie Wang, Yongqi Jin, Zheng Zhang, Hongshuai Wang, Muhao Ge, Dongxu Cui, Qi Wen, Zexu Xiao, Kun Liu, Jiankun Wang, Jinbo Hu, Wenbo Shen, Baoshuo Jia, Ye Li, Ruoxue Liao, Linfeng Zhang, Weinan E, Guojiang Zhao, Zhifeng Gao",
-          "arxiv_url": "https://arxiv.org/abs/2612.44685v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.44685v1",
-          "project_url": ""
-        },
-        {
-          "title": "GeoAct: Queryable Geometric Representations for Autonomous Driving",
-          "link": "https://arxiv.org/abs/2612.44652v1",
-          "pubDate": "2026-12-28T11:07:47Z",
-          "summary": "Driving stacks need scene geometry that is metric at inference time and that downstream modules can read without re-running a reconstruction. We present GeoAct, a calibration-aware encoder that turns multi-camera image histories into one shared geometric memory. The memory is read in two ways: densely, by a DPT-style head predicting per-pixel metric depth and point maps, and sparsely, by a point query asking where the surface seen at a pixel and time lies at a requested time. The encoder has about 100M parameters and is trained from projected LiDAR and monocular pseudo-labels, without distill…",
-          "authors": "Hai Yang, Anqing Jiang, Wenliang Su, Yang Chen, Huiting Wang, Shuo Wang, Yuwen Heng, Nan Li, Hao Sun",
-          "arxiv_url": "https://arxiv.org/abs/2612.44652v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.44652v1",
-          "project_url": ""
-        },
-        {
-          "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
-          "link": "https://arxiv.org/abs/2612.44628v1",
-          "pubDate": "2026-12-28T10:45:10Z",
-          "summary": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-mastered layouts, while all-failure groups provide no learning signal, causing exploration to stall o…",
-          "authors": "Jianlei Chang, Weiyu Guo, Xiangyu Xu",
-          "arxiv_url": "https://arxiv.org/abs/2612.44628v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.44628v1",
-          "project_url": ""
-        },
-        {
-          "title": "InvFace: Privacy-Preserving Face Recognition using Identity-Distilling Inversion",
-          "link": "https://arxiv.org/abs/2612.44538v1",
-          "pubDate": "2026-12-28T09:28:32Z",
-          "summary": "Sharing unprotected images for face recognition can expose sensitive visual information beyond what is needed for identity comparison. Existing protection methods transform face images into identity-preserving and visual-obscuring representations, yet their effectiveness is validated mainly empirically, leaving privacy disclosure unquantified. This paper proposes a stepwise paradigm that decomposes monolithic protection into explicit, atomic transitions whose cumulative effects are auditable. It is instantiated as a novel protection method, InvFace. InvFace performs identity-distilling invers…",
-          "authors": "Yichun Zhou, Yuxi Mi, Jianqing Xu, Qiuyang Yuan, Xuan Zhao, Shouhong Ding, Rizen Guo, Jun Wang, Jingyun Zhang, Shuigeng Zhou",
-          "arxiv_url": "https://arxiv.org/abs/2612.44538v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.44538v1",
-          "project_url": ""
-        },
-        {
-          "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
-          "link": "https://arxiv.org/abs/2612.44518v1",
-          "pubDate": "2026-12-28T09:04:06Z",
-          "summary": "An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of random play, but standard fine-tuning and reinforcement learning fall short for three reasons. First, exact replay of the log favors shortcut programs that ignore rare interactions such as picking up a key. Second, reinforcement learning improves the prediction of state changes but harms the prediction of rewards, which random play rarely reveals. Third, more accurate transition prediction does…",
-          "authors": "Jiaxin Bai, Jiaxuan Xiong, Weizhi Fei, Hao Shi, Hongjun Xu, Yufei Li, Yisen Gao, Haoyu Huang, Zhongwei Xie, Hong Ting Tsang, Boyi Zhang, Qiao Xiao, Yue Guo, Zixuan Yuan, Yangqiu Song",
-          "arxiv_url": "https://arxiv.org/abs/2612.44518v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.44518v1",
-          "project_url": ""
-        },
-        {
-          "title": "Where Cross-Modal Reasoning Distillation Hurts, and How to Undo It",
-          "link": "https://arxiv.org/abs/2612.44510v1",
-          "pubDate": "2026-12-28T08:53:36Z",
-          "summary": "Distilling the chain-of-thought of a text-only language model into a vision-language model is a mainstream way to strengthen multimodal reasoning. Its two known side effects, worse perception and more hallucination, are accepted as the price of the reasoning gained. This judgment has never been tested: existing work reports only benchmark totals, which hide whether the gain is real and where the cost falls, and the tools behind these totals are themselves biased. We ask three questions: Is the gain real? Where does the cost fall, and why? Can the cost alone be removed while the reasoning is k…",
-          "authors": "Xin Ren, Jun Huang, Yanlang Zheng",
-          "arxiv_url": "https://arxiv.org/abs/2612.44510v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.44510v1",
-          "project_url": ""
-        },
-        {
-          "title": "A Few Advantage Signs Can Make or Break On-Policy Distillation",
-          "link": "https://arxiv.org/abs/2612.44503v1",
-          "pubDate": "2026-12-28T08:46:58Z",
-          "summary": "On-policy distillation (OPD) trains a student using dense teacher supervision via token-level advantages. We find that stronger teachers can yield worse OPD outcomes than weaker ones across domains and model families. We trace this failure in OPD to a few opposite advantage signs between the teachers. Specifically, we compare the OPD dynamics between effective and ineffective teachers and decompose their advantages into sign and magnitude during training. We find that swapping only signs between the two teachers swaps their OPD outcomes. Yet in most domains, the student still improves when we…",
-          "authors": "Yanquan Chen, Kangzhi Zhang, Bingxiang He, Yufei Chen, Mingyu Pei, Zhangtai Wu, Ran He, Jinrui Jiang, Xuanwang Zhang, Weihao Chen, Zhen Wu, Xinyu Dai",
-          "arxiv_url": "https://arxiv.org/abs/2612.44503v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.44503v1",
-          "project_url": ""
-        },
-        {
-          "title": "TAC-4DGS: Trajectory-Aware Compression for Rate-Distortion Optimized 4D Gaussian Splatting",
-          "link": "https://arxiv.org/abs/2612.44502v1",
-          "pubDate": "2026-12-28T08:46:41Z",
-          "summary": "4D Gaussian Splatting (4DGS) enables real-time rendering of complex dynamic scenes with high fidelity, but its trajectory representation remains expensive to store. Recent rate-distortion optimized methods substantially reduce this cost, yet important dynamic components remain largely uncompressed. In particular, position wavelet approximation coefficients and rotation keyframes account for over 30% of the total bitstream. The key challenge is not simply to quantize these trajectory attributes, but to first put them into a form that can be quantized effectively. In their native form, these si…",
-          "authors": "Stefan Schulz, Fernando Edelstein, Hannah Dröge, Reinhard Klein, Markus Plack",
-          "arxiv_url": "https://arxiv.org/abs/2612.44502v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.44502v1",
-          "project_url": "https://stefanmschulz.github.io/TAC4DGS"
-        },
-        {
-          "title": "Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention",
-          "link": "https://arxiv.org/abs/2612.44477v1",
-          "pubDate": "2026-12-28T08:31:00Z",
-          "summary": "Language model applications commonly require handling massive amounts of external information such as when querying internal documentation, reasoning over codebases, or personalizing responses based on past user interaction history. Retrieval-augmented generation (RAG) is the dominant mechanism for grounding models in such external information. However, standard RAG frameworks are post-hoc scaffolds around the model, using a brittle lookup that cannot be trained end-to-end. Furthermore, RAG incurs significant computational overhead from prefilling large volumes of text, slowing down subsequen…",
-          "authors": "Rohun Agrawal, Hongfei Zhang, Venkata Anoop Suhas Kumar Morisetty, Kuan Heng Lin, Mihir Agarwal, Aleksander Holynski, Davis Wertheimer, Naigang Wang, Pavel Izmailov, Micah Goldblum",
-          "arxiv_url": "https://arxiv.org/abs/2612.44477v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.44477v1",
-          "project_url": ""
-        }
-      ]
+      "ok": false,
+      "items": []
     }
   }
 }
