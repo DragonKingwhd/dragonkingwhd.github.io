@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:18:49Z",
+  "generated_at": "2026-12-30T23:03:05Z",
   "feeds": {
     "Science Robotics": {
       "ok": true,
@@ -289,7 +289,7 @@
           "pubDate": "2026-12-01T00:00:00Z",
           "summary": "State-of-the-art robotics simulators operate in discrete time. This requires users to choose a time step, which is both critical and challenging: large steps can produce nonphysical artifacts, while small steps force the simulation to run slowly. Continuous-time error-controlled integration avoids such issues by automatically adjusting the time step to achieve a desired accuracy. But existing error-controlled integrators struggle with the stiff dynamics of contact, and cannot meet the speed and scalability requirements of modern robotics workflows. We introduce CENIC, a new variable-step inte…",
           "authors": "Vince Kurtz, Alejandro Castro",
-          "arxiv_url": "",
+          "arxiv_url": "https://arxiv.org/abs/2511.08771v2",
           "pdf_url": "https://arxiv.org/pdf/2511.08771",
           "project_url": "",
           "author_affiliations": {
@@ -307,7 +307,7 @@
           "pubDate": "2026-11-26T00:00:00Z",
           "summary": "This paper presents a motion planning framework that unifies equality and inequality constraints within a single geometric formulation for sampling-based planning in high-dimensional robotic systems. In conventional sampling-based planners, equality constraints are typically enforced through projection, whereas inequality constraints are handled separately through binary validity checks such as collision testing, often leading to inefficient exploration. To address this limitation, we propose Riemannian Barrier Metric RRT (RMRRT), which constructs a unified local geometry for planning on equa…",
           "authors": "Minhyeong Kang, Sanghyun Kim",
-          "arxiv_url": "",
+          "arxiv_url": "https://arxiv.org/abs/2610.06863v2",
           "pdf_url": "https://arxiv.org/pdf/2610.06863",
           "project_url": "",
           "author_affiliations": {
