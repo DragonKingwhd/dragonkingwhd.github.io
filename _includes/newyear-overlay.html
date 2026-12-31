@@ -1,0 +1,816 @@
+<!-- 2027 元旦轻量蒙版浮层（独立固定定位层，不修改站点原有样式与布局） -->
+<div class="nyo-root" id="nyoRoot">
+    <!-- Layer 1: 氛围蒙版 + 透明烟花 + 右上角双宫灯 -->
+    <div class="nyo-ambient" id="nyoAmbient" hidden>
+        <div class="nyo-vignette" aria-hidden="true"></div>
+        <canvas class="nyo-canvas" id="nyoCanvas" aria-hidden="true"></canvas>
+
+        <div class="nyo-lanterns" aria-hidden="true">
+            <button type="button" class="nyo-lantern nyo-lantern-a" data-nyo-fw="4" title="点击宫灯燃放烟花" aria-label="点击元字宫灯燃放烟花">
+                <svg class="nyo-lantern-svg" viewBox="0 0 110 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <radialGradient id="nyoGlowA" cx="50%" cy="46%" r="54%">
+                            <stop offset="0%" stop-color="#fde047" stop-opacity="0.96"/>
+                            <stop offset="32%" stop-color="#ef4444"/>
+                            <stop offset="78%" stop-color="#b91c1c"/>
+                            <stop offset="100%" stop-color="#7f1d1d"/>
+                        </radialGradient>
+                        <linearGradient id="nyoGoldA" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#b45309"/>
+                            <stop offset="35%" stop-color="#fde68a"/>
+                            <stop offset="65%" stop-color="#f59e0b"/>
+                            <stop offset="100%" stop-color="#92400e"/>
+                        </linearGradient>
+                    </defs>
+                    <line x1="55" y1="0" x2="55" y2="34" stroke="#b45309" stroke-width="2.6"/>
+                    <rect x="44" y="31" width="22" height="5" rx="2.5" fill="url(#nyoGoldA)"/>
+                    <path d="M35 37 Q55 32 75 37 L77 45 Q55 41 33 45 Z" fill="url(#nyoGoldA)" stroke="#92400e" stroke-width="0.9"/>
+                    <ellipse cx="55" cy="84" rx="44" ry="42" fill="url(#nyoGlowA)" stroke="#991b1b" stroke-width="1.2"/>
+                    <path d="M39 44 Q18 84 39 124 M71 44 Q92 84 71 124" stroke="#fbbf24" stroke-opacity="0.5" stroke-width="1.2" fill="none"/>
+                    <circle cx="55" cy="84" r="19.5" fill="#7f1d1d" fill-opacity="0.62" stroke="#fde047" stroke-width="1.6"/>
+                    <text x="55" y="92" text-anchor="middle" fill="#fef08a" font-family="'Kaiti SC','STKaiti','KaiTi','IBM Plex Serif',serif" font-size="22" font-weight="700">元</text>
+                    <path d="M33 123 Q55 127 77 123 L74 131 Q55 135 36 131 Z" fill="url(#nyoGoldA)" stroke="#92400e" stroke-width="0.9"/>
+                    <line x1="55" y1="133" x2="55" y2="147" stroke="#dc2626" stroke-width="2"/>
+                    <rect x="49" y="146" width="12" height="12" rx="2" transform="rotate(45 55 152)" fill="#dc2626" stroke="#fbbf24" stroke-width="1.2"/>
+                    <path d="M51 160 L48 202 M55 160 L55 206 M59 160 L62 202" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+            <button type="button" class="nyo-lantern nyo-lantern-b" data-nyo-fw="4" title="点击宫灯燃放烟花" aria-label="点击旦字宫灯燃放烟花">
+                <svg class="nyo-lantern-svg" viewBox="0 0 110 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <radialGradient id="nyoGlowB" cx="50%" cy="46%" r="54%">
+                            <stop offset="0%" stop-color="#fde047" stop-opacity="0.96"/>
+                            <stop offset="32%" stop-color="#ef4444"/>
+                            <stop offset="78%" stop-color="#b91c1c"/>
+                            <stop offset="100%" stop-color="#7f1d1d"/>
+                        </radialGradient>
+                        <linearGradient id="nyoGoldB" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#b45309"/>
+                            <stop offset="35%" stop-color="#fde68a"/>
+                            <stop offset="65%" stop-color="#f59e0b"/>
+                            <stop offset="100%" stop-color="#92400e"/>
+                        </linearGradient>
+                    </defs>
+                    <line x1="55" y1="0" x2="55" y2="34" stroke="#b45309" stroke-width="2.6"/>
+                    <rect x="44" y="31" width="22" height="5" rx="2.5" fill="url(#nyoGoldB)"/>
+                    <path d="M35 37 Q55 32 75 37 L77 45 Q55 41 33 45 Z" fill="url(#nyoGoldB)" stroke="#92400e" stroke-width="0.9"/>
+                    <ellipse cx="55" cy="84" rx="44" ry="42" fill="url(#nyoGlowB)" stroke="#991b1b" stroke-width="1.2"/>
+                    <path d="M39 44 Q18 84 39 124 M71 44 Q92 84 71 124" stroke="#fbbf24" stroke-opacity="0.5" stroke-width="1.2" fill="none"/>
+                    <circle cx="55" cy="84" r="19.5" fill="#7f1d1d" fill-opacity="0.62" stroke="#fde047" stroke-width="1.6"/>
+                    <text x="55" y="92" text-anchor="middle" fill="#fef08a" font-family="'Kaiti SC','STKaiti','KaiTi','IBM Plex Serif',serif" font-size="22" font-weight="700">旦</text>
+                    <path d="M33 123 Q55 127 77 123 L74 131 Q55 135 36 131 Z" fill="url(#nyoGoldB)" stroke="#92400e" stroke-width="0.9"/>
+                    <line x1="55" y1="133" x2="55" y2="147" stroke="#dc2626" stroke-width="2"/>
+                    <rect x="49" y="146" width="12" height="12" rx="2" transform="rotate(45 55 152)" fill="#dc2626" stroke="#fbbf24" stroke-width="1.2"/>
+                    <path d="M51 160 L48 202 M55 160 L55 206 M59 160 L62 202" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Layer 2: 半透明迎新/倒计时蒙版弹窗 -->
+    <div class="nyo-modal" id="nyoModal" role="dialog" aria-modal="true" aria-labelledby="nyoModalTitle" hidden>
+        <div class="nyo-card">
+            <header class="nyo-card-head">
+                <span class="nyo-seal" id="nyoSeal">🏮 二〇二七 · 元旦</span>
+                <span class="nyo-phase" id="nyoPhase">跨年倒计时 · 北京时间</span>
+                <button type="button" class="nyo-close" id="nyoModalClose" aria-label="关闭弹窗">✕</button>
+            </header>
+
+            <div id="nyoCountdownBox">
+                <p class="nyo-subtitle" id="nyoModalTitle">距离 <span class="nyo-year">2027</span> 元旦零点钟声敲响</p>
+                <div class="nyo-grid" role="timer" aria-live="off">
+                    <div class="nyo-tile"><span class="nyo-num" id="nyoDays">00</span><span class="nyo-unit">天</span></div>
+                    <div class="nyo-tile"><span class="nyo-num" id="nyoHours">00</span><span class="nyo-unit">时</span></div>
+                    <div class="nyo-tile"><span class="nyo-num" id="nyoMins">00</span><span class="nyo-unit">分</span></div>
+                    <div class="nyo-tile"><span class="nyo-num" id="nyoSecs">00</span><span class="nyo-unit">秒</span></div>
+                </div>
+            </div>
+
+            <div id="nyoGreetingBox" hidden>
+                <h2 class="nyo-greet-title" id="nyoGreetTitle">🎊 <span class="nyo-year">2027</span> 元旦快乐 · 新年胜旧年</h2>
+                <p class="nyo-greet-text">一元复始，万象更新。愿新的一年继续保持热爱，奔赴下一场山海！</p>
+            </div>
+
+            <footer class="nyo-actions">
+                <button type="button" class="nyo-btn-fw" id="nyoFireworkBtn" data-nyo-fw="5">
+                    <svg class="nyo-fw-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+                        <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"/>
+                    </svg>
+                    <span>放簇礼花</span>
+                </button>
+                <button type="button" class="nyo-btn-enter" id="nyoEnterBtn">进入博客</button>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Layer 3: 左下角迷你浮动胶囊 -->
+    <div class="nyo-capsule" id="nyoCapsule">
+        <div class="nyo-cap-on" id="nyoCapsuleOn" hidden>
+            <button type="button" class="nyo-cap-open" id="nyoOpenBtn" title="打开 2027 元旦迎新蒙版">
+                <span aria-hidden="true">🏮</span>
+                <span class="nyo-mini-label"><span class="nyo-mini-prefix" id="nyoMiniPrefix">跨年 </span><span id="nyoMiniText">00:00:00</span></span>
+            </button>
+            <button type="button" class="nyo-cap-x" id="nyoDisableBtn" aria-label="关闭元旦蒙版" title="关闭元旦蒙版">✕</button>
+        </div>
+        <button type="button" class="nyo-cap-off" id="nyoEnableBtn" hidden title="开启 2027 元旦蒙版">
+            <span aria-hidden="true">🏮</span><span>元旦蒙版</span>
+        </button>
+    </div>
+</div>
+
+<style>
+.nyo-root {
+    font-family: 'IBM Plex Sans', 'IBM Plex Sans SC', -apple-system, system-ui, sans-serif;
+}
+.nyo-ambient[hidden],
+.nyo-modal[hidden],
+#nyoCountdownBox[hidden],
+#nyoGreetingBox[hidden],
+.nyo-cap-on[hidden],
+.nyo-cap-off[hidden] {
+    display: none !important;
+}
+
+/* Layer 1: subtle translucent festive glaze */
+.nyo-vignette {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 88;
+    background:
+        radial-gradient(ellipse at 50% -8%, rgba(220, 38, 38, 0.06), transparent 55%),
+        radial-gradient(circle at 100% 0%, rgba(245, 158, 11, 0.055), transparent 38%),
+        radial-gradient(circle at 0% 100%, rgba(220, 38, 38, 0.035), transparent 38%);
+    box-shadow: inset 0 0 72px rgba(185, 28, 28, 0.045);
+}
+.nyo-vignette::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2.5px;
+    background: linear-gradient(90deg, #991b1b 0%, #dc2626 22%, #f59e0b 44%, #fde047 50%, #f59e0b 56%, #dc2626 78%, #991b1b 100%);
+}
+
+/* Transparent fireworks overlay canvas */
+.nyo-canvas {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: 89;
+}
+
+/* Compact top-right staggered twin palace lanterns */
+.nyo-lanterns {
+    position: fixed;
+    top: 0;
+    right: 1.35rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.15rem;
+    pointer-events: none;
+    z-index: 90;
+}
+.nyo-lantern {
+    padding: 0;
+    border: none;
+    background: transparent;
+    pointer-events: auto;
+    cursor: pointer;
+    transform-origin: top center;
+    filter: drop-shadow(0 5px 12px rgba(185, 28, 28, 0.28));
+    animation: nyoSway 4.8s ease-in-out infinite;
+    transition: filter 0.2s ease, transform 0.2s ease;
+}
+.nyo-lantern:hover {
+    filter: drop-shadow(0 8px 18px rgba(217, 119, 6, 0.44));
+}
+.nyo-lantern-a { margin-top: -3px; }
+.nyo-lantern-a .nyo-lantern-svg { width: 44px; display: block; height: auto; }
+.nyo-lantern-b { margin-top: -12px; animation-delay: -2.1s; }
+.nyo-lantern-b .nyo-lantern-svg { width: 36px; display: block; height: auto; }
+.nyo-lantern.nyo-bounce { animation: nyoBounce 0.95s ease-out; }
+
+@keyframes nyoSway {
+    0%, 100% { transform: rotate(-3deg); }
+    50%      { transform: rotate(3deg); }
+}
+@keyframes nyoBounce {
+    0%   { transform: rotate(0deg); }
+    25%  { transform: rotate(10deg); }
+    55%  { transform: rotate(-7deg); }
+    80%  { transform: rotate(3deg); }
+    100% { transform: rotate(0deg); }
+}
+
+/* Layer 2: frosted translucent welcome / countdown modal */
+.nyo-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 130;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background: rgba(24, 12, 10, 0.32);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    opacity: 1;
+    transition: opacity 0.22s ease;
+}
+.nyo-modal.nyo-closing {
+    opacity: 0;
+    pointer-events: none;
+}
+.nyo-card {
+    position: relative;
+    width: min(430px, calc(100vw - 2rem));
+    padding: 1.35rem 1.45rem 1.3rem;
+    border-radius: 14px;
+    color: #fffaf0;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at 50% 0%, rgba(251, 191, 36, 0.26), transparent 65%),
+        linear-gradient(140deg, #7f1d1d 0%, #b91c1c 52%, #991b1b 100%);
+    border: 1px solid rgba(253, 224, 71, 0.52);
+    box-shadow: 0 20px 56px rgba(69, 10, 10, 0.42), inset 0 1px 0 rgba(254, 240, 138, 0.28);
+    transform: scale(1);
+    transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.nyo-modal.nyo-closing .nyo-card {
+    transform: scale(0.95);
+}
+.nyo-card::after {
+    content: "";
+    position: absolute;
+    inset: 6px;
+    border: 1px solid rgba(253, 224, 71, 0.32);
+    border-radius: 9px;
+    pointer-events: none;
+}
+.nyo-card-head {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin-bottom: 1rem;
+}
+.nyo-seal {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.18rem 0.62rem;
+    border-radius: 999px;
+    background: rgba(69, 10, 10, 0.55);
+    border: 1px solid rgba(253, 224, 71, 0.5);
+    color: #fef08a;
+    font-family: 'IBM Plex Serif', 'Source Han Serif SC', serif;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+}
+.nyo-phase {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.68rem;
+    color: rgba(254, 243, 199, 0.86);
+    margin-right: auto;
+    white-space: nowrap;
+}
+.nyo-close {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 1px solid rgba(253, 224, 71, 0.36);
+    background: rgba(69, 10, 10, 0.42);
+    color: #fef08a;
+    font-size: 0.8rem;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.15s ease;
+    flex-shrink: 0;
+}
+.nyo-close:hover {
+    background: rgba(69, 10, 10, 0.78);
+}
+.nyo-subtitle {
+    position: relative;
+    z-index: 1;
+    margin: 0 0 0.85rem;
+    font-size: 0.92rem;
+    color: #fef3c7;
+    letter-spacing: 0.05em;
+}
+.nyo-grid {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.55rem;
+    margin-bottom: 1.15rem;
+}
+.nyo-tile {
+    background: rgba(69, 10, 10, 0.46);
+    border: 1px solid rgba(253, 224, 71, 0.36);
+    border-radius: 8px;
+    padding: 0.65rem 0.25rem 0.52rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.16rem;
+}
+.nyo-num {
+    font-family: 'IBM Plex Mono', monospace;
+    font-variant-numeric: tabular-nums;
+    font-size: clamp(1.38rem, 4.5vw, 1.85rem);
+    font-weight: 700;
+    line-height: 1.08;
+    color: #fef08a;
+}
+.nyo-unit {
+    font-size: 0.72rem;
+    color: #fde68a;
+    opacity: 0.88;
+}
+.nyo-greet-title {
+    position: relative;
+    z-index: 1;
+    margin: 0.3rem 0 0.65rem;
+    padding: 0;
+    border: none;
+    font-family: 'Kaiti SC', 'STKaiti', 'KaiTi', 'IBM Plex Serif', serif;
+    font-size: clamp(1.1rem, 3.6vw, 1.36rem);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: #fef08a;
+    text-wrap: balance;
+}
+.nyo-greet-text {
+    position: relative;
+    z-index: 1;
+    margin: 0 0 1.2rem;
+    font-size: 0.9rem;
+    line-height: 1.75;
+    color: #fffbeb;
+    opacity: 0.94;
+}
+.nyo-actions {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    padding-top: 0.85rem;
+    border-top: 1px dashed rgba(253, 224, 71, 0.32);
+}
+.nyo-btn-fw,
+.nyo-btn-enter {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.38rem;
+    padding: 0.48rem 1.1rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.16s ease, filter 0.16s ease;
+    white-space: nowrap;
+}
+.nyo-btn-fw {
+    background: rgba(69, 10, 10, 0.48);
+    color: #fef08a;
+    border: 1px solid rgba(253, 224, 71, 0.56);
+}
+.nyo-btn-enter {
+    background: linear-gradient(135deg, #fde68a 0%, #f59e0b 100%);
+    color: #7f1d1d;
+    border: 1px solid #fef08a;
+    box-shadow: 0 4px 12px rgba(245, 158, 11, 0.32);
+}
+.nyo-btn-fw:hover,
+.nyo-btn-enter:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.06);
+}
+.nyo-fw-svg {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+}
+
+/* Layer 3: compact bottom-left floating capsule */
+.nyo-capsule {
+    position: fixed;
+    bottom: 1.35rem;
+    left: calc(var(--sidebar-w, 272px) + 1.25rem);
+    z-index: 95;
+}
+.nyo-cap-on {
+    display: inline-flex;
+    align-items: center;
+    height: 36px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, rgba(153, 27, 27, 0.94), rgba(185, 28, 28, 0.94));
+    border: 1px solid rgba(245, 158, 11, 0.72);
+    box-shadow: 0 6px 18px rgba(153, 27, 27, 0.24);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    overflow: hidden;
+    color: #fef08a;
+}
+.nyo-cap-open {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.34rem;
+    height: 100%;
+    padding: 0 0.6rem 0 0.75rem;
+    border: none;
+    background: transparent;
+    color: #fef08a;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+.nyo-mini-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-variant-numeric: tabular-nums;
+    font-size: 0.74rem;
+    letter-spacing: 0.01em;
+}
+.nyo-cap-x {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 100%;
+    padding: 0;
+    border: none;
+    border-left: 1px solid rgba(253, 224, 71, 0.32);
+    background: transparent;
+    color: rgba(254, 240, 138, 0.85);
+    font-size: 0.72rem;
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+.nyo-cap-x:hover {
+    background: rgba(69, 10, 10, 0.35);
+    color: #ffffff;
+}
+.nyo-cap-off {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.32rem;
+    height: 34px;
+    padding: 0 0.78rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid #e7e5e4;
+    color: #525252;
+    font-size: 0.76rem;
+    font-weight: 500;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    backdrop-filter: blur(8px);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: border-color 0.15s ease, color 0.15s ease;
+}
+.nyo-cap-off:hover {
+    border-color: #c2410c;
+    color: #b91c1c;
+}
+
+@media (max-width: 880px) {
+    .nyo-lanterns {
+        top: 53px;
+        right: 0.6rem;
+    }
+    .nyo-capsule {
+        left: 0.85rem;
+    }
+}
+@media (max-width: 600px) {
+    .nyo-lantern-a .nyo-lantern-svg { width: 34px; }
+    .nyo-lantern-b { margin-top: -10px; }
+    .nyo-lantern-b .nyo-lantern-svg { width: 28px; }
+    .nyo-mini-prefix { display: none; }
+    .nyo-cap-open { padding: 0 0.45rem 0 0.62rem; }
+    .nyo-cap-x { width: 24px; }
+    .nyo-phase { font-size: 0.62rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .nyo-lantern { animation: none !important; }
+}
+</style>
+
+<script>
+(function () {
+    const PREF_KEY = 'dk-ny-overlay-2027';
+    const SEEN_KEY = 'dk-ny-modal-seen-2027';
+    const COLORS = ['#dc2626', '#ef4444', '#f59e0b', '#fbbf24', '#fde047'];
+    const CN_DIGITS = ['〇', '一', '二', '三', '四', '五', '六', '七', '八', '九'];
+
+    const ambientEl = document.getElementById('nyoAmbient');
+    const modalEl = document.getElementById('nyoModal');
+    const cdBox = document.getElementById('nyoCountdownBox');
+    const greetBox = document.getElementById('nyoGreetingBox');
+    const phaseEl = document.getElementById('nyoPhase');
+    const sealEl = document.getElementById('nyoSeal');
+    const daysEl = document.getElementById('nyoDays');
+    const hoursEl = document.getElementById('nyoHours');
+    const minsEl = document.getElementById('nyoMins');
+    const secsEl = document.getElementById('nyoSecs');
+    const capOn = document.getElementById('nyoCapsuleOn');
+    const capOff = document.getElementById('nyoEnableBtn');
+    const miniPrefix = document.getElementById('nyoMiniPrefix');
+    const miniText = document.getElementById('nyoMiniText');
+    const canvas = document.getElementById('nyoCanvas');
+    const ctx = canvas ? canvas.getContext('2d') : null;
+
+    if (!ambientEl || !modalEl) return;
+
+    const params = new URLSearchParams(window.location.search);
+    const forcedMode = params.get('festival');
+    const forcedState = params.get('ny_state');
+    const forcedModal = params.get('ny_modal') === '1';
+    const isHome = location.pathname === '/' || location.pathname === '/index.html';
+    const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const bjNow = new Date(Date.now() + 8 * 3600 * 1000);
+    const bjMonth = bjNow.getUTCMonth();
+    const bjDate = bjNow.getUTCDate();
+    const inSeason = (bjMonth === 11 && bjDate >= 25) || (bjMonth === 0 && bjDate <= 7);
+    const targetYear = bjMonth === 11 ? bjNow.getUTCFullYear() + 1 : bjNow.getUTCFullYear();
+    const targetUtcMs = Date.UTC(targetYear, 0, 1, 0, 0, 0) - 8 * 3600 * 1000;
+
+    if (sealEl) {
+        const cnYear = String(targetYear).split('').map(c => CN_DIGITS[Number(c)] || c).join('');
+        sealEl.textContent = '🏮 ' + cnYear + ' · 元旦';
+    }
+    document.querySelectorAll('.nyo-year').forEach(el => { el.textContent = String(targetYear); });
+
+    function loadActive() {
+        if (forcedMode === 'newyear') return true;
+        if (forcedMode === 'default') return false;
+        try {
+            const raw = localStorage.getItem(PREF_KEY);
+            if (raw) {
+                const saved = JSON.parse(raw);
+                if (saved && typeof saved.exp === 'number' && saved.exp > Date.now()) {
+                    return saved.on === true;
+                }
+                localStorage.removeItem(PREF_KEY);
+            }
+        } catch (e) {}
+        return inSeason;
+    }
+
+    function saveActive(on) {
+        const exp = inSeason
+            ? Date.UTC(bjMonth === 11 ? bjNow.getUTCFullYear() + 1 : bjNow.getUTCFullYear(), 0, 8, 0, 0, 0) - 8 * 3600 * 1000
+            : Date.now() + 24 * 3600 * 1000;
+        try {
+            localStorage.setItem(PREF_KEY, JSON.stringify({ on: !!on, exp: exp }));
+        } catch (e) {}
+    }
+
+    let active = loadActive();
+    let particles = [];
+    let rafId = null;
+    let ambientTimer = null;
+    let viewW = window.innerWidth;
+    let viewH = window.innerHeight;
+    let wasCounting = false;
+    let burstAtMidnight = false;
+    const pad = n => String(Math.max(0, Math.floor(n))).padStart(2, '0');
+
+    function resizeCanvas() {
+        if (!canvas || !ctx) return;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        viewW = window.innerWidth;
+        viewH = window.innerHeight;
+        canvas.width = Math.round(viewW * dpr);
+        canvas.height = Math.round(viewH * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function spawnBurst(ox, oy) {
+        const n = 22 + Math.floor(Math.random() * 12);
+        const c1 = COLORS[Math.floor(Math.random() * COLORS.length)];
+        const c2 = COLORS[Math.floor(Math.random() * COLORS.length)];
+        for (let i = 0; i < n; i++) {
+            const ang = (Math.PI * 2 * i) / n + (Math.random() - 0.5) * 0.16;
+            const spd = 1.5 + Math.random() * 3.4;
+            particles.push({
+                x: ox, y: oy,
+                vx: Math.cos(ang) * spd,
+                vy: Math.sin(ang) * spd - 0.3,
+                alpha: 1,
+                decay: 0.015 + Math.random() * 0.01,
+                size: 1.7 + Math.random() * 1.9,
+                color: i % 3 === 0 ? c2 : c1,
+                trail: [{ x: ox, y: oy }]
+            });
+        }
+    }
+
+    function tick() {
+        if (!ctx) return;
+        ctx.clearRect(0, 0, viewW, viewH);
+        if (!active) {
+            particles = [];
+            rafId = null;
+            return;
+        }
+        const next = [];
+        for (let i = 0; i < particles.length; i++) {
+            const p = particles[i];
+            p.x += p.vx;
+            p.y += p.vy;
+            p.vx *= 0.974;
+            p.vy = p.vy * 0.974 + 0.05;
+            p.alpha -= p.decay;
+            if (p.alpha <= 0.02) continue;
+            p.trail.push({ x: p.x, y: p.y });
+            if (p.trail.length > 5) p.trail.shift();
+            if (p.trail.length > 1) {
+                ctx.beginPath();
+                ctx.moveTo(p.trail[0].x, p.trail[0].y);
+                for (let t = 1; t < p.trail.length; t++) ctx.lineTo(p.trail[t].x, p.trail[t].y);
+                ctx.strokeStyle = p.color;
+                ctx.globalAlpha = p.alpha * 0.45;
+                ctx.lineWidth = Math.max(0.8, p.size * 0.7);
+                ctx.lineCap = 'round';
+                ctx.stroke();
+            }
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+            ctx.fillStyle = p.color;
+            ctx.globalAlpha = p.alpha;
+            ctx.fill();
+            next.push(p);
+        }
+        ctx.globalAlpha = 1;
+        particles = next;
+        rafId = particles.length > 0 ? requestAnimationFrame(tick) : null;
+    }
+
+    function fire(count) {
+        if (!active || !ctx) return;
+        resizeCanvas();
+        const shells = Math.max(1, Math.min(12, Number(count) || 3));
+        const sb = window.innerWidth > 880 ? 272 : 0;
+        const uw = Math.max(220, viewW - sb);
+        for (let i = 0; i < shells; i++) {
+            setTimeout(() => {
+                if (!active) return;
+                const side = Math.random() < 0.5 ? 0 : 1;
+                const x = side === 0
+                    ? sb + uw * (0.1 + Math.random() * 0.28)
+                    : sb + uw * (0.62 + Math.random() * 0.28);
+                const y = viewH * (0.12 + Math.random() * 0.28);
+                spawnBurst(x, y);
+                if (!rafId) rafId = requestAnimationFrame(tick);
+            }, i * 180);
+        }
+    }
+
+    function startAmbient() {
+        if (ambientTimer) { clearInterval(ambientTimer); ambientTimer = null; }
+        if (!active || reducedMotion || !isHome) return;
+        fire(2);
+        ambientTimer = setInterval(() => {
+            if (!document.hidden && active) fire(Math.random() < 0.4 ? 2 : 1);
+        }, 4200);
+    }
+
+    function stopAmbient() {
+        if (ambientTimer) { clearInterval(ambientTimer); ambientTimer = null; }
+        particles = [];
+        if (ctx) ctx.clearRect(0, 0, viewW, viewH);
+    }
+
+    function openModal(withBurst) {
+        if (!active) return;
+        modalEl.classList.remove('nyo-closing');
+        modalEl.hidden = false;
+        if (withBurst) fire(3);
+    }
+
+    function closeModal() {
+        if (modalEl.hidden) return;
+        modalEl.classList.add('nyo-closing');
+        try { sessionStorage.setItem(SEEN_KEY, '1'); } catch (e) {}
+        setTimeout(() => {
+            modalEl.hidden = true;
+            modalEl.classList.remove('nyo-closing');
+        }, 200);
+    }
+
+    function applyState() {
+        ambientEl.hidden = !active;
+        capOn.hidden = !active;
+        capOff.hidden = active;
+        if (active) {
+            resizeCanvas();
+            startAmbient();
+        } else {
+            modalEl.hidden = true;
+            stopAmbient();
+        }
+    }
+
+    function updateClock() {
+        const isGreet = forcedState === 'greeting' || (forcedState !== 'countdown' && targetUtcMs - Date.now() <= 0);
+        if (isGreet) {
+            cdBox.hidden = true;
+            greetBox.hidden = false;
+            phaseEl.textContent = '一元复始 · 万象更新';
+            if (miniPrefix) miniPrefix.textContent = '';
+            if (miniText) miniText.textContent = targetYear + ' 元旦快乐';
+            if (wasCounting && !burstAtMidnight && forcedState !== 'greeting') {
+                burstAtMidnight = true;
+                fire(10);
+            }
+            return;
+        }
+        wasCounting = true;
+        cdBox.hidden = false;
+        greetBox.hidden = true;
+        phaseEl.textContent = '跨年倒计时 · 北京时间';
+
+        const diff = Math.max(0, forcedState === 'countdown' && targetUtcMs <= Date.now()
+            ? 3600 * 1000 * 5 + 1234000
+            : targetUtcMs - Date.now());
+        const totalSec = Math.floor(diff / 1000);
+        const d = Math.floor(totalSec / 86400);
+        const h = Math.floor((totalSec % 86400) / 3600);
+        const m = Math.floor((totalSec % 3600) / 60);
+        const s = totalSec % 60;
+
+        daysEl.textContent = pad(d);
+        hoursEl.textContent = pad(h);
+        minsEl.textContent = pad(m);
+        secsEl.textContent = pad(s);
+
+        if (d > 0) {
+            if (miniPrefix) miniPrefix.textContent = '跨年 ';
+            if (miniText) miniText.textContent = d + '天 ' + pad(h) + ':' + pad(m);
+        } else {
+            if (miniPrefix) miniPrefix.textContent = '跨年 ';
+            if (miniText) miniText.textContent = pad(h) + ':' + pad(m) + ':' + pad(s);
+        }
+    }
+
+    document.getElementById('nyoEnterBtn').addEventListener('click', closeModal);
+    document.getElementById('nyoModalClose').addEventListener('click', closeModal);
+    modalEl.addEventListener('click', (e) => { if (e.target === modalEl) closeModal(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !modalEl.hidden) closeModal(); });
+
+    document.getElementById('nyoOpenBtn').addEventListener('click', () => openModal(true));
+    document.getElementById('nyoDisableBtn').addEventListener('click', () => {
+        active = false;
+        saveActive(false);
+        applyState();
+    });
+    document.getElementById('nyoEnableBtn').addEventListener('click', () => {
+        active = true;
+        saveActive(true);
+        applyState();
+        fire(3);
+    });
+
+    document.addEventListener('click', (e) => {
+        const fw = e.target.closest('[data-nyo-fw]');
+        if (!fw || !active) return;
+        fire(Number(fw.getAttribute('data-nyo-fw')) || 4);
+        if (fw.classList.contains('nyo-lantern')) {
+            fw.classList.remove('nyo-bounce');
+            void fw.offsetWidth;
+            fw.classList.add('nyo-bounce');
+            setTimeout(() => fw.classList.remove('nyo-bounce'), 1000);
+        }
+    });
+
+    window.addEventListener('resize', resizeCanvas);
+
+    updateClock();
+    applyState();
+    setInterval(updateClock, 250);
+
+    let seen = false;
+    try { seen = sessionStorage.getItem(SEEN_KEY) === '1'; } catch (e) {}
+    if (active && (forcedModal || (isHome && !seen))) {
+        openModal(false);
+    }
+})();
+</script>
