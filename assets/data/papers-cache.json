@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:05:38Z",
+  "generated_at": "2027-01-01T22:58:32Z",
   "feeds": {
     "Science Robotics": {
       "ok": true,
@@ -885,7 +885,7 @@
           "pubDate": "2026-12-22T00:00:00Z",
           "summary": "We present a novel modular learning framework for legged reactive navigation in complex dynamic environments using LiDAR sensing. The system comprises four simulation-trained modules: three reinforcement-learning (RL) policies for locomotion, safety shielding, and navigation, and a Transformer-based exteroceptive estimator that processes raw LiDAR point clouds into a ray-based egocentric scene representation. This modular decomposition of complex legged motor-control tasks enables lightweight neural networks with simple architectures, trained using standard RL practices with targeted reward s…",
           "authors": "Qihao Yuan, Ziyu Cao, Ming Cao, Kailai Li",
-          "arxiv_url": "",
+          "arxiv_url": "https://arxiv.org/abs/2512.09537v2",
           "pdf_url": "https://arxiv.org/pdf/2512.09537",
           "project_url": "https://github.com/ASIG-X/REASAN",
           "author_affiliations": {
@@ -1638,8 +1638,8 @@
           "pubDate": "2026-03-05T03:19:12Z",
           "summary": "The International Journal of Robotics Research, Volume 45, Issue 14, Page 2330-2352, December 2026. Conjoined collaborative robots, functioning as supernumerary robotic bodies (SRBs), can enhance human load tolerance abilities. However, in tasks involving physical interaction with humans, users may still adopt awkward, non-ergonomic postures, which can ...",
           "authors": "Theodora Kastritsi, Marta Lagomarsino, Arash Ajoudani1Human-Robot Interfaces and Interaction Laboratory, 121451Istituto Italiano di Tecnologia, Genoa, Italy",
-          "arxiv_url": "",
-          "pdf_url": "",
+          "arxiv_url": "https://arxiv.org/abs/2601.22672v1",
+          "pdf_url": "https://arxiv.org/pdf/2601.22672v1.pdf",
           "project_url": ""
         },
         {
@@ -1755,8 +1755,259 @@
       ]
     },
     "CoRL": {
-      "ok": false,
-      "items": []
+      "ok": true,
+      "items": [
+        {
+          "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+          "link": "https://arxiv.org/abs/2612.25144v1",
+          "pubDate": "2026-12-15T18:59:02Z",
+          "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phone captures into simulator assets rich in interaction physics that are useful for real2sim2real manipulation. PokeBot provides the missing interaction measurements: a person pushing objects with a US$20 force probe and a phone/tablet with LiDAR depth. Our key insight is that foundation vision models…",
+          "authors": "Yuze Cai, Zehao Wen, Justin Ely, Tuhin Basu, Yash Jangir, Homanga Bharadhwaj",
+          "arxiv_url": "https://arxiv.org/abs/2612.25144v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.25144v1",
+          "project_url": ""
+        },
+        {
+          "title": "Plann3r: Predicting Planning Costs Grounded in 3D",
+          "link": "https://arxiv.org/abs/2612.24826v1",
+          "pubDate": "2026-12-15T16:34:57Z",
+          "summary": "Planning paths or trajectories for robot navigation requires understanding scene geometry and traversability. Classic approaches rely on accurate 3D maps to define occupancy based planning costs. Learning-based alternatives predict planning costs either in terms of distance to goal or temporal distance between images. However, the former overfits to the scene layout and the latter lacks geometric understanding. Moreover, most of these methods estimate image-level scalar costs, which are not sufficiently informative to effectively guide the robot. In this paper, we propose Plann3r as a 3D grou…",
+          "authors": "Aditya Vadali, Krish Pandya, Vansh Garg, Nishant Chandna, Dustin Craggs, Feras Dayoub, Madhava Krishna, Sourav Garg",
+          "arxiv_url": "https://arxiv.org/abs/2612.24826v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.24826v1",
+          "project_url": "https://plann3r.github.io/"
+        },
+        {
+          "title": "SHAPE: Scaling Collaborative Planning in LLM-Powered Heterogeneous Multi-Robot Systems",
+          "link": "https://arxiv.org/abs/2612.19615v1",
+          "pubDate": "2026-12-12T03:55:26Z",
+          "summary": "Planning in heterogeneous robot teams requires agents to coordinate work allocation based on task requirements and their capability compositions. Adding robots to heterogeneous teams can enable concurrent work and combine complementary capabilities, but coordination overhead may limit performance gains. Understanding this trade-off requires distinguishing opportunities within a task from how effectively a planning method uses them. We systematically study how collaboration scales across task configurations, collaboration patterns, and team compositions. We characterize tasks with two measures…",
+          "authors": "Hanqing Yang, Zixuan Weng, Junjia Guo, Jingdi Chen, Carlee Joe-Wong",
+          "arxiv_url": "https://arxiv.org/abs/2612.19615v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.19615v1",
+          "project_url": "https://happyeureka.github.io/shape"
+        },
+        {
+          "title": "SLEEVE: Robot-Gated Interventions from Critic Value Trends in Reinforcement Learning",
+          "link": "https://arxiv.org/abs/2612.18798v1",
+          "pubDate": "2026-12-11T16:35:06Z",
+          "summary": "In reinforcement learning (RL) from demonstrations, training a policy on a real robot often involves unproductive exploration in parts of the state space. One way to mitigate this problem is through human intervention. An operator can take over mid-episode to help the robot make progress, then return control to the policy to complete the task. Such interventions can be human-gated, where the operator decides when to step in, or robot-gated, where the robot decides when to ask for help. Human gating requires the operator to watch the entire training run, whereas robot gating requires attention…",
+          "authors": "Karyna Volokhatiuk, Miguel Angel Rogel Garcia, Nicholas A. Rhinehart, Jonathan Kelly",
+          "arxiv_url": "https://arxiv.org/abs/2612.18798v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.18798v1",
+          "project_url": ""
+        },
+        {
+          "title": "The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception",
+          "link": "https://arxiv.org/abs/2612.11084v1",
+          "pubDate": "2026-12-07T13:45:17Z",
+          "summary": "Skateboarding combines dynamic whole-body control with manipulation of an underactuated object. We present, to our knowledge, the first humanoid system to execute skateboard tricks, with a diverse skill library comprising mounting, pushing, dismounting, manuals, ollies, shove-its, kickflips, and walk-the-dog. Crucially, these skills are \\textit{blind}: they rely on the robot's onboard proprioception alone, without any access to board pose, vision, tracking markers, tactile sensors, or force/torque feedback. To make narrow reference-imitation policies usable from diverse initial states, we int…",
+          "authors": "Aditya Bhatt, Ansh Prakash, João Carvalho, Puze Liu, Jan Peters",
+          "arxiv_url": "https://arxiv.org/abs/2612.11084v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.11084v1",
+          "project_url": ""
+        },
+        {
+          "title": "MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects",
+          "link": "https://arxiv.org/abs/2612.10181v1",
+          "pubDate": "2026-12-07T01:49:15Z",
+          "summary": "Recent advances in humanoid whole-body control have enabled robots to reproduce diverse human motions, yet dexterously manipulating heavy objects remains a significant challenge. Heavy loads push a humanoid against its hardware limits in two ways: joint torques can exceed their limits, and even below them, sustained load heats the motors until they shut down mid-task. To enable humanoids to manipulate heavy objects, we present MuscleMan, a general constraint-aware framework for whole-body dexterous loco-manipulation, which we apply to torque and thermal limits. MuscleMan fuses separately pre-…",
+          "authors": "Haoyang He, Jay Karhade, Karan Khanna, Jinyao Zhou, Abhishek Iyer, Ali-akbar Agha-mohammadi, Sebastian Scherer, Xue Bin Peng, Jay Patrikar, Dong-Ki Kim, Shayegan Omidshafiei",
+          "arxiv_url": "https://arxiv.org/abs/2612.10181v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.10181v1",
+          "project_url": "https://muscleman-robot.github.io"
+        },
+        {
+          "title": "Cosmos as a Few-Shot Robot Learner",
+          "link": "https://arxiv.org/abs/2612.05803v1",
+          "pubDate": "2026-12-03T14:29:04Z",
+          "summary": "Pretrained world models offer a potential foundation for data-efficient robot learning, yet the best way to extract useful representations for control is unclear. We investigate Cosmos3-Nano-16B as a few-shot robot learner, freezing its weights and training only a lightweight behavior-cloning head. We evaluate ten tasks across MetaWorld, Franka Kitchen, and Adroit with 5, 10, or 25 demonstrations per task. Control performance depends strongly on readout location, denoising stage, and robot-state conditioning. Understanding features from middle layers outperform final-layer features on MetaWor…",
+          "authors": "Zhuoyang Chen, Jiahang Cao, Hanzhong Guo, Qihao Zheng, Chunfeng Song, Ping Luo, Andrew F. Luo",
+          "arxiv_url": "https://arxiv.org/abs/2612.05803v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.05803v1",
+          "project_url": ""
+        },
+        {
+          "title": "DoomShift: How Much Adaptation Do World Models Need Under Domain Shift?",
+          "link": "https://arxiv.org/abs/2612.04225v1",
+          "pubDate": "2026-12-02T17:44:30Z",
+          "summary": "World models have become capable simulators, but they are evaluated almost exclusively on held-out rollouts from the domain they were trained on. A small domain shift, such as a new map of the same game, lighting, textures or enemies, can make their outputs drift even when the underlying physics and game engine are unchanged. With DoomShift, a controlled version of this shift in Doom, we measure what breaks and how much adaptation is needed to repair it. We train three diffusion backbones, initialized from pretrained diffusion image models, on four Doom maps and evaluate them on 13 unseen map…",
+          "authors": "Rohan Nagabhirava, Keerthana Chirumamilla, Changliu Liu",
+          "arxiv_url": "https://arxiv.org/abs/2612.04225v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.04225v1",
+          "project_url": ""
+        },
+        {
+          "title": "AUC-CoT: Action-Uncertainty-Conditioned Chain-of-Thought Reasoning for Vision-Language-Action Models",
+          "link": "https://arxiv.org/abs/2612.03209v1",
+          "pubDate": "2026-12-02T05:45:31Z",
+          "summary": "Recent work has explored augmenting Vision-Language-Action (VLA) models with Chain-of-Thought (CoT) reasoning to improve robotic manipulation by generating intermediate deliberative representations prior to action prediction. While CoT can improve task performance, it also introduces significant inference overhead and may even degrade performance in simple or unambiguous situations where direct action prediction is sufficient. This raises a practical question for closed-loop robot control: When is reasoning necessary before acting? To address this, we propose Action-Uncertainty-Conditioned Ch…",
+          "authors": "Sehee Kweon, Wooyul Jung, Geunhee Kim, Donghwa Kang, Jiwon Mun, Byoung-Tak Zhang, Frank C. Park, Ali Pesaranghader, Alexander W. Olson",
+          "arxiv_url": "https://arxiv.org/abs/2612.03209v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.03209v1",
+          "project_url": ""
+        },
+        {
+          "title": "GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation",
+          "link": "https://arxiv.org/abs/2612.01342v2",
+          "pubDate": "2026-12-01T09:12:28Z",
+          "summary": "World action models (WAMs) provide a promising learning paradigm for robotic manipulation by jointly modeling future observations and robot actions. However, most existing methods operate in 2D image spaces, making it difficult to explicitly capture spatial scene dynamics, maintain cross-view geometric consistency, and effectively align visual observations with robot actions. To address this, we propose GSWAM, a world action model based on 3D Gaussian Splatting (3DGS), which jointly models scene dynamics and robot actions in a unified 3D space. We first compress 3DGS scenes into geometrically…",
+          "authors": "Chengzhi Zhao, Hongbo Duan, Yueyang Weng, Xiaopeng Zhang, Yongjin Mu, Bin Qian, Yanjie Li",
+          "arxiv_url": "https://arxiv.org/abs/2612.01342v2",
+          "pdf_url": "https://arxiv.org/pdf/2612.01342v2",
+          "project_url": ""
+        },
+        {
+          "title": "Sharing the Spotlight: Evaluating Robot Shadow Art in a Shared Human-Robot Environment",
+          "link": "https://arxiv.org/abs/2611.37915v1",
+          "pubDate": "2026-11-27T18:52:03Z",
+          "summary": "Robot performance is often evaluated by task success in a fixed environment, even when robots must adapt their behavior around people. We present UMBRA, a multi-robot shadow-art system that uses staged, image-space-decomposed optimization to arrange robotic arms into target silhouettes, and a wall camera to adapt those compositions when a person's shadow enters the projection. On an empty wall, UMBRA achieves 0.77 mean IoU across 562 silhouettes using the best result from ten optimization seeds per target, and 34 study participants recognized 85.8% of its simulated and 68.8% of its physical s…",
+          "authors": "Soujanya C Aryal, Simin Liu, Ivy Xiao He, Adriana Schulz, Stefanie Tellex",
+          "arxiv_url": "https://arxiv.org/abs/2611.37915v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37915v1",
+          "project_url": ""
+        },
+        {
+          "title": "Parvulus: A 10M-Scale World Action Model for Robot Manipulation",
+          "link": "https://arxiv.org/abs/2611.37870v1",
+          "pubDate": "2026-11-27T18:24:59Z",
+          "summary": "Vision-based robot manipulation increasingly relies on multi-billion parameter models. However, standard imitation learning uses capacity inefficiently. In this work, we show that latent physical grounding improves policy representations. Auxiliary generative decoders ground representations in spatial geometry and dynamics during training. These decoders detach entirely at inference. Trained from scratch on the LIBERO corpus, our 9.9M parameter policy, Parvulus, achieves a 90-92\\% success rate. It operates at $>100\\,\\text{Hz}$ with $<10\\,\\text{ms}$ latency. By matching models over $100\\times$…",
+          "authors": "Abdullah Ali Sivas, Peter Cho-Ho Lam, Zirui Zhou, Yong Zhang",
+          "arxiv_url": "https://arxiv.org/abs/2611.37870v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.37870v1",
+          "project_url": ""
+        },
+        {
+          "title": "Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes",
+          "link": "https://arxiv.org/abs/2611.36923v1",
+          "pubDate": "2026-11-27T05:35:00Z",
+          "summary": "Active exploration in cluttered environments is essential for reconstructing occluded 3D scenes, requiring both observation and physical interaction. Existing methods rely on belief maps that indicate where the scene is unresolved but not how each region can be resolved, estimating the gains of viewing and pushing only through costly lookahead or hand-tuned heuristics. We propose DiVE (Decomposed Visibility Estimator), a learned model that predicts two decomposed visibility maps: a view-resolvable map and a push-resolvable map, making explicit what each action mode can reveal. By converting t…",
+          "authors": "Suyun Lee, Minsoo Choi, Jihwan Gong, Unghui Nam, Minji Bae, Byonghyo Shim",
+          "arxiv_url": "https://arxiv.org/abs/2611.36923v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36923v1",
+          "project_url": "https://lee-su-yun.github.io/DiVE/"
+        },
+        {
+          "title": "SAGE-3D: Semantic-Aware 3D Representations for Generalizable Vision-Language-Action Models",
+          "link": "https://arxiv.org/abs/2611.36815v1",
+          "pubDate": "2026-11-27T02:38:51Z",
+          "summary": "Vision-Language-Action (VLA) models have shown strong potential for language-conditioned robotic manipulation, but their reliance on 2D visual backbones limits precise reasoning about depth, spatial relations, and contact-rich actions. We propose SAGE-3D, a semantic-aware 3D VLA framework that aligns geometric structure with task semantics for instruction-conditioned action prediction. Motivated by representation analysis, our key insight is that effective 3D VLA policies require both transferable geometric cues and instruction-relevant semantic grounding: geometry should not be injected as a…",
+          "authors": "Pengxiang Ding, Xuanxuan An, Kexian Yu, Haoying Wang, Minghui Lin, Xuhao Wan, Wenxuan Song, Han Zhao, Yihao Wang, Donglin Wang, Ning Ding",
+          "arxiv_url": "https://arxiv.org/abs/2611.36815v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36815v1",
+          "project_url": ""
+        },
+        {
+          "title": "Ternary Vision Encoders Without the Straight-Through Estimator: Toward Onboard Robot Perception",
+          "link": "https://arxiv.org/abs/2611.36328v1",
+          "pubDate": "2026-11-26T16:14:31Z",
+          "summary": "Ternary policies such as BitVLA quantize the language backbone to 1.58 bits, after which the vision encoder, roughly 0.6\\,B parameters in OpenVLA, becomes a leading term in what onboard memory remains. Ternary weights $\\{-1,0,+1\\}$ pack into 2 bits, so a ternary linear layer is at most $16\\times$ smaller than its FP32 counterpart. BitVLA reaches this operating point using a straight through estimator (STE) for the gradient and a pretrained full-precision teacher for the vision tower. We study whether either is necessary. Training three backbones from random initialization under one matched re…",
+          "authors": "Akshat Bhalani",
+          "arxiv_url": "https://arxiv.org/abs/2611.36328v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.36328v1",
+          "project_url": ""
+        },
+        {
+          "title": "Anchoring Attention in Clutter: Mask-Guided Latent Distillation for Vision-Language-Action Towards Dexterous Grasping",
+          "link": "https://arxiv.org/abs/2611.35840v1",
+          "pubDate": "2026-11-26T09:57:30Z",
+          "summary": "Dexterous grasping in densely packed same-category clutter remains challenging for Vision-Language-Action (VLA) policies, in part because text-prompted VLAs provide little guidance for selecting among visually identical instances. Although external object masks are commonly provided as visual prompts, making the mask visible does not ensure that the policy maintains focused attention on the masked object -- a failure mode especially consequential for dexterous-hand grasping, where small object-grounding errors directly affect contact and closure. We introduce FOCUS, a novel method for Foregro…",
+          "authors": "Xuanyu Zhang, He Li, Xinxiang Lou, Lu Chen, Yuxiang Cui, Zhongxiang Zhou, Rong Xiong",
+          "arxiv_url": "https://arxiv.org/abs/2611.35840v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.35840v1",
+          "project_url": ""
+        },
+        {
+          "title": "Near-Zero Forgetting Is Not Enough: Out-of-Distribution Robustness in Continual Learning of Pretrained VLAs",
+          "link": "https://arxiv.org/abs/2611.31511v1",
+          "pubDate": "2026-11-23T20:18:49Z",
+          "summary": "Recent work shows that pretrained Vision-Language-Action (VLA) models exhibit near-zero forgetting in specific continual learning settings with experience replay. However, robustness to domain shift of learned tasks remains unexplored. In this work, we study the robustness of Pi0 fine-tuned with experience replay under out-of-distribution (OOD) data using the LIBERO and LIBERO-Plus benchmarks. While the in-domain (ID) setup achieves near-zero catastrophic forgetting, OOD performance on previous tasks quickly collapses. Specifically, we show that during the continual learning process, the OOD…",
+          "authors": "Adrià Ruiz, Bartłomiej Twardowski, Tinne Tuytelaars, Sergi Masip",
+          "arxiv_url": "https://arxiv.org/abs/2611.31511v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.31511v1",
+          "project_url": ""
+        },
+        {
+          "title": "How Should a Home Robot Update Its Memories When Human Routines Change?",
+          "link": "https://arxiv.org/abs/2611.29818v1",
+          "pubDate": "2026-11-22T22:50:11Z",
+          "summary": "A home robot that helps with chores needs to know where objects are, but people move objects according to routines that change and later change back. The robot's memory must adapt to the new routine without erasing experience that may become useful again. One approach is to have a language model maintain written summaries of the home from the robot's own observations, but existing evaluations of such memories use static worlds. We explore simulated households where a resident gets sick, recovers, and later gets sick again. We compare a rule that keeps every room an object has been seen in, la…",
+          "authors": "Oliver Wang, Mani Srivastava",
+          "arxiv_url": "https://arxiv.org/abs/2611.29818v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.29818v1",
+          "project_url": ""
+        },
+        {
+          "title": "Detecting Is Not Choosing: What a World Model Needs to Keep a VLA Policy Safe",
+          "link": "https://arxiv.org/abs/2611.29553v1",
+          "pubDate": "2026-11-22T15:30:55Z",
+          "summary": "Vision-language-action (VLA) policies complete most benchmark tasks but often violate safety constraints. Since they are stochastic, one remedy is to sample several candidate action chunks and execute one that a world model predicts is safe. We ask what such a model must do. In simulation, a lookahead safety filter with the simulator as an exact world model raises the safety rate of three VLA policies on LIBERO and of pi0.5 on LIBERO-Plus by 11.5 to 25.7 points. It also helps pi0.5 on three RoboCasa tasks. Learned critics trained on one policy's data detect dangerous states (pooled AUROC up t…",
+          "authors": "Thanish Bolla",
+          "arxiv_url": "https://arxiv.org/abs/2611.29553v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.29553v1",
+          "project_url": ""
+        },
+        {
+          "title": "Self-Refining VLA Sampling",
+          "link": "https://arxiv.org/abs/2611.29383v1",
+          "pubDate": "2026-11-22T10:56:01Z",
+          "summary": "Vision-Language-Action (VLA) models typically use flow-based generative modeling to learn a rich, often multimodal, distribution of robot actions. Generating samples from flow-based methods involves iteratively updating random noise, and distinct noise samples from the same state can result in distinct trajectories and task outcomes. Existing test-time scaling methods improve action chunk generation via selection, aggregation, or correction, but commonly require the generation of large ensembles of candidates or the training of an external corrector. We adapt Predict-and-Perturb (P&P), a self…",
+          "authors": "Jeff Duan, Arjun Sharma, Jennifer Cruden, Vansh Tibrewal",
+          "arxiv_url": "https://arxiv.org/abs/2611.29383v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.29383v1",
+          "project_url": ""
+        },
+        {
+          "title": "MoRE: Mixture-of-Experts for Multi-Physics Robotic World Models",
+          "link": "https://arxiv.org/abs/2611.25336v1",
+          "pubDate": "2026-11-19T01:24:08Z",
+          "summary": "A robotic world model should predict how objects evolve under robot actions and physical dynamics. While recent 3D world models have shown strong predictive capabilities, they still struggle with the heterogeneous dynamics arising from diverse object interactions. To address this in a unified framework, we decompose robotic interactions into distinct physical regimes and assign each to a specialized motion expert. We introduce MoRE, a 3D world model with a mixture of motion experts organized around rigid, deformable, and prehensile dynamics. This design enables a single model to capture diver…",
+          "authors": "Ziyu Zhu, Shaowei Liu, Albert J. Zhai, Henry Che, Wei-Chiu Ma, Shenlong Wang",
+          "arxiv_url": "https://arxiv.org/abs/2611.25336v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.25336v1",
+          "project_url": "https://alwaysleepy.github.io/MoRE-WM-site/"
+        },
+        {
+          "title": "Meaning Reaches Object Choice but Not Completion: Where Is a VLA Vulnerable to Landmark Synonyms?",
+          "link": "https://arxiv.org/abs/2611.24076v1",
+          "pubDate": "2026-11-18T09:05:36Z",
+          "summary": "VLA policies are fragile to rewording. Success rates alone cannot say whether a policy fails to choose the object or to complete the task, nor where in the policy to intervene. We study the released GR00T N1.7 on two LIBERO-Spatial tasks differing only in the landmark word telling which of two bowls to take. Synonyms absent from the training instructions send the policy to the bowl they name, unlike made-up words, yet complete 67.6% of one task's closed-loop episodes, against the original word's 100%. Before the connector between the vision-language model and the action generator, replacing o…",
+          "authors": "Ryoichi Kurihara, Kota Sunamoto",
+          "arxiv_url": "https://arxiv.org/abs/2611.24076v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.24076v1",
+          "project_url": ""
+        },
+        {
+          "title": "ExecGap: Exploiting Command-Execution Gap for Patch Attacks on Vision-Language-Action Models",
+          "link": "https://arxiv.org/abs/2611.23714v1",
+          "pubDate": "2026-11-18T02:16:34Z",
+          "summary": "Vision-Language-Action (VLA) models have become a powerful paradigm for robotic manipulation and show strong promise for real-world deployment, making adversarial robustness critical for reliable robot operation. Existing adversarial attacks on VLA-controlled robots mainly optimize prediction-level discrepancies or rollout-level deviations to disrupt manipulation. However, they rarely account for the fact that VLA-predicted commands are not executed directly, but must be realized through downstream control and robot embodiment. In this paper, we propose ExecGap, an adversarial patch attack fr…",
+          "authors": "Keke Tang, Guolin Qiu, Tianyu Hao, Daizong Liu, Yikai Zhang, Peican Zhu, Zhihong Tian",
+          "arxiv_url": "https://arxiv.org/abs/2611.23714v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.23714v1",
+          "project_url": ""
+        },
+        {
+          "title": "Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need",
+          "link": "https://arxiv.org/abs/2611.23676v1",
+          "pubDate": "2026-11-18T01:04:46Z",
+          "summary": "Vision-Language-Action models have demonstrated strong manipulation capabilities. A limitation of VLA models is that most manipulation datasets focus on parallel-jaw gripper systems, making transfer to multi-finger hands challenging, particularly as teleoperation datasets are harder to collect with multi-fingered robots. In this work, we study how to best adapt VLAs to dexterous hands by pairing supervised fine-tuning (SFT) with diffusion-steering reinforcement learning (DSRL). Using $π_{0.5}$ and a LEAP hand, we evaluate five fine-tuning recipes across two simulation tasks using only a handf…",
+          "authors": "Artur Kuramshin, Charlotte Cloutier, Michael Przystupa, Kirsty Ellis, Mohammad S. Akhter, Glen Berseth",
+          "arxiv_url": "https://arxiv.org/abs/2611.23676v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.23676v1",
+          "project_url": ""
+        },
+        {
+          "title": "NF-VLA: A Normalizing-Flow Baseline for Vision-Language-Action Learning",
+          "link": "https://arxiv.org/abs/2611.20314v1",
+          "pubDate": "2026-11-15T23:21:29Z",
+          "summary": "Autoregressive normalizing flows (NFs) provide a tractable density for learning and sampling continuous robot actions. We show that a single maximum-likelihood objective can train vision--language--action (VLA) policies competitive with leading methods on manipulation benchmarks. We present NF-VLA, which combines conditional autoregressive normalizing flows with score-based action refinement. Its deep--shallow architecture concentrates visual, language, and proprioceptive prefix conditioning in a high-capacity deep block, while unconditioned shallow blocks provide a shared invertible action t…",
+          "authors": "Ruichen Deng, Qinyu Zhao, Yong-Hyun Park, Mutian Tong, Liang Zheng, Jiatao Gu",
+          "arxiv_url": "https://arxiv.org/abs/2611.20314v1",
+          "pdf_url": "https://arxiv.org/pdf/2611.20314v1",
+          "project_url": ""
+        }
+      ]
     },
     "arXiv 机器人 (cs.RO)": {
       "ok": true,
@@ -3284,28 +3535,1534 @@
       ]
     },
     "VLA 具身大模型": {
-      "ok": false,
-      "items": []
+      "ok": true,
+      "items": [
+        {
+          "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+          "link": "https://arxiv.org/abs/2612.51119v1",
+          "pubDate": "2026-12-31T18:41:57Z",
+          "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and earl…",
+          "authors": "Zengyi Wo, Yukang Cao, Shiyu Zhang, Zeyu Lou, Chengjing Yuan, Wende Tan, ZY Cui, Jingkang Yang, Shiqi Yang, Liang Wang, Chenyang Si",
+          "arxiv_url": "https://arxiv.org/abs/2612.51119v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51119v1",
+          "project_url": ""
+        },
+        {
+          "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+          "link": "https://arxiv.org/abs/2612.51061v1",
+          "pubDate": "2026-12-31T18:17:47Z",
+          "summary": "Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physics simulator, which expresses such laws in code, learn from data as well? We show that a physics simulator can be evolved by minimizing next-frame prediction error on real-world robot videos, with agent swarms in place of gradient descent. The agents reconstruct a 3D world from past frames, unroll the robot's next actio…",
+          "authors": "Lunjun Zhang, Jimmy Ba",
+          "arxiv_url": "https://arxiv.org/abs/2612.51061v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51061v1",
+          "project_url": "https://www.cs.toronto.edu/~lunjun/evolving-physics-simulators/"
+        },
+        {
+          "title": "CFG-DAgger: Learning from Corrections, Steering Away from Mistakes",
+          "link": "https://arxiv.org/abs/2612.51021v1",
+          "pubDate": "2026-12-31T18:02:38Z",
+          "summary": "Vision-language-action (VLA) flow policies fine-tuned by imitation drift into uncovered states. Interactive methods like HG-DAgger imitate expert corrections while discarding failed autonomous rollouts, whereas critic-based methods like RECAP retain failures at the cost of critic overhead and noisy advantage labels under high failure rates. We show that teleoperation-free failed rollouts yield nearly free gains when expert corrections are scarce. Our \\collection{} protocol marks a pre-failure branch point on every failure to extract a local negative deviation, reserving teleoperated correctio…",
+          "authors": "Xi Zhang, Caicheng Wang, Ziyuan Qin, Shuo Li, Zipeng Ye, Jie Hu",
+          "arxiv_url": "https://arxiv.org/abs/2612.51021v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51021v1",
+          "project_url": ""
+        },
+        {
+          "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees",
+          "link": "https://arxiv.org/abs/2612.50728v1",
+          "pubDate": "2026-12-31T15:43:03Z",
+          "summary": "End-to-end Vision-Language-Action (VLA) models face high data costs, non-determinism, and fine-tuning requirements for real-world deployment. Previously, we developed Operation Builder with the TSS framework, decoupling LLM planning from execution via a human-readable behavior tree. Because earlier LLMs could not reliably compose long-horizon trees from fine-grained skills, Operation Builder required macro-skills (task-cohesions) whose operand parameters were learned from human demonstrations via Learning from Observation (LfO). Leveraging recent Vision-Language Models (VLMs), we propose LFO-…",
+          "authors": "Yoshihiro Sato, Sunhwi Kang, Katsushi Ikeuchi",
+          "arxiv_url": "https://arxiv.org/abs/2612.50728v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50728v1",
+          "project_url": "https://github.com/katsushi-ikeuchi/LFO-BTG"
+        },
+        {
+          "title": "StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies",
+          "link": "https://arxiv.org/abs/2612.50662v1",
+          "pubDate": "2026-12-31T15:09:33Z",
+          "summary": "We study bounded visual memory for history-dependent Vision-Language-Action (VLA) manipulation in simulation on RoboMME. On RoboMME, the released uniform frame-sampling baseline (FrameSamp+Modul) retained a relevant evidence frame in 356 of 388 test failures outside InsertPeg, yet still chose the wrong object in 277 of 278 validation failures across eight selection tasks and dropped from 65.7% to 20.6% under a 300-step static wait. We propose StateKV, a visibility-aware key-value (KV) cache manager that bounds the active memory payload exposed to the policy reader. StateKV stores pre-occlusio…",
+          "authors": "Xuji Zhang",
+          "arxiv_url": "https://arxiv.org/abs/2612.50662v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50662v1",
+          "project_url": ""
+        },
+        {
+          "title": "Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes",
+          "link": "https://arxiv.org/abs/2612.50598v1",
+          "pubDate": "2026-12-31T14:36:38Z",
+          "summary": "Vision-language-action (VLA) policies such as π0.5 are reported on NVIDIA GPUs and evaluated with the world paused during inference. We ask whether one Intel Arc Pro B70 GPU can serve π0.5 at published accuracy in real time, and what limits success on moving scenes. With vla.cpp's SYCL backend, graph replay and epilogue fusion, the engine answers in 52.8 ms (p50, 10 denoise steps, BF16) and in 24.0 ms with a hybrid of a FoldQuant W4A4 prefix and a 2-bit action expert. The RTX 5090 is a much faster card, with 2.9x the memory bandwidth and 2.5x the board power, yet the hybrid's engine latency i…",
+          "authors": "Marcin Spoczynski, Selvakumar Panneer, Alexander Heinecke",
+          "arxiv_url": "https://arxiv.org/abs/2612.50598v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50598v1",
+          "project_url": ""
+        },
+        {
+          "title": "SnakeVLA: A Vision-Language-Action Model for Snake Robots",
+          "link": "https://arxiv.org/abs/2612.50583v1",
+          "pubDate": "2026-12-31T14:28:45Z",
+          "summary": "Vision-Language-Action (VLA) models for wheeled, legged and aerial robots generally assume a base that carries the camera and follows a velocity command. Snake robots, which can enter narrow spaces in collapsed buildings, have no such base, and their joints swing the camera during locomotion. In this paper, we present SnakeVLA, the first VLA model for snake robots. A vision-language model trained from the low viewpoint of the snake robot finds the target of a natural language instruction in the image of the head camera. The target is expressed with respect to the axis of the whole body, which…",
+          "authors": "Yongdong Wang, Yuya Shimizu, Yusheng Wang, Jiaxu Wu, Tetsushi Kamegawa, Yuichiro Toda, Wei Wu, Shengbo Eben Li, Hajime Asama, Atsushi Yamashita, Takayuki Matsuno",
+          "arxiv_url": "https://arxiv.org/abs/2612.50583v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50583v1",
+          "project_url": ""
+        },
+        {
+          "title": "FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift",
+          "link": "https://arxiv.org/abs/2612.50536v1",
+          "pubDate": "2026-12-31T14:04:55Z",
+          "summary": "Online policy distillation transfers manipulation skills from large vision-language-action (VLA) teachers into compact students during interaction, yet flow-matching VLAs suffer from nested drift across two coupled clocks: local errors in the inner continuous-time denoising loop compound across multi-step integration and cascade through the outer physical control loop into state drift and stalled rollouts. We propose FlowTether, an online policy distillation framework that pairs dual-scale continuous supervision with regulated rollout collection without modifying the student architecture or n…",
+          "authors": "Jingliang Gu",
+          "arxiv_url": "https://arxiv.org/abs/2612.50536v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50536v1",
+          "project_url": ""
+        },
+        {
+          "title": "L$^2$WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation",
+          "link": "https://arxiv.org/abs/2612.50474v1",
+          "pubDate": "2026-12-31T13:30:45Z",
+          "summary": "Action-chunking visuomotor policies achieve high manipulation accuracy by predicting multi-step trajectories; however, executing full chunks open-loop delays visual feedback when contacts slip, objects shift, or external disturbances occur. Frequent closed-loop replanning restores responsiveness, yet existing VLA and world action models (WAMs) rely on heavy multi-billion or video-diffusion backbones, omit future prediction at test time, or denoise every chunk from scratch. We present L$^2$WAM (Looped Latent World Action Models), a compact 0.2B architecture (53-54M policy parameters; 0.46 GB p…",
+          "authors": "Jeong-Jung Kim, Dooyeol Koh, Changki Sung, Chang-Hyun Kim",
+          "arxiv_url": "https://arxiv.org/abs/2612.50474v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50474v1",
+          "project_url": ""
+        },
+        {
+          "title": "ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies",
+          "link": "https://arxiv.org/abs/2612.50263v1",
+          "pubDate": "2026-12-31T11:19:39Z",
+          "summary": "Frozen vision-language-action (VLA) policies exhibit complementary strengths across stages of a manipulation rollout. However, a failure configuration can challenge both policies, leaving a simple handoff ineffective. Our key insight is to compare candidate policies at the post-recovery state that corrective intervention actually produces, where the next VLA must resume control. We present ARMS (Alarm-triggered Routing with Matched Supervision), which couples bounded VLM-based recovery with matched counterfactual supervision to route frozen VLA policies. SAFER-accel combines SAFE and accel in…",
+          "authors": "Jianyu Chen, Chenyang Jiang, Junyu Long, Guoying Sun, Yandong Guo, Yiren Zhao, Ziyang Rao, Yiling Wu, Hongyang Yu, Weiyu Guo, Jingyong Su",
+          "arxiv_url": "https://arxiv.org/abs/2612.50263v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50263v1",
+          "project_url": ""
+        },
+        {
+          "title": "ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation",
+          "link": "https://arxiv.org/abs/2612.50045v1",
+          "pubDate": "2026-12-31T08:25:20Z",
+          "summary": "Reliable hierarchical manipulation requires a high-level brain to plan around skill capabilities and a low-level cerebellum to satisfy task requirements. Subtask instructions alone provide an incomplete interface for this collaboration. We present ConCap, a framework for constraint- and capability-aware brain-cerebellum collaboration. The brain expresses subtask goals, execution requirements, and successor needs as constraints on measurable spatial relations and motion states. A conditional capability model learned from execution trajectories estimates which requirements each skill can reliab…",
+          "authors": "Wanyou Wang, Qichen Tan, Ziyi Liu, Sen Wang, Jiajie Xu, He Huang, Min Zhang, Zhijun Li",
+          "arxiv_url": "https://arxiv.org/abs/2612.50045v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50045v1",
+          "project_url": ""
+        },
+        {
+          "title": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera",
+          "link": "https://arxiv.org/abs/2612.49995v1",
+          "pubDate": "2026-12-31T07:42:43Z",
+          "summary": "Most vision-language-action (VLA) policies rely on external cameras for broad scene coverage, which assumes a fixed setup and limits deployment in unfamiliar and unstructured environments. While a single wrist camera removes this infrastructure requirement, its narrow field of view and frequent occlusions leave the policy without sufficient context to plan beyond the current view. We introduce MemoWrist, a fine-tuning and deployment framework based on the insight that scene context can persist in spatial memory even when it disappears from view. From a short wrist-camera scan before execution…",
+          "authors": "Hsuan-I Ho, Can Zhang, Yu-Chiang Frank Wang, GimHee Lee",
+          "arxiv_url": "https://arxiv.org/abs/2612.49995v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49995v1",
+          "project_url": "https://memowrist.github.io"
+        },
+        {
+          "title": "From Actions to Consequences: Consequence-Grounded Action Latents with Test-Time Alignment for Robot Policies",
+          "link": "https://arxiv.org/abs/2612.49918v1",
+          "pubDate": "2026-12-31T06:49:23Z",
+          "summary": "Generalist robot policies predict action chunks comprising commands that low-level controllers translate into motion. Controller mismatch at deployment can cause identical commands to yield different physical consequences. Correcting such deviations requires specifying intended action consequences and using feedback on realized consequences to adjust subsequent actions. We propose a consequence-grounded action latent space for policy learning and reuse its learned connection to physical consequences at test time to compensate for deviations between intended and realized robot motion. The Cons…",
+          "authors": "Chupeng Liu, Jialin Liu, Buqing Nie, Runkai Zhao, Yinchen Tian, Yicheng Zhu, Haoxiang Yang, Zihao Yuan, Weidong Cai, Guofeng Zhang, Haomin Liu",
+          "arxiv_url": "https://arxiv.org/abs/2612.49918v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49918v1",
+          "project_url": ""
+        },
+        {
+          "title": "Driving Through Wildfire Smoke: Closed-Loop Benchmarking and Failure Diagnosis of Vision-Language-Action Models for Autonomous Driving",
+          "link": "https://arxiv.org/abs/2612.49912v1",
+          "pubDate": "2026-12-31T06:45:39Z",
+          "summary": "Real-world driving data in wildfire smoke are scarce, and testing in these conditions puts drivers at risk. We introduce a closed-loop benchmark in NVIDIA Isaac Sim that pairs clear air with simulated smoke across 18 driving scenarios. These include sharp curves, stalled vehicles, oncoming traffic, and pedestrians. We also generate paired videos with Cosmos-Transfer 2.5. We evaluate seven open driving models and openpilot. Six of the eight systems have a lower Driving Score under smoke, but several failures occur even in clear air. For example, ReCogDrive comes to a near stop without a collis…",
+          "authors": "Parthib Roy, Wesley Maia, Ross Greer",
+          "arxiv_url": "https://arxiv.org/abs/2612.49912v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49912v1",
+          "project_url": "https://github.com/Mi3-Lab/driving-through-weather"
+        },
+        {
+          "title": "RoGE: Benchmarking Robot Adaptation in a Changing World",
+          "link": "https://arxiv.org/abs/2612.49708v1",
+          "pubDate": "2026-12-31T03:48:38Z",
+          "summary": "A longstanding goal of robotics is to develop intelligent systems that operate autonomously in a complex and ever-changing world. As a task unfolds, users may revise their instructions, rendering previously completed work unnecessary, while changes in the physical environment may help or hinder progress. We argue that a hallmark of robotic intelligence is the ability to interpret these changes and determine which actions to preserve, revise, or abandon. Benchmarks increasingly evaluate robots under changing conditions, yet few systematically examine how goals and environmental changes interac…",
+          "authors": "Xuanya Zhu, Feifan Song, Wenqing Wang, Haosen Yang, Da Li, Xiatian Zhu",
+          "arxiv_url": "https://arxiv.org/abs/2612.49708v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49708v1",
+          "project_url": ""
+        },
+        {
+          "title": "A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision",
+          "link": "https://arxiv.org/abs/2612.49644v1",
+          "pubDate": "2026-12-31T02:56:07Z",
+          "summary": "As a software-defined mobile robot changes its mission, the memory budget for its vision-language-action policy changes. The policy should lose little success rate at any budget while its inference time should not change. However, the precision of the action module often follows a fixed rule although the suitable rule depends on the budget and the location of the sensitive layers in each policy. To address this problem, we propose a framework that co-designs bit allocation and on-device runtime for both requirements. The allocation needs no such rule and reserves memory for the layers with th…",
+          "authors": "Seongjin Yun, Seungtae Hong, Jeong-Si Kim",
+          "arxiv_url": "https://arxiv.org/abs/2612.49644v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49644v1",
+          "project_url": ""
+        },
+        {
+          "title": "Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control",
+          "link": "https://arxiv.org/abs/2612.49425v1",
+          "pubDate": "2026-12-30T22:28:50Z",
+          "summary": "Vision-language-action (VLA) models are gaining increasing attention in aerial robotics. In existing approaches, these models can interpret visual observations and natural language instructions to generate reference waypoints, while a separate autopilot handles stabilization and trajectory tracking. In this letter, we investigate the capability of a lightweight Transformer, a fundamental building block of VLA models, to perform low-level quadrotor control as a first step toward a unified navigation and flight control architecture. Through imitation learning, the Transformer learns from a Koop…",
+          "authors": "Zakaria Lemhaouri",
+          "arxiv_url": "https://arxiv.org/abs/2612.49425v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49425v1",
+          "project_url": ""
+        },
+        {
+          "title": "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control",
+          "link": "https://arxiv.org/abs/2612.49308v1",
+          "pubDate": "2026-12-30T20:15:43Z",
+          "summary": "Latent action models (LAMs) infer actions from visual changes between video frames, enabling robot learning from unlabeled video. We introduce OpenLAM, a family of foundation models that learn a shared latent action space across embodiments. We pretrain OpenLAM on approximately 21,968 hours of egocentric human video, robot demonstrations, and simulated interactions without action labels. Given two frames, an encoder infers a continuous latent action that a decoder uses to reconstruct the second frame from the first. To study scaling, we train four models ranging from 1B to 14B parameters on t…",
+          "authors": "Zuojin Tang, Yunchuan Peng, Jingzhou You, Zeyu Guo, Yechi Liu, Renwen Cui, Siyi Lang, Feifan Luo, Haisen He, Tiancai Jiao, Yifan Bai, Xizhou Bu, Bin Liu, De Ma, Zhengqin Lai, Xinpan Meng, Haoyun Liu, Zihao Liu, Songlin Dong, De Cheng, Zhijie Kang, Hanqi Zhang, Chunsen Huang, Gangcheng Zhang, Xinyuan Chang, Zhiheng Ma, Gang Pan",
+          "arxiv_url": "https://arxiv.org/abs/2612.49308v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49308v1",
+          "project_url": "https://github.com/primotion-ai/OpenLAM"
+        },
+        {
+          "title": "PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation",
+          "link": "https://arxiv.org/abs/2612.49205v1",
+          "pubDate": "2026-12-30T19:01:38Z",
+          "summary": "Vision-Language-Action (VLA) models produce semantically and geometrically correct motions, yet the same motion can crush or drop an object depending on grasp force. Recent force-aware VLAs treat force as an input or control target but do not represent what interaction a given context calls for. We present PiVLA, a VLA that learns an intermediate physical interaction representation: a dedicated token fusing vision, language, and contact, supervised by per-group distributions of safe demonstrated interaction and recurring interaction prototypes, and used to directly guide a flow-matching actio…",
+          "authors": "Hongyu Lan, Chengxiao Dong, Alessio Caporali, Lei Zhang, Xingbang Tang, Qian Chen, Lisha Huang, Fabio Tosi, Stefano Mattoccia, Jianwei Zhang, Gianluca Palli, Claudio Melchiorri, Matteo Poggi, Ziren Gong",
+          "arxiv_url": "https://arxiv.org/abs/2612.49205v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49205v1",
+          "project_url": ""
+        },
+        {
+          "title": "When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models",
+          "link": "https://arxiv.org/abs/2612.48454v1",
+          "pubDate": "2026-12-30T13:36:17Z",
+          "summary": "Robot foundation models (RFMs) have made remarkable progress in general-purpose robotic manipulation, yet our empirical analysis shows that such models acquire object-anchored visual shortcuts, driven by the frequent co-occurrence of affordance-rich objects with contact-rich actions in training data. In open-world settings, these objects often appear only as task-irrelevant distractors, capturing attention and degrading manipulation sharply.To address this issue, we introduce COPC (Contact-Object Preference Calibrator), a training-free plug-in for any RFM that redirects robot from contact-obj…",
+          "authors": "Xiyue Xu, Xuanhan Wang, Taotao Lu, Duo Peng, Pengpeng Zeng, Ying Cheng, Peng-Fei Zhang, Yinjie Lei, Jingkuan Song",
+          "arxiv_url": "https://arxiv.org/abs/2612.48454v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.48454v1",
+          "project_url": ""
+        },
+        {
+          "title": "Interject: Measuring the Value of Interrupting a Robot Policy",
+          "link": "https://arxiv.org/abs/2612.48327v1",
+          "pubDate": "2026-12-30T12:10:11Z",
+          "summary": "A language model can correct a vision-language-action (VLA) policy at run time, but an episode that succeeds after a correction does not show that the correction helped. The policy may have recovered on its own, and the supervisor may only know its tasks. We introduce Interject, a protocol that measures what an interruption adds to a frozen VLA. From one simulator state it runs every correction and an uninterrupted continuation under the same deadline, and credits only the margin over a second, fresh continuation. In closed loop it pairs whole episodes from the same start and adds a task look…",
+          "authors": "Ziying Song, Zejian Kang, Lei Yang, Lin Liu, Shaoqing Xu, Mingyu Ma, Helong Huang, Peiliang Wu, Caiyan Jia, Xiangru Huang, Chen Lv",
+          "arxiv_url": "https://arxiv.org/abs/2612.48327v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.48327v1",
+          "project_url": ""
+        },
+        {
+          "title": "CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment",
+          "link": "https://arxiv.org/abs/2612.48262v1",
+          "pubDate": "2026-12-30T11:25:45Z",
+          "summary": "Under limited bandwidth, remotely deployed Vision-Language-Action (VLA) models often require visual compression to meet runtime frequency demands, which inevitably degrades perception and manipulation performance. To address this issue, we propose a Compression-Robust VLA (CR-VLA) for remote deployment, enabling fast adaptation to varying compression levels while preserving task performance. Specifically, we design a two-stage compression adapter, consisting of Compression Prior Extraction (CPE) and Compression-Aware Modulation (CAM). CPE employs a pretrained compression-adaptive extractor to…",
+          "authors": "Chang Wu, Yuqi Zhu, Gang He, Jiahao Shi, Guancheng Quan, Kepeng Xu, Weiran Wang",
+          "arxiv_url": "https://arxiv.org/abs/2612.48262v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.48262v1",
+          "project_url": ""
+        },
+        {
+          "title": "Adversarially Robust Failure Monitoring for Vision--Language--Action Policies",
+          "link": "https://arxiv.org/abs/2612.48217v1",
+          "pubDate": "2026-12-30T11:00:34Z",
+          "summary": "Vision-language-action (VLA) policies map camera images and natural-language instructions to robot actions, enabling a single model to perform a wide range of manipulation tasks. Runtime failure monitors are needed to promptly detect executions that are likely to be unsuccessful without repeatedly interrupting successful ones. Existing monitors, such as SAFE, control the probability of a false alarm via conformal calibration, assuming that successful calibration and test rollouts are exchangeable. However, this guarantee may not hold under inference-time adversarial attacks to the VLA, which…",
+          "authors": "Amirmohammad Farzaneh, Osvaldo Simeone",
+          "arxiv_url": "https://arxiv.org/abs/2612.48217v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.48217v1",
+          "project_url": ""
+        },
+        {
+          "title": "RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks",
+          "link": "https://arxiv.org/abs/2612.47917v1",
+          "pubDate": "2026-12-30T07:28:24Z",
+          "summary": "Deploying general-purpose service robots in everyday environments requires solving diverse, long-horizon tasks reliably with practical amounts of demonstration data. Monolithic end-to-end policies struggle with long-horizon compounding errors, whereas purely symbolic pipelines lack perceptual and execution adaptability. We present RoGeTA(Robot General Task AI), a hierarchical Real-to-Sim-to-Real agentic AI framework that integrates task data acquisition, physics-based scene virtualization, and physically grounded execution. Rather than relying on a single end-to-end policy for every decision,…",
+          "authors": "Dooyeol Koh, Yeong Sang Park, Jieyeon Woo, Yerin Kim, Sungho Jung, Chang-Hyun Kim, Byungtae Ahn, Jae-Won Im, Jeong-Jung Kim",
+          "arxiv_url": "https://arxiv.org/abs/2612.47917v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.47917v1",
+          "project_url": ""
+        },
+        {
+          "title": "BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces",
+          "link": "https://arxiv.org/abs/2612.47872v1",
+          "pubDate": "2026-12-30T06:45:13Z",
+          "summary": "Merging multi-task vision-language-action (VLA) policies adapted from a common base lets a robot acquire new skills without jointly retraining its backbone on earlier demonstrations. Under a fixed rank budget, however, each new update can displace directions that earlier policies rely on. Even when a direction is preserved, the shared backbone's response along it may already differ from the response an earlier action head was trained to use. We propose BasisMerge, a framework that uses the accumulated update as the reference for merging and each source update as the reference for execution. D…",
+          "authors": "Weidong Wang, Yifan Han, Ruojiang Bai, Lu Yin, Hanqing Wang, Weiyu Guo, Qianyi Cai, Keyu Zhu, Weiqing Shen, Wenzhao Lian",
+          "arxiv_url": "https://arxiv.org/abs/2612.47872v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.47872v1",
+          "project_url": ""
+        }
+      ]
     },
     "世界模型 WAM": {
-      "ok": false,
-      "items": []
+      "ok": true,
+      "items": [
+        {
+          "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+          "link": "https://arxiv.org/abs/2612.51197v1",
+          "pubDate": "2026-12-31T18:59:43Z",
+          "summary": "Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, yet existing memories either hold no explicit scene or are accumulated from per-frame predictions of limited fidelity, and the errors that enter them early are rarely corrected. A 3D Gaussian scene, in contrast, provides an explicit, dense 3D prior and is differentiably renderable, so revising it can be learned directly from images. Building on this, we present WorldRW, a video…",
+          "authors": "Jiahua Dong, Shuai Tang, Yu-Xiong Wang",
+          "arxiv_url": "https://arxiv.org/abs/2612.51197v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51197v1",
+          "project_url": "https://worldrw.github.io/"
+        },
+        {
+          "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+          "link": "https://arxiv.org/abs/2612.51192v1",
+          "pubDate": "2026-12-31T18:58:47Z",
+          "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time…",
+          "authors": "Junyu Zhang, Mingtong Zhang, Runpei Dong, Xialin He, Edison Zhu, Yuchen Zhou, Saurabh Gupta, C. Karen Liu, Dhruv Shah, Huan Zhang, Jiayuan Mao",
+          "arxiv_url": "https://arxiv.org/abs/2612.51192v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51192v1",
+          "project_url": ""
+        },
+        {
+          "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+          "link": "https://arxiv.org/abs/2612.51122v1",
+          "pubDate": "2026-12-31T18:42:34Z",
+          "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across four benchmarks. The LeWM baseline, trained on labeled episodes alone, reaches 64 to 66%, even with…",
+          "authors": "Ciem Cornelissen, Sam Leroux, Pieter Simoens",
+          "arxiv_url": "https://arxiv.org/abs/2612.51122v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51122v1",
+          "project_url": ""
+        },
+        {
+          "title": "Modeling Longitudinal Patient States with an EHR World Model",
+          "link": "https://arxiv.org/abs/2612.51114v1",
+          "pubDate": "2026-12-31T18:39:54Z",
+          "summary": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations from longitudinal clinical event sequences. EHR-State combines a semantics-aware event tokenizer with a causal Transformer to integrate longitudinal…",
+          "authors": "Zikun Wan, Pengcheng Qiu, Jiaen You, Hanyong Sun, Yanfeng Wang, Ya Zhang, Weidi Xie, Taihua Yang, Chaoyi Wu",
+          "arxiv_url": "https://arxiv.org/abs/2612.51114v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51114v1",
+          "project_url": ""
+        },
+        {
+          "title": "Where Do World Action Models Read Language? Instructions Reach the Action Through Video Tokens",
+          "link": "https://arxiv.org/abs/2612.51037v1",
+          "pubDate": "2026-12-31T18:07:45Z",
+          "summary": "World action models generate robot actions together with future video, conditioning both on a language instruction. We ask where released models use the instruction. For the Cosmos 3 policy post-trained on DROID (Nano), we combine attention measurements on 26,747 inference calls with controlled interventions on the 120 tasks of RoboLab. Removing the instruction, or replacing it with a task-neutral sentence, drops success below 2%. Padding the default instruction to the length of a more specific one leaves success unchanged while the specific instruction raises it. In Nano, attention mass aver…",
+          "authors": "Jun Liu, Yixun Hu, Weihao Zeng, Zhenjiang Fan, Dajie Sun, Zhenglun Kong, Peiyan Dong, Wenbin Zhang, Geng Yuan, Hao Tang, Xue Lin, Yanzhi Wang, Dong Huang",
+          "arxiv_url": "https://arxiv.org/abs/2612.51037v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51037v1",
+          "project_url": ""
+        },
+        {
+          "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+          "link": "https://arxiv.org/abs/2612.51004v1",
+          "pubDate": "2026-12-31T17:53:49Z",
+          "summary": "Language agents use world models to anticipate the consequences of actions, plan, and learn policies. It remains unclear how reliably predictive fidelity guides model selection. We classify 126 studies by world model construction, utilization, and application domain. We examine prediction metrics and conduct an exploratory synthesis of 1,431 pairwise comparisons from 41 studies. After excluding pairs in which exactly one variant is the study's proposed method, we find that predictive fidelity and downstream performance favor the same variant in 75% of untied comparisons on average across 26 s…",
+          "authors": "Tusher Bhomik, Soumik Bhattacharjee",
+          "arxiv_url": "https://arxiv.org/abs/2612.51004v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51004v1",
+          "project_url": ""
+        },
+        {
+          "title": "Reversed Action Effects in Driving World Models",
+          "link": "https://arxiv.org/abs/2612.50937v1",
+          "pubDate": "2026-12-31T17:18:31Z",
+          "summary": "World models for driving are typically trained on logs of expert drivers, and are then used to estimate the outcome of other actions. We show that such a model can learn the effect of an action with the wrong sign, which we refer to as a reversed action effect. A driver brakes when closing in on the car ahead, but a single frame only partly shows this closing speed. The model therefore attributes the effect of the speed to the action, and predicts that braking harder reduces the gap to the car ahead. In a highway simulator, the learned effect after one step is -14 times the true effect. It is…",
+          "authors": "Jewel Benny",
+          "arxiv_url": "https://arxiv.org/abs/2612.50937v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50937v1",
+          "project_url": "https://github.com/jewelben/reversed-action-effects"
+        },
+        {
+          "title": "PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies",
+          "link": "https://arxiv.org/abs/2612.50734v1",
+          "pubDate": "2026-12-31T15:44:15Z",
+          "summary": "World-action models (WAMs) leverage scenario prediction to provide flow-matching action experts with rich spatiotemporal priors for end-to-end autonomous driving. However, existing WAMs entangle scene conditioning and policy exploration with action-level noise and stochastic transitions, yielding redundant, noise-sensitive world features and limited, inefficient exploration for one-step planners. We train PolarFlow, a one-step planner, with world-guided RL that combines attraction and repulsion in control space. It aggregates multi-view dynamics into compact scene registers and injects these…",
+          "authors": "Yuhao Wei, Ze Xu, Delin Ouyang, Chen Yang, Rende Cheng, Yingchen Wang, Jie Li, Gang He, Zhanhua Zhang, Guofa Li",
+          "arxiv_url": "https://arxiv.org/abs/2612.50734v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50734v1",
+          "project_url": "https://github.com/wyh-autonomy/PolarFlow"
+        },
+        {
+          "title": "L$^2$WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation",
+          "link": "https://arxiv.org/abs/2612.50474v1",
+          "pubDate": "2026-12-31T13:30:45Z",
+          "summary": "Action-chunking visuomotor policies achieve high manipulation accuracy by predicting multi-step trajectories; however, executing full chunks open-loop delays visual feedback when contacts slip, objects shift, or external disturbances occur. Frequent closed-loop replanning restores responsiveness, yet existing VLA and world action models (WAMs) rely on heavy multi-billion or video-diffusion backbones, omit future prediction at test time, or denoise every chunk from scratch. We present L$^2$WAM (Looped Latent World Action Models), a compact 0.2B architecture (53-54M policy parameters; 0.46 GB p…",
+          "authors": "Jeong-Jung Kim, Dooyeol Koh, Changki Sung, Chang-Hyun Kim",
+          "arxiv_url": "https://arxiv.org/abs/2612.50474v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50474v1",
+          "project_url": ""
+        },
+        {
+          "title": "JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models",
+          "link": "https://arxiv.org/abs/2612.50227v1",
+          "pubDate": "2026-12-31T10:50:04Z",
+          "summary": "Continuous user equipment (UE) tracking is required by many location-based services in 5G and 6G networks, but transmitting the positioning reference signal (PRS) in every slot occupies a large amount of time-frequency resources. This raises the question of how to allocate the PRS across base stations (BSs) and slots to track the UE with fewer resources. We study this problem where a central controller decides in each slot how many subcarriers each BS uses for the PRS, with the goal of minimizing a weighted sum of the PRS cost and the tracking error. We formulate it as a partially observable…",
+          "authors": "Guangjin Pan, Zhiqiang Yuan, Minjie Tang, Lu Bai, Jeongwan Kang, Henk Wymeersch",
+          "arxiv_url": "https://arxiv.org/abs/2612.50227v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50227v1",
+          "project_url": ""
+        },
+        {
+          "title": "KineBridge-WAM: Bridging 3D Scene Geometry with Robot Actions via Kinematic 3D Velocity for Occlusion-Robust World Action Models",
+          "link": "https://arxiv.org/abs/2612.49933v1",
+          "pubDate": "2026-12-31T07:03:15Z",
+          "summary": "For manipulation, World Action Models (WAMs) reuse video diffusion priors to predict scene evolution together with executable robot actions. Recent geometry-aware WAMs incorporate 3D cues to enrich scene representations, yet inferring appropriate robot actions from incomplete scene geometry remains challenging under occlusion. Forward kinematics grounds actions in a shared 3D space with depth observations, offering a physically grounded basis for bridging scene geometry with robot actions. Building on this insight, we introduce KineBridge-WAM, a WAM trained in two stages that connects the vis…",
+          "authors": "Chupeng Liu, Jialin Liu, Zijun Qiu, Yinchen Tian, Yantong Hao, Runkai Zhao, Weijian Xie, Donghui Shen, Zhichao Ye, Nan Wang, Weidong Cai, Guofeng Zhang, Haomin Liu",
+          "arxiv_url": "https://arxiv.org/abs/2612.49933v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49933v1",
+          "project_url": "https://github.com/ViTracing/research-kinebridge-wam"
+        },
+        {
+          "title": "One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models",
+          "link": "https://arxiv.org/abs/2612.49893v1",
+          "pubDate": "2026-12-31T06:31:04Z",
+          "summary": "We introduce a diagnostic benchmark and controlled multi-objective training framework to characterize the role of complementary learning objectives in nuisance-robust world models. First, diagnostic evaluation reveals systematic confounding: a large pretrained video world model (V-JEPA 2) ranks lighting changes above moved objects after camera rotation (AUC 0.40), while seven prediction-based objectives trained with one architecture reach at most 0.55 AUC on revisits. Second, an identifiability proposition with explicit rank and nuisance-coverage assumptions, tested by a pre-registered simula…",
+          "authors": "Shubh Garg, Divyansh Pandey, Kapil Wanaskar, Aman Chadha, Vinija Jain, Gaytri Jena, Amit Sheth",
+          "arxiv_url": "https://arxiv.org/abs/2612.49893v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49893v1",
+          "project_url": ""
+        },
+        {
+          "title": "RoGE: Benchmarking Robot Adaptation in a Changing World",
+          "link": "https://arxiv.org/abs/2612.49708v1",
+          "pubDate": "2026-12-31T03:48:38Z",
+          "summary": "A longstanding goal of robotics is to develop intelligent systems that operate autonomously in a complex and ever-changing world. As a task unfolds, users may revise their instructions, rendering previously completed work unnecessary, while changes in the physical environment may help or hinder progress. We argue that a hallmark of robotic intelligence is the ability to interpret these changes and determine which actions to preserve, revise, or abandon. Benchmarks increasingly evaluate robots under changing conditions, yet few systematically examine how goals and environmental changes interac…",
+          "authors": "Xuanya Zhu, Feifan Song, Wenqing Wang, Haosen Yang, Da Li, Xiatian Zhu",
+          "arxiv_url": "https://arxiv.org/abs/2612.49708v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49708v1",
+          "project_url": ""
+        },
+        {
+          "title": "FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning",
+          "link": "https://arxiv.org/abs/2612.49636v1",
+          "pubDate": "2026-12-31T02:50:29Z",
+          "summary": "Evaluation of visual world-model planners increasingly considers physical action selection alongside prediction accuracy, but predictions affect multiple score terms, obscuring what drives selection. We propose FR-Score, a fixed-recipient score-intervention framework isolating the scalar interaction between menu-shared and candidate-relative prediction errors with candidate actions and the remaining score fixed. Its Decompose-Intervene-Diagnose design separates these errors, applies deletion, reassignment, background substitution, transport, and residual-direction interventions, and measures…",
+          "authors": "Yiqian Liang",
+          "arxiv_url": "https://arxiv.org/abs/2612.49636v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49636v1",
+          "project_url": ""
+        },
+        {
+          "title": "Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning",
+          "link": "https://arxiv.org/abs/2612.49355v1",
+          "pubDate": "2026-12-30T21:07:04Z",
+          "summary": "In this work, we develop and study a novel instantiation of active inference in the context of neuromorphic computing; concretely, we propose the framework for what we call spiking active inference (Sp-AIF). Our computational formulation provides an important starting point for how to design an effective, more neurobiologically-plausible cognitive control system purely in the context of pulse-based transmission. Utilizing modern practical modeling tools from spiking neural networks and self-supervised learning, we demonstrate, using surrogate gradient-descent, how an active inference neuronal…",
+          "authors": "Viet Dung Nguyen, Alexander Ororbia",
+          "arxiv_url": "https://arxiv.org/abs/2612.49355v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49355v1",
+          "project_url": ""
+        },
+        {
+          "title": "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control",
+          "link": "https://arxiv.org/abs/2612.49308v1",
+          "pubDate": "2026-12-30T20:15:43Z",
+          "summary": "Latent action models (LAMs) infer actions from visual changes between video frames, enabling robot learning from unlabeled video. We introduce OpenLAM, a family of foundation models that learn a shared latent action space across embodiments. We pretrain OpenLAM on approximately 21,968 hours of egocentric human video, robot demonstrations, and simulated interactions without action labels. Given two frames, an encoder infers a continuous latent action that a decoder uses to reconstruct the second frame from the first. To study scaling, we train four models ranging from 1B to 14B parameters on t…",
+          "authors": "Zuojin Tang, Yunchuan Peng, Jingzhou You, Zeyu Guo, Yechi Liu, Renwen Cui, Siyi Lang, Feifan Luo, Haisen He, Tiancai Jiao, Yifan Bai, Xizhou Bu, Bin Liu, De Ma, Zhengqin Lai, Xinpan Meng, Haoyun Liu, Zihao Liu, Songlin Dong, De Cheng, Zhijie Kang, Hanqi Zhang, Chunsen Huang, Gangcheng Zhang, Xinyuan Chang, Zhiheng Ma, Gang Pan",
+          "arxiv_url": "https://arxiv.org/abs/2612.49308v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49308v1",
+          "project_url": "https://github.com/primotion-ai/OpenLAM"
+        },
+        {
+          "title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+          "link": "https://arxiv.org/abs/2612.49238v1",
+          "pubDate": "2026-12-30T19:20:01Z",
+          "summary": "Can compact latent prediction, learned motor reflexes and episodic planning be decoupled without sacrificing zero-shot transfer? We study this question with OS-JEPA, a modular agent trained in MiniGrid exclusively in empty rooms, with no demonstrations, no hand-coded navigation rules and no test-time weight updates, and find that its reference controller never needs the predictor at control time. A reward-free world model pairs a patch encoder with a gated local predictor (60,680 weights on RGB images). A simplified anticipatory classifier system (ACS2-ego) learns 27 to 35 readable egocentric…",
+          "authors": "Olivier Sagit",
+          "arxiv_url": "https://arxiv.org/abs/2612.49238v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49238v1",
+          "project_url": ""
+        },
+        {
+          "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
+          "link": "https://arxiv.org/abs/2612.49114v1",
+          "pubDate": "2026-12-30T18:50:47Z",
+          "summary": "A single policy that tracks more than 100,000 humanoid motions can now be trained within minutes on a single GPU. Most existing methods do so by backpropagating through a learned world model or a differentiable simulator. In this report, we show that model-free off-policy reinforcement learning can do the same without a world model or simulator gradients. We present QMimic, which scales up HE-FastSAC, a recent off-policy method, and uses a simplified motion sampler. On the 129,514 motions of BONES-SEED, QMimic learns to track every motion with a simulated Unitree G1 in 10 minutes on one RTX 5…",
+          "authors": "Thomas Bi, Carmelo Sferrazza, Raffaello D'Andrea",
+          "arxiv_url": "https://arxiv.org/abs/2612.49114v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49114v1",
+          "project_url": ""
+        },
+        {
+          "title": "Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation",
+          "link": "https://arxiv.org/abs/2612.48815v1",
+          "pubDate": "2026-12-30T16:39:24Z",
+          "summary": "Action-conditioned video world models, i.e., world simulators, predict future videos of a robot executing given actions, offering a photorealistic environment for robotic manipulation. However, three limitations remain in existing methods: (1) generated robot motion gradually drifts from the given actions over long horizons; (2) each new embodiment requires a separately fine-tuned model; and (3) the proprioceptive state needed for policy training and evaluation is missing or inaccurate. In contrast, a physics simulator explicitly computes robot kinematics and states for any specified embodime…",
+          "authors": "Chen Gao, Ke Jin, Yuhang Zheng, Xiangrun Meng, Tianye Zhou, Zekai Huang, Jiayi Luo, Jingxiang Guo, Weize Li, Yujie Zang, Wei Huang, Xiaobin Hu, Yue Liao, Shuicheng Yan",
+          "arxiv_url": "https://arxiv.org/abs/2612.48815v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.48815v1",
+          "project_url": ""
+        },
+        {
+          "title": "Towards Consistent Joint Visual-Trajectory Prediction for Surgical World Modeling",
+          "link": "https://arxiv.org/abs/2612.48805v1",
+          "pubDate": "2026-12-30T16:36:20Z",
+          "summary": "Effective surgical motion planning requires jointly anticipating future visual states and instrument trajectories, together with an explicit causal relationship between the predicted motion plan and the generated visual future. Existing surgical world models typically treat video generation and trajectory prediction as separate objectives or provide limited evidence that predicted trajectories meaningfully affect visual dynamics. To solve this problem, we propose a joint visual-trajectory prediction framework that establishes an explicit trajectory-to-visual pathway through spatially grounded…",
+          "authors": "Weiliang Huang, Huanrong Liu, Chengqin Wu, Bob Zhang, Yun Gu, Qi Dou, Guy Rosman, Qingbiao Li",
+          "arxiv_url": "https://arxiv.org/abs/2612.48805v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.48805v1",
+          "project_url": ""
+        },
+        {
+          "title": "Toward Faithful Surgical World Models: Co-Evolving State and Video via Bidirectional Coupling",
+          "link": "https://arxiv.org/abs/2612.48626v1",
+          "pubDate": "2026-12-30T15:19:00Z",
+          "summary": "Surgical world models learn environmental dynamics to predict the consequences of surgeons' actions. Accurate surgical simulation requires precise prediction of instrument motion and tissue deformation, whereas the same scene state may admit diverse visual appearances. To reconcile these distinct modeling requirements, we propose SurgDuo, a surgical world model that decouples scene dynamics from visual appearance through deterministic state regression and conditional video sampling. A hybrid state representation combines explicit instrument masks and scene depth with latent JEPA features to c…",
+          "authors": "Junhao Wu, Huahui Yi, Rui Wu, Guo Li, Haodong Cui, Runzhe Zhan, Hao Wu, Kun Wang, Qiankun Li, Linsey Pang, Ravid Shwartz-Ziv, Yang Liu, Yu Cheng",
+          "arxiv_url": "https://arxiv.org/abs/2612.48626v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.48626v1",
+          "project_url": ""
+        },
+        {
+          "title": "Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes",
+          "link": "https://arxiv.org/abs/2612.48625v1",
+          "pubDate": "2026-12-30T15:18:46Z",
+          "summary": "How fast can GPU simulators generate training data for robot policies and physical world models? We measure seconds of validated trajectories committed to disk per GPU-hour. Across rigid, soft-body, and cloth workloads on eight NVIDIA A800 GPUs, we find that tuned cloth simulation outpaces storage and that cloning parallel environments masks this bottleneck. Randomizing initial poses reduces lossless compression ratios from 7.07x to 1.13x on cloth and from 14.75x to 1.07x on a small Incremental Potential Contact (IPC) scene. Switching solvers costs 15-30 s per scene rebuild, making frequent w…",
+          "authors": "Sida He",
+          "arxiv_url": "https://arxiv.org/abs/2612.48625v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.48625v1",
+          "project_url": ""
+        },
+        {
+          "title": "Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed",
+          "link": "https://arxiv.org/abs/2612.48619v1",
+          "pubDate": "2026-12-30T15:15:32Z",
+          "summary": "World models are often read through their surprise: an observation they failed to predict is taken as news about the world. A robot returning to a room needs exactly this news, but a moved object and a change of daylight, dust or exposure surprise a world model alike. Prediction error says that something is different, not that the world changed. We show that, even in a linear-Gaussian model, training to predict cannot guarantee telling the two apart. In our tests, a large video world model (V-JEPA 2) finds a lighting change more surprising than a moved object once the camera has turned. What…",
+          "authors": "Shubh Garg, Divyansh Pandey, Kapil Wanaskar, Aman Chadha, Vinija Jain, Gaytri Jena, Amit Sheth",
+          "arxiv_url": "https://arxiv.org/abs/2612.48619v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.48619v1",
+          "project_url": ""
+        },
+        {
+          "title": "S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models",
+          "link": "https://arxiv.org/abs/2612.48468v1",
+          "pubDate": "2026-12-30T13:50:59Z",
+          "summary": "Joint-embedding predictive architectures (JEPAs) enable effective model-predictive control in latent space without decoders, rewards, or pixel reconstruction. However, standard single-vector embeddings compress visual scenes into monolithic representations, exposing no internal spatial structure or object-level correspondence. Existing structured alternatives address this limitation by relying on pixel decoders, explicit temporal trackers, or heavy pretrained foundation models. In this work, we demonstrate that persistent slot identity can emerge purely from an ordered slot architecture coupl…",
+          "authors": "Zeqiang Zhang, Zhao Yang, Julian Zeitler, Fabian Wurzberger, Maximilian Otte, Xinrui Zu, Jacob Eeuwe Kooi, Lincen Yang, Shujian Yu, Daniel Alexander Braun",
+          "arxiv_url": "https://arxiv.org/abs/2612.48468v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.48468v1",
+          "project_url": ""
+        },
+        {
+          "title": "Successor Targets for Representation Alignment in Decoder-Free World Models",
+          "link": "https://arxiv.org/abs/2612.48464v1",
+          "pubDate": "2026-12-30T13:44:26Z",
+          "summary": "A representation-learning target commits a world model to a temporal horizon, yet current objectives rarely require latent states to capture structure that stays stable over long timescales: reconstruction and embedding-alignment objectives ground the target in the current frame, and predictive variants look one step ahead or at the individual steps of a short fixed window. However, many embodied tasks are governed by slowly drifting hidden factors, visible only through noisy instantaneous cues. We treat this horizon as an explicit choice for decoder-free world models. Replacing instantaneous…",
+          "authors": "Zeqiang Zhang, Zhao Yang, Fabian Wurzberger, Vincent François-Lavet, Arne Peter Raulf, Daniel Alexander Braun",
+          "arxiv_url": "https://arxiv.org/abs/2612.48464v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.48464v1",
+          "project_url": ""
+        }
+      ]
     },
     "VLM 多模态视觉": {
-      "ok": false,
-      "items": []
+      "ok": true,
+      "items": [
+        {
+          "title": "SLIDE: Semantic Layout Information Decodability and Evolution in Vision-Language Models for Document Understanding",
+          "link": "https://arxiv.org/abs/2612.51009v1",
+          "pubDate": "2026-12-31T17:56:47Z",
+          "summary": "Despite the growing capabilities of Vision-Language Models (VLMs) in document understanding, how they internally represent document layout remains poorly understood. We investigate the layer-wise decodability of geometric and logical layout information across all core modules of three VLMs using dense, question-independent linear probing at the individual patch level on DocLayNet and PubLayNet. Our results reveal distinct representational dynamics: geometric components become decodable from early vision encoder layers, whereas most logical components reach peak decodability in intermediate la…",
+          "authors": "Rayane Bencharef, Mohamed Cheriet",
+          "arxiv_url": "https://arxiv.org/abs/2612.51009v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51009v1",
+          "project_url": ""
+        },
+        {
+          "title": "Splice: Vision-Language Models Share Perception, Not Reasoning",
+          "link": "https://arxiv.org/abs/2612.50862v1",
+          "pubDate": "2026-12-31T16:44:38Z",
+          "summary": "Independently trained vision-language models (VLMs) come to represent the world alike, but similarity does not say whether one model can continue a computation that another has begun. We test this on video question answering with closed-form linear maps alone: a source VLM watches the video, and a frozen target from another family answers without seeing a pixel. A target accepts the source's hidden state anywhere in the first third of its depth, but the third that follows, where it relates the frames to one another, it has to compute for itself. Splice therefore stops the source after a third…",
+          "authors": "Qiang Zhou, Heng Zhang, Jingtong Hu",
+          "arxiv_url": "https://arxiv.org/abs/2612.50862v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50862v1",
+          "project_url": ""
+        },
+        {
+          "title": "SnakeVLA: A Vision-Language-Action Model for Snake Robots",
+          "link": "https://arxiv.org/abs/2612.50583v1",
+          "pubDate": "2026-12-31T14:28:45Z",
+          "summary": "Vision-Language-Action (VLA) models for wheeled, legged and aerial robots generally assume a base that carries the camera and follows a velocity command. Snake robots, which can enter narrow spaces in collapsed buildings, have no such base, and their joints swing the camera during locomotion. In this paper, we present SnakeVLA, the first VLA model for snake robots. A vision-language model trained from the low viewpoint of the snake robot finds the target of a natural language instruction in the image of the head camera. The target is expressed with respect to the axis of the whole body, which…",
+          "authors": "Yongdong Wang, Yuya Shimizu, Yusheng Wang, Jiaxu Wu, Tetsushi Kamegawa, Yuichiro Toda, Wei Wu, Shengbo Eben Li, Hajime Asama, Atsushi Yamashita, Takayuki Matsuno",
+          "arxiv_url": "https://arxiv.org/abs/2612.50583v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50583v1",
+          "project_url": ""
+        },
+        {
+          "title": "What Aggregate Accuracy Hides in Multimodal Agent Memory",
+          "link": "https://arxiv.org/abs/2612.50504v1",
+          "pubDate": "2026-12-31T13:48:58Z",
+          "summary": "A single end-to-end accuracy mean has become the de facto gold standard for multimodal agent memory. Yet one summary score conflates mismatched setups, cancels opposing answer changes under aligned conditions, and hides errors across storage, retrieval, and reasoning. Direct inspection of stored textual claims neither generalizes across graphs, layered summaries, and visual pointers nor captures how retrieved images and text interact under bounded budgets. We introduce MM-MemAudit, an intervention-based framework that locates failures by testing how answers change under matched cutoffs and bu…",
+          "authors": "Congwen Liang, Quan Zhou, Yaoyu Jiang, Zijun Long",
+          "arxiv_url": "https://arxiv.org/abs/2612.50504v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50504v1",
+          "project_url": ""
+        },
+        {
+          "title": "Benchmarking vision-language models for coding iRAP road attributes from street imagery",
+          "link": "https://arxiv.org/abs/2612.50339v1",
+          "pubDate": "2026-12-31T12:09:56Z",
+          "summary": "Proactive road safety assessments under the International Road Assessment Programme (iRAP) code infrastructure on every 100-m segment, but manual coding from street imagery is slow, costly and hard to scale. Severe class imbalance also lets automated coders score well on average while missing rare, hazardous configurations. We test whether locally fine-tuned open vision-language models (VLMs) automate prescribed iRAP coding more accurately and transfer better across regions than supervised vision models, and propose an imbalance-aware evaluation protocol centred on a baseline-adjusted skill s…",
+          "authors": "Zhi Hern Tom, Seyed Sina Mohri, Neema Nassir, Shanika Karunaseker",
+          "arxiv_url": "https://arxiv.org/abs/2612.50339v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50339v1",
+          "project_url": ""
+        },
+        {
+          "title": "SecondLook: Post-Hoc Self-Verification of Radiology Reports Generated by Vision-Language Models",
+          "link": "https://arxiv.org/abs/2612.50182v1",
+          "pubDate": "2026-12-31T10:17:21Z",
+          "summary": "Large vision-language models (LVLMs) often report findings unsupported by the reference report. Decoding methods counter this by contrasting the real and a perturbed image during generation, but we find this contrast is at chance at the word naming the finding (AUROC 0.53) and stronger at preceding qualifiers such as \"mild\" (0.66). Therefore, we propose SecondLook, which verifies each affirmed finding after generation using three signals from the same model: its track record on that finding type, a fresh-context yes/no re-check, and its writing uncertainty, combined on about 1,000 labelled re…",
+          "authors": "Shrinidhi Sridhar, Adinath Madhavrao Dukre, Imran Razzak",
+          "arxiv_url": "https://arxiv.org/abs/2612.50182v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50182v1",
+          "project_url": ""
+        },
+        {
+          "title": "Agentic Data Quality Control for Geospatial In-Situ Time Series",
+          "link": "https://arxiv.org/abs/2612.50152v1",
+          "pubDate": "2026-12-31T09:53:02Z",
+          "summary": "Global in-situ sensor networks provide essential observations for environmental modeling and forecasting, yet station records suffer from diverse quality defects requiring careful preprocessing. Here we introduce an unsupervised two-stage detect-and-classify pipeline for automated quality control in geospatial in-situ time series. First, modular and interpretable programmatic detectors flag candidate anomalies. Second, an ensemble of vision-language model agents inspects diagnostic plots and classifies candidates into sensor corruptions, physical extremes, or benign fluctuations in a zero-sho…",
+          "authors": "Patrick Ebel, Oleg Zlydenko, Amitay Sicherman, Justin Ginnetti, Frederik Kratzert, Grey Nearing, Gila Loike, Deborah Cohen, Shmulik Fronman, Reuven Sayag, Avinatan Hassidim, Yossi Matias, Martin Gauch",
+          "arxiv_url": "https://arxiv.org/abs/2612.50152v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50152v1",
+          "project_url": ""
+        },
+        {
+          "title": "What Breaks When Capabilities Compose? Conditioned Counting in Vision-Language Models",
+          "link": "https://arxiv.org/abs/2612.50117v1",
+          "pubDate": "2026-12-31T09:24:52Z",
+          "summary": "Vision-language models (VLMs) excel at individual visual reasoning tasks, yet their reliability under capability composition remains unclear. We investigate conditioned counting, which combines object enumeration with attribute or spatial-relation recognition. We introduce an independence-based interference measure and controlled evaluations of constituent and combined capabilities. Despite perfect unconditioned counting and near-perfect predicate recognition, two of the qualifying VLMs exhibit deficits of up to 48.7 percentage points relative to the independence reference. Spatial relations…",
+          "authors": "Shubham Joshi, Millie Pant, Kusum Deep",
+          "arxiv_url": "https://arxiv.org/abs/2612.50117v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50117v1",
+          "project_url": ""
+        },
+        {
+          "title": "DirectDraw: Evaluating Proposal-Free 3D Car Annotation with Vision-Language Models for Detector Training",
+          "link": "https://arxiv.org/abs/2612.50067v1",
+          "pubDate": "2026-12-31T08:45:44Z",
+          "summary": "Which improvements in automatic 3D car annotations carry over to detector training? DirectDraw asks a general-purpose vision-language model for oriented footprints in single-frame sensor views, without object proposals. It initializes vertical geometry from training-set statistics and refines it using object-centered views. In exploratory KITTI experiments at 0.7 IoU, replacing calibrated LiDAR heights with side-view estimates raised label 3D AP from 50.51 to 61.58 and the 3D AP of a SECOND detector trained on such labels from 57.23 to 65.75. Zoomed redrawing improved label bird's-eye-view (B…",
+          "authors": "Yumin Han, Dong-Hee Paek",
+          "arxiv_url": "https://arxiv.org/abs/2612.50067v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50067v1",
+          "project_url": ""
+        },
+        {
+          "title": "ReportCLIP: Learning 3D Brain MRI Representations from Full and Partial Radiology Reports",
+          "link": "https://arxiv.org/abs/2612.50052v1",
+          "pubDate": "2026-12-31T08:30:48Z",
+          "summary": "Vision-language models for 3D brain MRI typically align each study with one fixed report text and give no direct supervision for individual findings. Yet a radiology report lists distinct findings across sequences, so reordered reports and single finding sentences remain valid descriptions of the exam. We propose ReportCLIP, which trains one whole-study MRI embedding directly on full and partial views of its report. Report View Sampling draws a new full-report view at every step by reordering sentences and optionally appending Impression. Because recurring normal-anatomy sentences identify no…",
+          "authors": "Junhyeok Lee, Kyu Sung Choi",
+          "arxiv_url": "https://arxiv.org/abs/2612.50052v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50052v1",
+          "project_url": ""
+        },
+        {
+          "title": "RadCoG: Diagnosing Chest X-Ray Report Generators with a Finding Co-Occurrence Graph",
+          "link": "https://arxiv.org/abs/2612.50016v1",
+          "pubDate": "2026-12-31T07:53:04Z",
+          "summary": "Automatic metrics for chest X-ray report generation return one overall score, hiding whether a generator misses co-occurring findings or adds rare findings by association. We introduce RadCoG, a corpus-level diagnostic metric that maps reports onto a training-label co-occurrence graph with a deterministic attribute-aware extractor. It returns RadCoG-Rec for attribute-aware recovery of linked pairs and RadCoG-Assoc for avoidance of false rare findings beside common companions. Rare-finding deletion lowers RadCoG-Rec to 0.333, companion rare additions lower RadCoG-Assoc to 0.069 versus 1.000 un…",
+          "authors": "Junhyeok Lee, Han Jang, Songsoo Kim, Minseo Choi, Kyu Sung Choi",
+          "arxiv_url": "https://arxiv.org/abs/2612.50016v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50016v1",
+          "project_url": ""
+        },
+        {
+          "title": "Discovering Sequential Color Encodings for Machine Map Reading through Vision-Language Model Feedback",
+          "link": "https://arxiv.org/abs/2612.49971v1",
+          "pubDate": "2026-12-31T07:25:47Z",
+          "summary": "Cartographic color design has traditionally been guided by human visual perception, but as machines increasingly become map readers, whether they can guide color design for themselves remains unclear. Moving beyond evaluating predefined encodings, we develop a closed-loop framework using vision-language model (VLM) reading feedback to optimize sequential choropleth palettes. We employ Bayesian optimization guided by four VLMs to refine four-class lightness configurations across three hues with fixed chroma. Final Top-25 palettes outperform initial Top-25 palettes by 7.74-8.01 percentage point…",
+          "authors": "Chengyun Zhou, Yonghe Sun, Hua Liao, Wenjia Xu, Kaichun Zhou, Mengjie Zhou, Weihua Dong, Zhiwei Wei",
+          "arxiv_url": "https://arxiv.org/abs/2612.49971v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49971v1",
+          "project_url": ""
+        },
+        {
+          "title": "MM-ImpBench: Measuring Multimodal Implicitness for Graded Evaluation of Vision--Language Models",
+          "link": "https://arxiv.org/abs/2612.49855v1",
+          "pubDate": "2026-12-31T05:58:15Z",
+          "summary": "Vision--language models (VLMs) perform well across diverse multimodal tasks, while their ability to recognize implied meaning remains questionable, which is important for safety-critical tasks such as detecting coded hate and toxic language. Existing benchmarks largely characterize implicitness through phenomenon-specific categories or binary labels, providing little indication of how indirectly an image--text pair communicates its meaning or how model performance changes as such messages become more indirect. To capture this missing dimension, we argue that multimodal implicitness should be…",
+          "authors": "Runze Sun, Bofei Han, Zexuan Xiong, Yu Zheng, Lei Chen, Zhenyu Cui, Jie Zhou, Jiwen Lu",
+          "arxiv_url": "https://arxiv.org/abs/2612.49855v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49855v1",
+          "project_url": ""
+        },
+        {
+          "title": "Towards Unbiased Test-Time Adaptation for Vision-Language Models",
+          "link": "https://arxiv.org/abs/2612.49853v1",
+          "pubDate": "2026-12-31T05:57:27Z",
+          "summary": "Statistics-based test-time adaptation (TTA) provides an efficient way to adapt vision-language models (VLMs) by summarizing test streams into fixed-size class statistics without backpropagation or instance storage. However, there are two limitations in this paradigm. First, persistent class-wise prediction preferences can repeatedly misallocate incoming features, leading to prediction-biased accumulation in the class states. Second, additive feature aggregation can retain class-shared components, leading to classifier homogenization even under correct class allocation. To address these issues…",
+          "authors": "Jiuzheng Yang, Shuaifeng Li, Jie Gui, Xin Gong",
+          "arxiv_url": "https://arxiv.org/abs/2612.49853v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49853v1",
+          "project_url": ""
+        },
+        {
+          "title": "Video PageIndex: Deciding Where to Look in Video Understandin",
+          "link": "https://arxiv.org/abs/2612.49580v1",
+          "pubDate": "2026-12-31T02:03:29Z",
+          "summary": "Standard vision-language models (VLMs) typically process videos using a fixed budget of frames, routinely missing transient visual evidence and leaving frames samples minutes apart for hour-long inputs. While embedding-based clip retrieval offers a partial workaround for video-question grounding, it ignores narrative structure, prioritizes superficial visual similarity over question semantics, and lacks interpretability. To address these limitations, we introduce Video PageIndex, a training-free framework that pre-indexes videos offline into a structured outline of chapters and short segments…",
+          "authors": "Haixing Dai, Jun Xiao, Xiangjun Fan, Jianpeng Cheng",
+          "arxiv_url": "https://arxiv.org/abs/2612.49580v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49580v1",
+          "project_url": ""
+        },
+        {
+          "title": "When to Resize, When to Prune? Training-Free Visual Token Compression via Rate-Distortion Routing and On-Manifold Selection",
+          "link": "https://arxiv.org/abs/2612.49553v1",
+          "pubDate": "2026-12-31T01:42:49Z",
+          "summary": "Dynamic-resolution vision-language models (VLMs) preserve fine detail through thousands of 2D rotary visual tokens, incurring quadratic vision-encoding and prefill costs. Yet recent audits expose a resizing paradox: at matched token budgets, simple pixel resizing often outperforms training-free pruners and mergers on dense scenes, while failing on tight-budget charts and ultra-high-resolution visual search. We trace this paradox to two coupled failures: allocation blindness, where static pruning punches out-of-distribution holes in dense images while resizing blurs tiny targets, and off-manif…",
+          "authors": "Rui Peng",
+          "arxiv_url": "https://arxiv.org/abs/2612.49553v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49553v1",
+          "project_url": ""
+        },
+        {
+          "title": "Manina-4B-HD-2.0: Pure Native GUI Grounding with Coordinate GRPO and Foveated Refinement",
+          "link": "https://arxiv.org/abs/2612.49343v1",
+          "pubDate": "2026-12-30T20:52:49Z",
+          "summary": "Attaching custom spatial readout heads to 4-billion-parameter vision-language models (VLMs) breaks compatibility with stock quantized runtimes and complicates multi-platform deployment. We present Manina-4B-HD-2.0, a pure native single-head grounding model built on Qwen/Qwen3.5-4B using multi-scale three-format supervised fine-tuning (SFT), three-seed tail weight averaging, Coordinate Group Relative Policy Optimization (GRPO), and resolution- and confidence-gated foveated two-pass refinement. Across six public benchmarks (12,690 queries) screened for exact and perceptual image overlap, Manina…",
+          "authors": "Henry Yuan",
+          "arxiv_url": "https://arxiv.org/abs/2612.49343v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49343v1",
+          "project_url": ""
+        },
+        {
+          "title": "DrstiBench: Right Look, Wrong Word: Does Readout Break Attribute Binding in Crowded Scenes?",
+          "link": "https://arxiv.org/abs/2612.49252v1",
+          "pubDate": "2026-12-30T19:34:58Z",
+          "summary": "When an image contains several similar-looking instances of one class and a model is asked about one of them, it frequently answers with a property belonging to a different instance. We call this attribute misbinding and argue that it is distinct from standard accuracy. We introduce DrstiBench, a diagnostic benchmark built from 469 redistributable Creative Commons images of dense, culturally rich crowd scenes, each containing at least 6 individually localizable, attribute-varied instances of one class. Unlike prior benchmarks based on short, ordered rows with human annotations, DrstiBench tar…",
+          "authors": "Anupam Rawat, Aman Verma, Biplab Banerjee, Subhasis Chaudhuri",
+          "arxiv_url": "https://arxiv.org/abs/2612.49252v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49252v1",
+          "project_url": "https://github.com/NoviceCoderInfinity/DrstiBench"
+        },
+        {
+          "title": "Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty",
+          "link": "https://arxiv.org/abs/2612.49213v1",
+          "pubDate": "2026-12-30T19:05:30Z",
+          "summary": "When two identical-looking objects cannot be told apart, the right action depends on the delegation, not on the image. If both may be moved, the agent may act without knowing which is which. If one belongs to someone else, it should not act before it knows. Existing evaluations miss this judgment: abstention methods treat both cases alike, and safety benchmarks count moving someone else's object as a success. We propose AuthActBench, a diagnostic benchmark measuring whether a vision-language model agent weighs its visual uncertainty against its delegation. A 2x2 design varies visual evidence…",
+          "authors": "Yeseul E. Chang, Woosang Lim, Jaewoo Lee",
+          "arxiv_url": "https://arxiv.org/abs/2612.49213v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49213v1",
+          "project_url": ""
+        },
+        {
+          "title": "RestoreJev: Learning Agentic Image Restoration with System One Decisions",
+          "link": "https://arxiv.org/abs/2612.49100v1",
+          "pubDate": "2026-12-30T18:46:38Z",
+          "summary": "Real-world photographs often exhibit interacting degradations, making restoration quality sensitive to the order of operations. For many restoration agents, planning with language or vision-language models and testing candidate tools introduce substantial inference latency. We introduce RestoreJev, which reformulates agentic image restoration as sequential decision making under Jev's System One paradigm. Given the current image and goal, RestoreJev predicts a probability distribution over 23 tools spanning eight degradation types and the option to stop in one forward pass. A tool's contributi…",
+          "authors": "Song Fei, Tian Ye, Sicheng Yang, Wenxue Li, Lei Zhu",
+          "arxiv_url": "https://arxiv.org/abs/2612.49100v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49100v1",
+          "project_url": "https://w2genai-lab.github.io/RestoreJev/"
+        },
+        {
+          "title": "Judge the Image, Not the Words: Label-Free Self-Distillation against Text Bias in VLM Quality Judges",
+          "link": "https://arxiv.org/abs/2612.49023v1",
+          "pubDate": "2026-12-30T18:14:25Z",
+          "summary": "Vision-language models increasingly judge image quality, yet the image rarely comes alone: prompts, captions and text inside the picture come with it. We show that this text largely decides the score. On five open judges, one line of negative description lowers the score of the same image by 1.3 to 2.0 points on a 1-5 scale, a caption printed into the picture works just as well, and a quality description that a person wrote for another image lowers agreement with human opinion by 0.25 to 0.47 SRCC. Yet the judges see the defects the text denies: they answer yes/no questions about them correct…",
+          "authors": "Zhuangzi Li, Shilv Cai, Haihong Xiao, Zhiyi Pan, Jian Jin, Weisi Lin",
+          "arxiv_url": "https://arxiv.org/abs/2612.49023v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49023v1",
+          "project_url": ""
+        },
+        {
+          "title": "Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View",
+          "link": "https://arxiv.org/abs/2612.48975v1",
+          "pubDate": "2026-12-30T17:52:16Z",
+          "summary": "Limited field-of-view (FoV) cross-view geo-localization (CVGL) matches partial ground-view observations with satellite imagery. Existing representation learning methods may lose robustness as FoV decreases. The ground-truth match often remains among the top k candidates, but distinguishing it from visually similar distractors under incomplete evidence remains challenging. We propose Geo-Evidence Agentic Reranking (GEAR), a training-free framework combining visual retrieval with agentic reranking. GEAR integrates visual perception and geo-contextual evidence from VLMs into a unified belief and…",
+          "authors": "Hongyang Zhang, Hongrui Yin, Maonan Wang, Ziyi Wang, Man On Pun",
+          "arxiv_url": "https://arxiv.org/abs/2612.48975v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.48975v1",
+          "project_url": ""
+        },
+        {
+          "title": "Automated Pre-Inspection of Building Energy Efficiency from Street-View Imagery",
+          "link": "https://arxiv.org/abs/2612.48949v2",
+          "pubDate": "2026-12-30T17:38:48Z",
+          "summary": "Maintaining national housing stocks at scale is constrained by the cost of in-person Energy Performance Certificate (EPC) inspections. Image-based methods cannot replace formal EPC assessment, since attributes such as insulation and building services are not visible from the exterior. However, the visible component of energy efficiency provides a strong signal for automated pre-inspection. This paper presents HOVE, a multi-modal framework that predicts EPC-aligned efficiency ratings from street-view imagery by fusing supervised visual features with semantic attributes extracted by a vision-la…",
+          "authors": "Yuandong Pan",
+          "arxiv_url": "https://arxiv.org/abs/2612.48949v2",
+          "pdf_url": "https://arxiv.org/pdf/2612.48949v2",
+          "project_url": ""
+        },
+        {
+          "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+          "link": "https://arxiv.org/abs/2612.48898v1",
+          "pubDate": "2026-12-30T17:15:18Z",
+          "summary": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geographic coverage. We introduce PAMPA, an open, multilingual release of 118M geolocated texts describing the Earth's surface. Its first component is a corpus of 99.9M sentences in 88 languages tied to 2.60M OpenStreetMap polygons, drawn from websites, Wikipedia and Wikivoyage articles along with mappe…",
+          "authors": "Noé Y. Flandre, Ananthu Aniraj, Roberto Interdonato, Hugo Riffaud de Turckheim, Sara Beery, Sylvain Lobry, Diego Marcos",
+          "arxiv_url": "https://arxiv.org/abs/2612.48898v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.48898v1",
+          "project_url": ""
+        },
+        {
+          "title": "ArtEmotion-28: A 28-Language Benchmark for Culture-Dependent Emotion in Vision and Language",
+          "link": "https://arxiv.org/abs/2612.48866v1",
+          "pubDate": "2026-12-30T16:59:19Z",
+          "summary": "Vision-language systems for emotion are typically built and evaluated on the assumption that an image evokes the same feelings in every culture. However, the same painting can be received positively by all of its English annotators and by none of its Swahili ones, so models trained predominantly on Western annotations risk misreading emotion for much of the world's population. In this work, we introduce ArtEmotion-28, a benchmark that tests this assumption with emotional responses to the same paintings from native speakers of 28 languages, most of them African and Asian. We use ArtEmotion-28…",
+          "authors": "Ibrahim Said Ahmad, Youssef Mohamed, Idris Abdulmumin, Shamsuddeen Hassan Muhammad",
+          "arxiv_url": "https://arxiv.org/abs/2612.48866v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.48866v1",
+          "project_url": ""
+        }
+      ]
     },
     "强化学习与 Sim2Real": {
-      "ok": false,
-      "items": []
+      "ok": true,
+      "items": [
+        {
+          "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+          "link": "https://arxiv.org/abs/2612.51113v1",
+          "pubDate": "2026-12-31T18:39:34Z",
+          "summary": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias Theorem: under outcome-independent rewards, sign symmetry is necessary and sufficient for conditional advantage neutrality and gives zero expected pre-optimizer on-policy gradient (off-policy PPO clipp…",
+          "authors": "Ziyang Xu, Haitian Zhong, Hao Zhou, Hao Qin, Chenhan Jin, Shengze Xu, Tieyong Zeng",
+          "arxiv_url": "https://arxiv.org/abs/2612.51113v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51113v1",
+          "project_url": ""
+        },
+        {
+          "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+          "link": "https://arxiv.org/abs/2612.51096v1",
+          "pubDate": "2026-12-31T18:32:32Z",
+          "summary": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops. I test this via controlled GRPO on TML-d24-varloop-research (Thinking Machines Lab's 26.4B MoE model with 12 looped core layers), fixing base weights, prompts, LoRA layout, and seed on procedurally generated d-hop directed pointer chasing (d in {2,4,6,8,12,16})…",
+          "authors": "Shivesh Rane",
+          "arxiv_url": "https://arxiv.org/abs/2612.51096v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51096v1",
+          "project_url": ""
+        },
+        {
+          "title": "CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation",
+          "link": "https://arxiv.org/abs/2612.51062v1",
+          "pubDate": "2026-12-31T18:18:18Z",
+          "summary": "This paper presents CarryMPC, a nonlinear model predictive control (NMPC) framework based on control barrier functions (CBFs) for cooperative loco-manipulation by two humanoid robots carrying a shared payload with both hands. The robots and payload are modeled as a networked kinematic system with rigid grasp constraints, which the proposed discrete-time model preserves exactly. Using only a payload reference, a centralized NMPC coordinates the pelvis and hand motions of both robots, while CBFs promote obstacle avoidance for the payload, hands, and bases, as well as feasible arm postures. Loca…",
+          "authors": "Ruturaj S. Sambhus, Dohyeon Kim, Kaveh Akbari Hamed",
+          "arxiv_url": "https://arxiv.org/abs/2612.51062v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51062v1",
+          "project_url": ""
+        },
+        {
+          "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+          "link": "https://arxiv.org/abs/2612.50992v1",
+          "pubDate": "2026-12-31T17:49:27Z",
+          "summary": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, evidence lost to compaction, and credit assignment across folds. To address these challenges, we propose OmniPlex-RL, a native omni-modal agent trained by single-rollout RL. It introduces segments tha…",
+          "authors": "Haoran Luo, Shangyang Wu, Ziyue Zhu, Qika Lin, Jiapu Wang, Siqiang Luo, Luu Anh Tuan",
+          "arxiv_url": "https://arxiv.org/abs/2612.50992v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50992v1",
+          "project_url": "https://github.com/LHRLAB/OmniPlex-RL"
+        },
+        {
+          "title": "Neural Space Programming: Compiling Natural Language into Biological Neural System",
+          "link": "https://arxiv.org/abs/2612.50985v1",
+          "pubDate": "2026-12-31T17:44:51Z",
+          "summary": "We introduce Neural Space Programming (NSP), in which frontier large language models (LLMs) translate written behavioral descriptions into standalone simulated biological neural systems. The LLM writes compact wiring code for neurons and synapses, compiled once into a static network that acts independently in simulation. Without gradient training, frontier GPT and Gemini models synthesize complete neural systems across odor learning, 2D navigation, and six-legged walking, averaging 87.2% and 75.7% task accuracy. Under the same biological constraints, gradient and reinforcement learning averag…",
+          "authors": "Yuxiang Wei, Zundong Wu, Weiyu Sun, Qizhen Lan, Yanteng Zhang, Vince D. Calhoun",
+          "arxiv_url": "https://arxiv.org/abs/2612.50985v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50985v1",
+          "project_url": ""
+        },
+        {
+          "title": "CAPRE: Counterfactual-Augmented Path-Based Reasoning for Extrapolative Link Prediction on Temporal Knowledge Graphs",
+          "link": "https://arxiv.org/abs/2612.50890v1",
+          "pubDate": "2026-12-31T16:55:19Z",
+          "summary": "Temporal knowledge graphs have tremendous potential for applications, yet the approaches taken to perform link prediction on them continue to suffer from either degrading performance at distant timesteps for history-based interaction forecasting methods or ineffectiveness against over-squashed neighbors for reinforcement learning-based path reasoning algorithms, let alone the temporal embeddings, which are incapable of extrapolation beyond training timestamps. As an effort to tackle the extrapolative link prediction with generalization capability and efficient neighborhood handling, we presen…",
+          "authors": "Dang Huynh, Minh Khau, Thanh Le, Bac Le",
+          "arxiv_url": "https://arxiv.org/abs/2612.50890v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50890v1",
+          "project_url": ""
+        },
+        {
+          "title": "GRC-DM: Geometry-Robust Conflict-Aware Decision-Making for Unsignalized Intersections",
+          "link": "https://arxiv.org/abs/2612.50878v1",
+          "pubDate": "2026-12-31T16:51:51Z",
+          "summary": "Deep reinforcement learning policies for connected and automated vehicles navigating unsignalized intersections often transfer poorly to unseen geometries. One reason is that they learn to map a state to an action, and states based on Cartesian vehicle positions can change with the intersection layout. Moreover, when the states of the surrounding vehicles are concatenated, listing the same vehicles in a different order can change the decision. To address both problems, this pa- per proposes Geometry-Robust Conflict-Aware Decision-Making (GRC-DM), a single-agent framework with a three-stage st…",
+          "authors": "Ashraful Alam Khan, Ibrahima Mamoudou, Shahriar Hasan, Md Azam Hossain, Abu Raihan Mostofa Kamal",
+          "arxiv_url": "https://arxiv.org/abs/2612.50878v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50878v1",
+          "project_url": ""
+        },
+        {
+          "title": "Multi-Turn Hierarchical Policies with Consensus Distillation for Dense Video Captioning",
+          "link": "https://arxiv.org/abs/2612.50856v1",
+          "pubDate": "2026-12-31T16:41:33Z",
+          "summary": "Dense video captioning requires deciding which events to describe, when they occur, and how to describe them. A sequence-level reward gives little guidance on which decisions to reinforce. We present HiCoD, a hierarchy in which a planner specifies each step as a language subgoal and an executor locates and describes it. To train both policies, we develop a multi-turn hierarchical reinforcement learning algorithm that estimates how each subgoal, interval, and caption changes the expected final score. Even a high-scoring rollout can miss steps that others capture. We propose cross-level consens…",
+          "authors": "Vivienne Huiling Wang, Tinghuai Wang, Joni Pajarinen",
+          "arxiv_url": "https://arxiv.org/abs/2612.50856v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50856v1",
+          "project_url": ""
+        },
+        {
+          "title": "PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies",
+          "link": "https://arxiv.org/abs/2612.50734v1",
+          "pubDate": "2026-12-31T15:44:15Z",
+          "summary": "World-action models (WAMs) leverage scenario prediction to provide flow-matching action experts with rich spatiotemporal priors for end-to-end autonomous driving. However, existing WAMs entangle scene conditioning and policy exploration with action-level noise and stochastic transitions, yielding redundant, noise-sensitive world features and limited, inefficient exploration for one-step planners. We train PolarFlow, a one-step planner, with world-guided RL that combines attraction and repulsion in control space. It aggregates multi-view dynamics into compact scene registers and injects these…",
+          "authors": "Yuhao Wei, Ze Xu, Delin Ouyang, Chen Yang, Rende Cheng, Yingchen Wang, Jie Li, Gang He, Zhanhua Zhang, Guofa Li",
+          "arxiv_url": "https://arxiv.org/abs/2612.50734v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50734v1",
+          "project_url": "https://github.com/wyh-autonomy/PolarFlow"
+        },
+        {
+          "title": "The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery",
+          "link": "https://arxiv.org/abs/2612.50434v1",
+          "pubDate": "2026-12-31T13:05:57Z",
+          "summary": "Discovering new inorganic crystals can be seen as a search problem, where the evaluation reveals if a candidate is stable, but not how to improve it. For this purpose, we develop an LLM-based agent and train a 4B model to do targeted materials search. We give the model computational tools, have it propose candidates in a Wyckoff representation, check their novelty, and evaluate their stability and properties over multiple turns. To stop the agent from resubmitting one good material, we score a group of attempts together and split credit between repeated structures. We evaluate on in-domain co…",
+          "authors": "Alfonso Amayuelas, Andy Xu, Shuyi Jia, Stephen D. Wilson, William Yang Wang",
+          "arxiv_url": "https://arxiv.org/abs/2612.50434v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50434v1",
+          "project_url": ""
+        },
+        {
+          "title": "Direct generation of stable catalyst surfaces from target reaction energetics",
+          "link": "https://arxiv.org/abs/2612.50338v1",
+          "pubDate": "2026-12-31T12:09:39Z",
+          "summary": "Computational catalyst discovery still relies on screening predefined structures. Generative models could accelerate this search by designing catalyst surfaces from target reaction energetics. For multistep reactions, however, a central challenge is to generate surfaces that simultaneously match target free energies for all intermediates while ensuring bulk and surface stability. Here we introduce SCALAR, combining a conditional latent diffusion model trained on 2.36 million surfaces with reinforcement learning to jointly optimize stability and reaction energetics. SCALAR was applied to four…",
+          "authors": "Junho Yang, Sihyun Joo, Jaejung Park, Bumsoo Park, Seungchul Lee, Yeon Sik Jung, Ohmin Kwon, Donghun Kim, Seungbum Hong",
+          "arxiv_url": "https://arxiv.org/abs/2612.50338v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50338v1",
+          "project_url": ""
+        },
+        {
+          "title": "EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers",
+          "link": "https://arxiv.org/abs/2612.50194v1",
+          "pubDate": "2026-12-31T10:22:59Z",
+          "summary": "Pairing a kinematic motion planner trained on human motion data with a pre-trained whole-body tracking controller, or tracker, gives humanoids natural gaits, but the tracker does not execute the plan exactly. Their tracking errors accumulate into drift and differ between trackers. Existing remedies fine-tune the planner or the tracker with reinforcement learning (RL) in simulation for every new tracker, or rely on external localization. We present EchoLoco, which adapts a single planner to a given tracker without modifying either network. The planner is conditioned on the remaining heading an…",
+          "authors": "Siyuan Fan, Weijie Dong, Lijuan Ma, Xuefeng Lu, Fei Shi, Ling Liu, He Wang",
+          "arxiv_url": "https://arxiv.org/abs/2612.50194v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50194v1",
+          "project_url": ""
+        },
+        {
+          "title": "Residual Actuator-Target Reinforcement Learning for Flapping-wing Vehicle",
+          "link": "https://arxiv.org/abs/2612.50065v1",
+          "pubDate": "2026-12-31T08:41:04Z",
+          "summary": "Flexible forward flight of a finless bird-scale flapping-wing vehicle is a hard control problem: the open-loop gait trims at a single nose-down attitude, pitch and yaw are statically unstable, yaw can only be produced by asymmetric wing motion, and every actuator is a periodic servo whose effect depends on when within the stroke it acts. We propose \\emph{residual actuator-target reinforcement learning}, a joint-level controller: a policy running at \\SI{50}{Hz} adds bounded corrections directly to the servo targets (flap and twist of each wing, elevator) of a \\SI{5}{Hz} open-loop gait.",
+          "authors": "Haichuan Li",
+          "arxiv_url": "https://arxiv.org/abs/2612.50065v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50065v1",
+          "project_url": ""
+        },
+        {
+          "title": "Which Score Centering Errors Matter? Tail Approximation and Optimizer Dynamics in LLM Reinforcement Learning",
+          "link": "https://arxiv.org/abs/2612.49984v1",
+          "pubDate": "2026-12-31T07:37:23Z",
+          "summary": "Score centering for off-policy reinforcement learning requires an expectation over the rollout policy's vocabulary. To reduce communication, implementations transmit the top-$K$ probabilities and approximate the rest. How much does training benefit from recovering the missing information? Under clipped importance sampling, one scalar suffices to recover the exact correction for every head token. The remaining error concerns how the effective mass is distributed within the tail. Although this residual accounts for most of the logit-space centering error, correcting it alone reduces average acc…",
+          "authors": "Xiaokai Wei",
+          "arxiv_url": "https://arxiv.org/abs/2612.49984v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49984v1",
+          "project_url": ""
+        },
+        {
+          "title": "DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions",
+          "link": "https://arxiv.org/abs/2612.49972v1",
+          "pubDate": "2026-12-31T07:26:14Z",
+          "summary": "Humanoid robots need to adapt and connect whole-body movements to traverse a sequence of obstacles in environments designed for humans. To learn these movements, existing methods use reinforcement learning to track human reference motions. However, the demonstrated movements may no longer be appropriate when obstacle geometries or arrangements change. In such cases, tracking-based methods often require additional motion data that are difficult to generate or labor-intensive to collect. We present DOTS, which learns to adapt and connect whole-body movements from a small set of human motion cli…",
+          "authors": "Haecheol Park, Hyunho Noh, Jaehong Kim, Kamin Lee, Hyoeun Kim, Beomjoon Kim",
+          "arxiv_url": "https://arxiv.org/abs/2612.49972v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49972v1",
+          "project_url": ""
+        },
+        {
+          "title": "RePT: Re-targeted Post-Training for Multi-Agent Traffic Simulation",
+          "link": "https://arxiv.org/abs/2612.49958v1",
+          "pubDate": "2026-12-31T07:18:10Z",
+          "summary": "Traffic agents for closed-loop evaluation are trained by imitating logged driving, and reinforcement learning post-training is meant to repair the interactions imitation gets wrong: the merges and unprotected turns where a driver could yield or push ahead, but the log shows only what one driver did. We show that current post-training does not fix these scenes, and trace the reason to where its reward is placed. Existing methods reward each rollout for resembling recorded driving and apply that reward across the whole training set. Most of the gradient therefore goes to scenes the model alread…",
+          "authors": "Seong-Eun Hong, JuYeong Hwang, JaeYong Park, Jinhyun Kim, Jeongyoun Kwon, Jinkyu Kim, Seokha Moon, Ri Yu, HyeongYeop Kang",
+          "arxiv_url": "https://arxiv.org/abs/2612.49958v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49958v1",
+          "project_url": ""
+        },
+        {
+          "title": "Across Prompts or Within Groups? Selective Continuation for Group-Relative Reinforcement Learning",
+          "link": "https://arxiv.org/abs/2612.49920v1",
+          "pubDate": "2026-12-31T06:50:20Z",
+          "summary": "A math model can give the right answer long before it stops writing. With a fixed token budget, should we finish all responses to some prompts or select responses within each group? We decompose the group-centered policy gradient by how many completions each term requires. This yields an unbiased estimator and a criterion for when finer selection helps. In a frozen audit of 768 groups of eight math responses, reallocating tokens across prompts reduces gradient mean squared error by 29.50% relative to PAIR at similar cost. A learned prior and one draw per prompt reduce it by 39.04%. Finer sele…",
+          "authors": "Xiang Chen, Kong Wang",
+          "arxiv_url": "https://arxiv.org/abs/2612.49920v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49920v1",
+          "project_url": ""
+        },
+        {
+          "title": "DriveOPD: Multi-Teacher On-Policy Distillation for Closed-Loop Autonomous Driving",
+          "link": "https://arxiv.org/abs/2612.49845v1",
+          "pubDate": "2026-12-31T05:51:30Z",
+          "summary": "Combining the complementary strengths of multiple driving experts trained via reinforcement learning (RL) offers an appealing route to a unified planner with strong closed-loop performance. However, inefficient exploration complicates expert training, while distribution shifts hinder closed-loop capability transfer. We propose DriveOPD, an efficient framework that enables specialized policy improvement and closed-loop capability consolidation for flow-matching planners. DriveOPD introduces structured exploration in second-order-difference space, inducing temporally correlated trajectory pertu…",
+          "authors": "Yubing Gao, Rui Cai, Qifeng Li, Zhiliu Liu, Xinyan Chen, Sizhuo Zhou, Neng Zhang, Hang Xu, Xiaosong Jia, Junchi Yan",
+          "arxiv_url": "https://arxiv.org/abs/2612.49845v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49845v1",
+          "project_url": ""
+        },
+        {
+          "title": "What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work",
+          "link": "https://arxiv.org/abs/2612.49801v1",
+          "pubDate": "2026-12-31T05:05:49Z",
+          "summary": "Professional work often turns on a detail that the request does not mention, such as a line in a patient's chart that makes a routine discharge unsafe. We ask how far reinforcement learning (RL) on expert-written tasks improves a model at such work. We post-train Inkling 2 Small, an open-weight model, on 3,874 such tasks, one model each for healthcare, finance, and law and one for tax and accounting, with the reward computed from each task's expert rubric. On Dayjob, Surge's benchmark of long workplace assignments, an attempt passes if it meets at least 95% of its task's criteria and, in law,…",
+          "authors": "Sushant Mehta, Edwin Chen",
+          "arxiv_url": "https://arxiv.org/abs/2612.49801v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49801v1",
+          "project_url": ""
+        },
+        {
+          "title": "Intermediate-Goal-Informed Scorer for Long-Horizon Goal-Conditioned RL",
+          "link": "https://arxiv.org/abs/2612.49737v1",
+          "pubDate": "2026-12-31T04:05:55Z",
+          "summary": "Long-horizon goal-conditioned reinforcement learning faces a central challenge in reliably distinguishing which primitive actions are useful for distant goals. As the goal becomes more distant, action-dependent differences can become weak relative to estimation noise, making primitive-action discrimination increasingly difficult. Prior work has addressed this challenge through hierarchical methods using intermediate goals and flat methods learning long-horizon values or goal-reaching relations. However, hierarchical methods introduce additional complexity, while accurate long-horizon estimati…",
+          "authors": "Jinwoo Choi, Jung-Taak Kim, Sang-Hyun Lee, Seung-Woo Seo",
+          "arxiv_url": "https://arxiv.org/abs/2612.49737v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49737v1",
+          "project_url": ""
+        },
+        {
+          "title": "DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation",
+          "link": "https://arxiv.org/abs/2612.49599v1",
+          "pubDate": "2026-12-31T02:20:52Z",
+          "summary": "Long-horizon bimanual dexterous manipulation requires bimanual coordination of the arms, dexterous control of the fingertips, and task reasoning about task progress. However, a policy learns only what its supervision contains, and each kind of supervision covers only part of these capabilities. Imitation learning reproduces demonstrated coordination but not the in-hand motion that teleoperation fails to show. Reinforcement learning (RL) discovers such motion yet explores a long task poorly. A language-model agent reasons about goals but cannot control the fingers. We hypothesize that assignin…",
+          "authors": "Zhaoyan Qian, Yanan Zhou, Jinhe Tang, Ruixiao Dai, Weiming Zhi",
+          "arxiv_url": "https://arxiv.org/abs/2612.49599v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49599v1",
+          "project_url": "https://aus.bot/research/dexfacet/"
+        },
+        {
+          "title": "Identifying Optimal Decisions from Local Information in Reinforcement Learning",
+          "link": "https://arxiv.org/abs/2612.49488v1",
+          "pubDate": "2026-12-30T23:35:13Z",
+          "summary": "An action can change future state visitation without changing expected return under the reference continuation, yet become decisive after downstream policy improvement. We formalize decision observability in fully observed Markov decision processes (MDPs) with horizon $H$, showing how local reward derivatives factorize into visitation, reward-independent influence, and task-dependent contrasts that can mask such influence. Second-order task information identifies the objective at almost every reference policy, but recovery is not uniformly stable; under a fixed-reference oracle, worst-case de…",
+          "authors": "Zuyuan Zhang, Sizhe Tang",
+          "arxiv_url": "https://arxiv.org/abs/2612.49488v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49488v1",
+          "project_url": ""
+        },
+        {
+          "title": "When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models",
+          "link": "https://arxiv.org/abs/2612.49359v1",
+          "pubDate": "2026-12-30T21:09:23Z",
+          "summary": "When reinforcement learning (RL) raises a language model's math accuracy, has the model learned to solve new problems, or does it only solve familiar ones more often? The answer decides what RL can be trusted to add. We separate the two by sampling up to 64 answers per problem. Reliability is the accuracy of a single answer; coverage is the chance that at least one answer is correct. We compare supervised fine-tuning (SFT), three RL algorithms, and SFT followed by RL on two small Qwen base models, always testing with the same plain prompt. This matters because the chat prompt used in training…",
+          "authors": "Tusher Bhomik, Soumik Bhattacharjee",
+          "arxiv_url": "https://arxiv.org/abs/2612.49359v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49359v1",
+          "project_url": ""
+        },
+        {
+          "title": "Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning",
+          "link": "https://arxiv.org/abs/2612.49355v1",
+          "pubDate": "2026-12-30T21:07:04Z",
+          "summary": "In this work, we develop and study a novel instantiation of active inference in the context of neuromorphic computing; concretely, we propose the framework for what we call spiking active inference (Sp-AIF). Our computational formulation provides an important starting point for how to design an effective, more neurobiologically-plausible cognitive control system purely in the context of pulse-based transmission. Utilizing modern practical modeling tools from spiking neural networks and self-supervised learning, we demonstrate, using surrogate gradient-descent, how an active inference neuronal…",
+          "authors": "Viet Dung Nguyen, Alexander Ororbia",
+          "arxiv_url": "https://arxiv.org/abs/2612.49355v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49355v1",
+          "project_url": ""
+        },
+        {
+          "title": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models",
+          "link": "https://arxiv.org/abs/2612.49352v1",
+          "pubDate": "2026-12-30T21:03:41Z",
+          "summary": "Reinforcement learning with verifiable rewards (RLVR) is a standard way to improve language models at math. A common setup trains a base model (one never taught to chat) while showing it every problem inside a chat template (special markers that present the problem as a user message to a chatbot), then reports the gain under that same template. We show that this setup can make RL look far more effective than it is. The chat template by itself breaks Qwen base models: on the MATH-500 benchmark, Qwen2.5-Math-1.5B drops from 61.5% to 34.8% accuracy, as many answers drift into unrelated text (we…",
+          "authors": "Tusher Bhomik, Soumik Bhattacharjee",
+          "arxiv_url": "https://arxiv.org/abs/2612.49352v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49352v1",
+          "project_url": ""
+        }
+      ]
     },
     "大模型前沿 (LLM)": {
-      "ok": false,
-      "items": []
+      "ok": true,
+      "items": [
+        {
+          "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+          "link": "https://arxiv.org/abs/2612.51130v1",
+          "pubDate": "2026-12-31T18:45:25Z",
+          "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records which facts replaced which, selects the few facts each question needs and supplies weight-update material. The theory is an analogy for testable predictions, with no anatomical claim. With the reader fix…",
+          "authors": "Oliver Zahn",
+          "arxiv_url": "https://arxiv.org/abs/2612.51130v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51130v1",
+          "project_url": ""
+        },
+        {
+          "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+          "link": "https://arxiv.org/abs/2612.51117v1",
+          "pubDate": "2026-12-31T18:41:19Z",
+          "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone. We also introduce a controlled test using matched histories that add the same two edges to a graph in opposite orders whi…",
+          "authors": "Zixiang Xu, Yuyang Peng, Chenxiao Yu, Jiate Li, Yue Zhao",
+          "arxiv_url": "https://arxiv.org/abs/2612.51117v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51117v1",
+          "project_url": ""
+        },
+        {
+          "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+          "link": "https://arxiv.org/abs/2612.51113v1",
+          "pubDate": "2026-12-31T18:39:34Z",
+          "summary": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias Theorem: under outcome-independent rewards, sign symmetry is necessary and sufficient for conditional advantage neutrality and gives zero expected pre-optimizer on-policy gradient (off-policy PPO clipp…",
+          "authors": "Ziyang Xu, Haitian Zhong, Hao Zhou, Hao Qin, Chenhan Jin, Shengze Xu, Tieyong Zeng",
+          "arxiv_url": "https://arxiv.org/abs/2612.51113v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51113v1",
+          "project_url": ""
+        },
+        {
+          "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+          "link": "https://arxiv.org/abs/2612.51096v1",
+          "pubDate": "2026-12-31T18:32:32Z",
+          "summary": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops. I test this via controlled GRPO on TML-d24-varloop-research (Thinking Machines Lab's 26.4B MoE model with 12 looped core layers), fixing base weights, prompts, LoRA layout, and seed on procedurally generated d-hop directed pointer chasing (d in {2,4,6,8,12,16})…",
+          "authors": "Shivesh Rane",
+          "arxiv_url": "https://arxiv.org/abs/2612.51096v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51096v1",
+          "project_url": ""
+        },
+        {
+          "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+          "link": "https://arxiv.org/abs/2612.51084v1",
+          "pubDate": "2026-12-31T18:28:11Z",
+          "summary": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large language model (LLM) inference on CPUs, GPUs, and heterogeneous systems. Our analysis establishes a handoff threshold below which switching processors between prefill and decoding reduces end-to-end latency. For a fixed output length and a handoff delay that grows linearly with prompt length, we identify…",
+          "authors": "Zhenyu Wang, Shahriar Nirjon",
+          "arxiv_url": "https://arxiv.org/abs/2612.51084v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51084v1",
+          "project_url": ""
+        },
+        {
+          "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+          "link": "https://arxiv.org/abs/2612.51000v1",
+          "pubDate": "2026-12-31T17:52:14Z",
+          "summary": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update. To address them, we propose SuperMem, an omni-native super-hypergraph memory that binds each unit's text and native medi…",
+          "authors": "Haoran Luo, Yifan Zhu, Mohan Zhu, Kaiwen Xue, Fangyu Hao, Yu Feng, Luu Anh Tuan",
+          "arxiv_url": "https://arxiv.org/abs/2612.51000v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51000v1",
+          "project_url": "https://github.com/LHRLAB/SuperMem"
+        },
+        {
+          "title": "Decision Boundaries and Selective Risk in Reasoning Verification",
+          "link": "https://arxiv.org/abs/2612.50972v1",
+          "pubDate": "2026-12-31T17:38:21Z",
+          "summary": "A reasoning verifier may confidently reject a correct proof even when it ranks every correct proof above every flawed one. We study policies that defer verdicts nearest a score threshold and trust both tails. Moving the threshold changes which verdicts are wrong and when errors enter the risk-coverage curve. At a smooth Bayes crossing, the direct penalty in area under this curve (AURC) is cubic in the displacement. Under stronger regularity, reordering has a linear effect whenever the two tails differ in weighted Bayes error. Reordering accounts for 79.5%--98.3% of the observed AURC reduction…",
+          "authors": "Haitian Zhong, Ziyang Xu",
+          "arxiv_url": "https://arxiv.org/abs/2612.50972v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50972v1",
+          "project_url": ""
+        },
+        {
+          "title": "Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving",
+          "link": "https://arxiv.org/abs/2612.50965v1",
+          "pubDate": "2026-12-31T17:30:56Z",
+          "summary": "Attention-FFN disaggregation (AFD) serves mixture-of-experts (MoE) models by partitioning attention and feed-forward network (FFN) execution onto separate GPU pools. In every MoE layer, activations traverse the network to the FFN pool, and expert outputs return. Most prior activation-compression schemes either compress only the forward path or enforce a single static precision. Both approaches forfeit latency savings for two reasons: first, the forward and return directions exhibit asymmetric tolerance to quantization error; second, boundary payload sizes fluctuate by up to 32$\\times$ between…",
+          "authors": "Johnson Umeike, Lindsey Song, Shubh Sharma, Bahar Asgari",
+          "arxiv_url": "https://arxiv.org/abs/2612.50965v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50965v1",
+          "project_url": ""
+        },
+        {
+          "title": "Forecasting Short-Budget Reasoning Accuracy: Grid Artifacts, Extrapolation Limits, and Readout Sensitivity",
+          "link": "https://arxiv.org/abs/2612.50924v1",
+          "pubDate": "2026-12-31T17:11:41Z",
+          "summary": "How far can early measurements predict reasoning accuracy? We evaluate 48,000 native thinking outputs from two Qwen checkpoints on MATH and GSM8K, with 500 questions per task and 3 seeds. With four short anchors in this setting, sigmoids outperform flat tails on MATH and logit gives the lowest mean error on GSM8K. We fit curves on short prefixes and test them on longer prefixes of the same questions. We rescore the same traces at each token cap. Without intervention, doubling the cap from 4096 to 8192 raises strict accuracy by 22.3 to 29.8 percentage points. At 4096, closing unfinished blocks…",
+          "authors": "Haitian Zhong, Ziyang Xu",
+          "arxiv_url": "https://arxiv.org/abs/2612.50924v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50924v1",
+          "project_url": ""
+        },
+        {
+          "title": "More Than Meets the Eye: Measuring Logical Reasoning Beyond a Single Accuracy",
+          "link": "https://arxiv.org/abs/2612.50908v1",
+          "pubDate": "2026-12-31T17:05:00Z",
+          "summary": "An increasing number of large language models (LLMs) have achieved high accuracy on existing logical reasoning benchmarks, demonstrating impressive performance. However, producing the correct answer does not necessarily imply that a model can reliably identify and respond to the logical relations underlying a problem. Recent studies have highlighted the limitations of using overall accuracy as the primary measure of logical reasoning ability and have turned to examining models' reasoning behavior. In this work, we introduce ReliLogic, a behavioral reliability evaluation framework based on pro…",
+          "authors": "Xingyi Li, MarkX Qian, Yiran Wang, Junfeng Yan, Biao Wu, Yiheng Li, Jin Jiang, Wenhao Wang",
+          "arxiv_url": "https://arxiv.org/abs/2612.50908v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50908v1",
+          "project_url": ""
+        },
+        {
+          "title": "CAPRE: Counterfactual-Augmented Path-Based Reasoning for Extrapolative Link Prediction on Temporal Knowledge Graphs",
+          "link": "https://arxiv.org/abs/2612.50890v1",
+          "pubDate": "2026-12-31T16:55:19Z",
+          "summary": "Temporal knowledge graphs have tremendous potential for applications, yet the approaches taken to perform link prediction on them continue to suffer from either degrading performance at distant timesteps for history-based interaction forecasting methods or ineffectiveness against over-squashed neighbors for reinforcement learning-based path reasoning algorithms, let alone the temporal embeddings, which are incapable of extrapolation beyond training timestamps. As an effort to tackle the extrapolative link prediction with generalization capability and efficient neighborhood handling, we presen…",
+          "authors": "Dang Huynh, Minh Khau, Thanh Le, Bac Le",
+          "arxiv_url": "https://arxiv.org/abs/2612.50890v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50890v1",
+          "project_url": ""
+        },
+        {
+          "title": "Mentioned Is Not Requested: An Action Gate for the JARVIS Desktop Assistant",
+          "link": "https://arxiv.org/abs/2612.50885v1",
+          "pubDate": "2026-12-31T16:54:25Z",
+          "summary": "A user tells a computer, \"Lock the screen, wait, no don't\", and it locks anyway. Another asks, \"How do I turn on Bluetooth?\", and instead of explaining, the assistant switches Bluetooth on. In both cases the assistant understood which feature was being talked about. What it missed is that nobody was asking for it. As assistants move from answering questions to controlling computers, this small misunderstanding can close a document, send a message or shut down a machine. JARVIS, an open-source Windows assistant, shows how easily this happens. It makes no mistakes on its own project's benchmark…",
+          "authors": "Ch ASV Raghavendra Rao, Yashwanth Devavarapu, Rakshitha Ireddi",
+          "arxiv_url": "https://arxiv.org/abs/2612.50885v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50885v1",
+          "project_url": ""
+        },
+        {
+          "title": "Splice: Vision-Language Models Share Perception, Not Reasoning",
+          "link": "https://arxiv.org/abs/2612.50862v1",
+          "pubDate": "2026-12-31T16:44:38Z",
+          "summary": "Independently trained vision-language models (VLMs) come to represent the world alike, but similarity does not say whether one model can continue a computation that another has begun. We test this on video question answering with closed-form linear maps alone: a source VLM watches the video, and a frozen target from another family answers without seeing a pixel. A target accepts the source's hidden state anywhere in the first third of its depth, but the third that follows, where it relates the frames to one another, it has to compute for itself. Splice therefore stops the source after a third…",
+          "authors": "Qiang Zhou, Heng Zhang, Jingtong Hu",
+          "arxiv_url": "https://arxiv.org/abs/2612.50862v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50862v1",
+          "project_url": ""
+        },
+        {
+          "title": "AMIS: Advanced Metadata Intelligent System",
+          "link": "https://arxiv.org/abs/2612.50827v1",
+          "pubDate": "2026-12-31T16:28:43Z",
+          "summary": "A key step in ensuring that a document is findable on the Web, in accordance with the FAIR principles, is to describe it using rich metadata. In the field of digital humanities, producing such descriptions remains largely manual and time consuming. Existing work on automating this task treats the target vocabulary as an output schema to be filled, and assumes that the document contains the metadata to be extracted, an assumption that holds for scientific articles but rarely for literary and historical objects. To address these challenges, we present AMIS (Advanced Metadata Intelligent System)…",
+          "authors": "Ala Eddine Laouir, Fatiha Idmhand, Sabine Loudcher, Melanie Bouland, Andres Echavarria Pelaez, Ioana Galleron, Ameni Guizani, Roxana Patras, Constantin Rachita, Simone Rebora, Amelia Sanz",
+          "arxiv_url": "https://arxiv.org/abs/2612.50827v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50827v1",
+          "project_url": ""
+        },
+        {
+          "title": "FIRMAS: An Evidence-Grounded Multi-Agent Review System for Quantamental Equity Allocation",
+          "link": "https://arxiv.org/abs/2612.50755v1",
+          "pubDate": "2026-12-31T15:54:11Z",
+          "summary": "Large Language Model (LLM) agents can write investment reviews at scale, but claims in their reports lack reliable links to evidence. We introduce FIRMAS, a Financial Investment Review Multi-Agent System. Its 14 LLM agents, from investment analysts to an investment committee, write quantamental stock reviews that combine quantitative models with fundamental analysis. Each claim is linked to retrieved evidence. Two evidence guardrails check analyst notes and the reports synthesized from them. They flag documents with unsupported or contradicted claims. The unsupported share rises from 2.1\\% of…",
+          "authors": "Loris Bergeron, Jérôme François, Radu State, Jean Hilger",
+          "arxiv_url": "https://arxiv.org/abs/2612.50755v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50755v1",
+          "project_url": ""
+        },
+        {
+          "title": "The Universal Alphabet: LLMs' Solution to Multilinguality",
+          "link": "https://arxiv.org/abs/2612.50743v1",
+          "pubDate": "2026-12-31T15:47:22Z",
+          "summary": "Large Language Models (LLMs) have, as they have grown larger, come to perform well across many languages. The best current LLMs perform very well on a wide variety of multilingual benchmarks, but we do not know how they manage to cope with these varied languages, with all their varied structures and ways of writing. Some sharing of representations across languages has been found, even early in pretraining, along with some language-specific representations, and a shared space is developed and expanded as pretraining continues. In this work we investigate how much is shared by looking at the sm…",
+          "authors": "Aadi Palnitkar",
+          "arxiv_url": "https://arxiv.org/abs/2612.50743v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50743v1",
+          "project_url": ""
+        },
+        {
+          "title": "PURGE: Extreme MoE Pruning via Joint Reconstruction with Functional Token Weighting",
+          "link": "https://arxiv.org/abs/2612.50731v1",
+          "pubDate": "2026-12-31T15:43:44Z",
+          "summary": "Leading language models increasingly use sparse mixture-of-experts (MoE) architectures, which can shift the bottleneck from computation to memory, and expert pruning can relieve it at a potential cost to accuracy or generalization. We introduce PURGE, a reconstruction-driven method for joint expert selection that accounts for native rerouting and gate renormalization. For each layer, PURGE solves a convex relaxation of a streaming quadratic surrogate that is exact for single and paired deletions and needs only two additional expert evaluations per token, then refines the selection with greedy…",
+          "authors": "Ruslan Berdichevsky, Oded Ovadia, Elad Ben-Zaken, Roei Zigelman",
+          "arxiv_url": "https://arxiv.org/abs/2612.50731v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50731v1",
+          "project_url": ""
+        },
+        {
+          "title": "Which Research Ideas Get Tested? Evidence from 98 NLP Proposals and 43 Project Reports",
+          "link": "https://arxiv.org/abs/2612.50722v1",
+          "pubDate": "2026-12-31T15:40:08Z",
+          "summary": "How many distinct research directions are tested when researchers carry out proposals written by humans or generated by large language models? We reanalyze 98 proposals and 43 follow-up reports from a public NLP study. Grouping proposals by intervention and target outcome yields 71 research routes. The reports represent 37 routes and directly test 31 (43.7%). Under a rule assigning one focal route to each report, the report count alone leaves at least 28 routes uncovered. Repeated coverage accounts for six more, and six represented routes have no direct test. Routes with multiple proposals ar…",
+          "authors": "Zhenyu He, Yonghao Lu, Yiming Chen",
+          "arxiv_url": "https://arxiv.org/abs/2612.50722v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50722v1",
+          "project_url": ""
+        },
+        {
+          "title": "Beyond First-Success Stopping: Unbiased Estimation of Pass@k Curves",
+          "link": "https://arxiv.org/abs/2612.50708v1",
+          "pubDate": "2026-12-31T15:32:53Z",
+          "summary": "Repeated sampling can substantially improve the performance of large language models on reasoning and coding tasks. Measuring these gains through the pass@k curve can require millions of generations. Extrapolating from a fitted distribution risks bias. Stopping at the first success preserves unbiasedness but exhausts the budget for every unsolved problem. Can we stop some of these runs early without biasing any point on the curve? We introduce SeqPass, which can continue beyond the first success or stop before observing one. Our Endpoint Coverage theorem gives a sufficient condition for unbia…",
+          "authors": "Jinchen Guan, Kangcheng Deng",
+          "arxiv_url": "https://arxiv.org/abs/2612.50708v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50708v1",
+          "project_url": ""
+        },
+        {
+          "title": "Measuring and Improving Linguistic Competence in Minority Languages: A Case Study for Basque",
+          "link": "https://arxiv.org/abs/2612.50701v1",
+          "pubDate": "2026-12-31T15:28:28Z",
+          "summary": "The linguistic competence of LLMs can significantly affect minority-language communities like Basque. Unlike with major languages, frequent non-standard usage can contaminate training data and compromise standard methods for building benchmarks of these capabilities. In this paper, we introduce the Basque Acceptability Test (BAT), a high-quality linguistic competence benchmark derived from official proficiency resources, alongside robust methods to assess the generative linguistic competence of both base and instruction-tuned models. Our experiments reveal that instruction post-training gener…",
+          "authors": "Jon F. Apaolaza, Izaskun Aldezabal, Inigo Lopez-Gazpio, Eneko Agirre, Mikel Artetxe",
+          "arxiv_url": "https://arxiv.org/abs/2612.50701v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50701v1",
+          "project_url": ""
+        },
+        {
+          "title": "Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks",
+          "link": "https://arxiv.org/abs/2612.50677v1",
+          "pubDate": "2026-12-31T15:16:52Z",
+          "summary": "Large language model (LLM)-based agentic workflows for autonomous scientific discovery hold enormous potential for accelerating science, but produce solutions that are difficult for scientists to verify or reason over. Multiobjective Pareto learning offers a potential solution: an agent that iteratively explores the Pareto frontier of a problem can reveal trends, trade-offs, and knowledge gaps in the solution space. However, it is unclear what kind of feedback an LLM agent needs to explore the Pareto frontier effectively. In this paper we explore the effect of different forms of feedback on t…",
+          "authors": "Satanu Ghosh, Collin Holgate, Neal R. Brodnik, Doug Downey, Samantha Daly, Tresa M. Pollock, Samuel Carton",
+          "arxiv_url": "https://arxiv.org/abs/2612.50677v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50677v1",
+          "project_url": ""
+        },
+        {
+          "title": "Supervise What You Certify: Stop-Harm Prediction for Early Stopping in Reasoning Models",
+          "link": "https://arxiv.org/abs/2612.50663v1",
+          "pubDate": "2026-12-31T15:10:03Z",
+          "summary": "Reasoning models gain accuracy by generating long chains of thought, but incur substantial inference cost and often continue reasoning after reaching a correct answer. Early stopping aims to remove redundant computation while limiting accuracy loss. Existing learned stoppers use supervision based on current-answer correctness, answer agreement, or later answer stability. These targets do not directly capture lost-correct events: stopping yields a wrong answer although full reasoning would answer correctly. The probability of this event upper-bounds the accuracy drop, yet the loss used for cer…",
+          "authors": "Jie Wang, Hongxiang Peng, Longyi Liu, Gene Wen, Yuxing Han",
+          "arxiv_url": "https://arxiv.org/abs/2612.50663v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50663v1",
+          "project_url": ""
+        },
+        {
+          "title": "What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure",
+          "link": "https://arxiv.org/abs/2612.50644v1",
+          "pubDate": "2026-12-31T15:01:39Z",
+          "summary": "As Large Language Models (LLMs) become more capable and are increasingly used in practical applications, reliable evaluation becomes more important. Benchmarks are the main method used to compare models across commonsense reasoning, knowledge, mathematics, summarization, programming, and more recent reasoning tasks. However, the results presented by benchmarks are highly dependent on the benchmarks selected and on the way the evaluations are performed. In this review, we first study how LLM benchmarks evolved from standard NLP tasks to more challenging reasoning and real-world problems. We sh…",
+          "authors": "Hadi Al Khansa, Chaymaa Abbas, Mariette Awad",
+          "arxiv_url": "https://arxiv.org/abs/2612.50644v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50644v1",
+          "project_url": ""
+        },
+        {
+          "title": "EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models",
+          "link": "https://arxiv.org/abs/2612.50633v1",
+          "pubDate": "2026-12-31T14:58:05Z",
+          "summary": "Existing conversational memory architectures rely heavily on strong LLMs for history rewriting, retrieval planning, and exact reasoning. This dependence creates a sharp mismatch when one smaller local model must handle both memory construction and question answering. Across ten settings spanning three open-weight families, five published memory systems underperform raw-turn retrieval in 39 of 50 comparisons, including 13 of 15 at compact 1.7B-4B scales. We introduce EasyMem, which keeps bounded semantic interpretation in the local model while shifting verbatim storage, retrieval control, and…",
+          "authors": "Beichen Huang, Zongxi Li, Haoran Xie",
+          "arxiv_url": "https://arxiv.org/abs/2612.50633v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50633v1",
+          "project_url": "https://github.com/Beichen-Hg/EasyMem"
+        },
+        {
+          "title": "Sycophancy as Reweighting: An Interpretable Model of How LLMs Yield to Users",
+          "link": "https://arxiv.org/abs/2612.50619v1",
+          "pubDate": "2026-12-31T14:48:25Z",
+          "summary": "LLM sycophancy refers to the tendency of large language models (LLMs) to change their answers to agree with users. Due to the stochastic nature of LLM outputs, sycophancy itself is probabilistic. In particular, our preliminary analysis reveals that LLM sycophancy is anchored to the LLM's own initial answer distribution. Based on this finding, we introduce a two-stage probabilistic model that decomposes the influence of user suggestions through a reweighting factor on the LLM's initial answer distribution. The model separates the tendency to reconsider an initial answer, the preference for ret…",
+          "authors": "Daisuke Kikuta",
+          "arxiv_url": "https://arxiv.org/abs/2612.50619v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50619v1",
+          "project_url": "https://github.com/ntt-dkiku/sycophancy-reweighting"
+        }
+      ]
     },
     "端到端小模型 (Edge)": {
-      "ok": false,
-      "items": []
+      "ok": true,
+      "items": [
+        {
+          "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+          "link": "https://arxiv.org/abs/2612.51197v1",
+          "pubDate": "2026-12-31T18:59:43Z",
+          "summary": "Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, yet existing memories either hold no explicit scene or are accumulated from per-frame predictions of limited fidelity, and the errors that enter them early are rarely corrected. A 3D Gaussian scene, in contrast, provides an explicit, dense 3D prior and is differentiably renderable, so revising it can be learned directly from images. Building on this, we present WorldRW, a video…",
+          "authors": "Jiahua Dong, Shuai Tang, Yu-Xiong Wang",
+          "arxiv_url": "https://arxiv.org/abs/2612.51197v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51197v1",
+          "project_url": "https://worldrw.github.io/"
+        },
+        {
+          "title": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
+          "link": "https://arxiv.org/abs/2612.51139v1",
+          "pubDate": "2026-12-31T18:49:35Z",
+          "summary": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a training-free Chain-of-Disassembly (CoD) method to segment the atomized LEGO assemblies. Our method jointly leverages visual evidence from a 2D MLLM and structural priors from foundational 3D segmentation models, and takes out well-segmented parts iteratively based on multi-view consistency to reduce occlusion and simplify p…",
+          "authors": "Jiahao Ge, Hanyou Zheng, Runsong Zhu, Hao Xu, Chi-Wing Fu",
+          "arxiv_url": "https://arxiv.org/abs/2612.51139v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51139v1",
+          "project_url": ""
+        },
+        {
+          "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+          "link": "https://arxiv.org/abs/2612.51122v1",
+          "pubDate": "2026-12-31T18:42:34Z",
+          "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across four benchmarks. The LeWM baseline, trained on labeled episodes alone, reaches 64 to 66%, even with…",
+          "authors": "Ciem Cornelissen, Sam Leroux, Pieter Simoens",
+          "arxiv_url": "https://arxiv.org/abs/2612.51122v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51122v1",
+          "project_url": ""
+        },
+        {
+          "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+          "link": "https://arxiv.org/abs/2612.51084v1",
+          "pubDate": "2026-12-31T18:28:11Z",
+          "summary": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large language model (LLM) inference on CPUs, GPUs, and heterogeneous systems. Our analysis establishes a handoff threshold below which switching processors between prefill and decoding reduces end-to-end latency. For a fixed output length and a handoff delay that grows linearly with prompt length, we identify…",
+          "authors": "Zhenyu Wang, Shahriar Nirjon",
+          "arxiv_url": "https://arxiv.org/abs/2612.51084v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.51084v1",
+          "project_url": ""
+        },
+        {
+          "title": "Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving",
+          "link": "https://arxiv.org/abs/2612.50965v1",
+          "pubDate": "2026-12-31T17:30:56Z",
+          "summary": "Attention-FFN disaggregation (AFD) serves mixture-of-experts (MoE) models by partitioning attention and feed-forward network (FFN) execution onto separate GPU pools. In every MoE layer, activations traverse the network to the FFN pool, and expert outputs return. Most prior activation-compression schemes either compress only the forward path or enforce a single static precision. Both approaches forfeit latency savings for two reasons: first, the forward and return directions exhibit asymmetric tolerance to quantization error; second, boundary payload sizes fluctuate by up to 32$\\times$ between…",
+          "authors": "Johnson Umeike, Lindsey Song, Shubh Sharma, Bahar Asgari",
+          "arxiv_url": "https://arxiv.org/abs/2612.50965v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50965v1",
+          "project_url": ""
+        },
+        {
+          "title": "Multi-Turn Hierarchical Policies with Consensus Distillation for Dense Video Captioning",
+          "link": "https://arxiv.org/abs/2612.50856v1",
+          "pubDate": "2026-12-31T16:41:33Z",
+          "summary": "Dense video captioning requires deciding which events to describe, when they occur, and how to describe them. A sequence-level reward gives little guidance on which decisions to reinforce. We present HiCoD, a hierarchy in which a planner specifies each step as a language subgoal and an executor locates and describes it. To train both policies, we develop a multi-turn hierarchical reinforcement learning algorithm that estimates how each subgoal, interval, and caption changes the expected final score. Even a high-scoring rollout can miss steps that others capture. We propose cross-level consens…",
+          "authors": "Vivienne Huiling Wang, Tinghuai Wang, Joni Pajarinen",
+          "arxiv_url": "https://arxiv.org/abs/2612.50856v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50856v1",
+          "project_url": ""
+        },
+        {
+          "title": "PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies",
+          "link": "https://arxiv.org/abs/2612.50734v1",
+          "pubDate": "2026-12-31T15:44:15Z",
+          "summary": "World-action models (WAMs) leverage scenario prediction to provide flow-matching action experts with rich spatiotemporal priors for end-to-end autonomous driving. However, existing WAMs entangle scene conditioning and policy exploration with action-level noise and stochastic transitions, yielding redundant, noise-sensitive world features and limited, inefficient exploration for one-step planners. We train PolarFlow, a one-step planner, with world-guided RL that combines attraction and repulsion in control space. It aggregates multi-view dynamics into compact scene registers and injects these…",
+          "authors": "Yuhao Wei, Ze Xu, Delin Ouyang, Chen Yang, Rende Cheng, Yingchen Wang, Jie Li, Gang He, Zhanhua Zhang, Guofa Li",
+          "arxiv_url": "https://arxiv.org/abs/2612.50734v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50734v1",
+          "project_url": "https://github.com/wyh-autonomy/PolarFlow"
+        },
+        {
+          "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees",
+          "link": "https://arxiv.org/abs/2612.50728v1",
+          "pubDate": "2026-12-31T15:43:03Z",
+          "summary": "End-to-end Vision-Language-Action (VLA) models face high data costs, non-determinism, and fine-tuning requirements for real-world deployment. Previously, we developed Operation Builder with the TSS framework, decoupling LLM planning from execution via a human-readable behavior tree. Because earlier LLMs could not reliably compose long-horizon trees from fine-grained skills, Operation Builder required macro-skills (task-cohesions) whose operand parameters were learned from human demonstrations via Learning from Observation (LfO). Leveraging recent Vision-Language Models (VLMs), we propose LFO-…",
+          "authors": "Yoshihiro Sato, Sunhwi Kang, Katsushi Ikeuchi",
+          "arxiv_url": "https://arxiv.org/abs/2612.50728v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50728v1",
+          "project_url": "https://github.com/katsushi-ikeuchi/LFO-BTG"
+        },
+        {
+          "title": "StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies",
+          "link": "https://arxiv.org/abs/2612.50662v1",
+          "pubDate": "2026-12-31T15:09:33Z",
+          "summary": "We study bounded visual memory for history-dependent Vision-Language-Action (VLA) manipulation in simulation on RoboMME. On RoboMME, the released uniform frame-sampling baseline (FrameSamp+Modul) retained a relevant evidence frame in 356 of 388 test failures outside InsertPeg, yet still chose the wrong object in 277 of 278 validation failures across eight selection tasks and dropped from 65.7% to 20.6% under a 300-step static wait. We propose StateKV, a visibility-aware key-value (KV) cache manager that bounds the active memory payload exposed to the policy reader. StateKV stores pre-occlusio…",
+          "authors": "Xuji Zhang",
+          "arxiv_url": "https://arxiv.org/abs/2612.50662v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50662v1",
+          "project_url": ""
+        },
+        {
+          "title": "Differentiable Integer Linear Programming",
+          "link": "https://arxiv.org/abs/2612.50582v1",
+          "pubDate": "2026-12-31T14:28:26Z",
+          "summary": "Machine learning (ML) techniques have shown great potential in generating high-quality solutions for integer linear programs (ILPs). However, existing methods typically rely on a supervised learning paradigm, leading to (1) expensive training cost due to repeated invocations of traditional solvers to generate training labels, and (2) plausible yet infeasible solutions due to the misalignment between the training objective (minimizing prediction loss) and the inference objective (generating high-quality solutions). To tackle this challenge, we propose DiffILO (Differentiable Integer Linear Pro…",
+          "authors": "Zijie Geng, Jie Wang, Xijun Li, Fangzhou Zhu, Jianye Hao, Bin Li, Feng Wu",
+          "arxiv_url": "https://arxiv.org/abs/2612.50582v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50582v1",
+          "project_url": ""
+        },
+        {
+          "title": "FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift",
+          "link": "https://arxiv.org/abs/2612.50536v1",
+          "pubDate": "2026-12-31T14:04:55Z",
+          "summary": "Online policy distillation transfers manipulation skills from large vision-language-action (VLA) teachers into compact students during interaction, yet flow-matching VLAs suffer from nested drift across two coupled clocks: local errors in the inner continuous-time denoising loop compound across multi-step integration and cascade through the outer physical control loop into state drift and stalled rollouts. We propose FlowTether, an online policy distillation framework that pairs dual-scale continuous supervision with regulated rollout collection without modifying the student architecture or n…",
+          "authors": "Jingliang Gu",
+          "arxiv_url": "https://arxiv.org/abs/2612.50536v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50536v1",
+          "project_url": ""
+        },
+        {
+          "title": "What Aggregate Accuracy Hides in Multimodal Agent Memory",
+          "link": "https://arxiv.org/abs/2612.50504v1",
+          "pubDate": "2026-12-31T13:48:58Z",
+          "summary": "A single end-to-end accuracy mean has become the de facto gold standard for multimodal agent memory. Yet one summary score conflates mismatched setups, cancels opposing answer changes under aligned conditions, and hides errors across storage, retrieval, and reasoning. Direct inspection of stored textual claims neither generalizes across graphs, layered summaries, and visual pointers nor captures how retrieved images and text interact under bounded budgets. We introduce MM-MemAudit, an intervention-based framework that locates failures by testing how answers change under matched cutoffs and bu…",
+          "authors": "Congwen Liang, Quan Zhou, Yaoyu Jiang, Zijun Long",
+          "arxiv_url": "https://arxiv.org/abs/2612.50504v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50504v1",
+          "project_url": ""
+        },
+        {
+          "title": "Moment-Matching Distillation: Which Moments Give Reliable Student Updates?",
+          "link": "https://arxiv.org/abs/2612.50500v1",
+          "pubDate": "2026-12-31T13:46:43Z",
+          "summary": "Which moments on teacher prefixes tell a student how to update? On a finite generation tree, two critics can agree on every fitted value and Bellman residual yet give steps with opposite effects on the same return. We characterize the terminal rewards for which a fixed representation recovers the teacher-student return gap or its derivative. With fixed positive row weights and an exact, unregularized Bellman fit, at most $k+1$ additional frozen features recover the gap and its derivatives along $k$ chosen directions at one policy for every terminal reward, even when the residuals are nonzero.…",
+          "authors": "Chen Jia",
+          "arxiv_url": "https://arxiv.org/abs/2612.50500v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50500v1",
+          "project_url": ""
+        },
+        {
+          "title": "L$^2$WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation",
+          "link": "https://arxiv.org/abs/2612.50474v1",
+          "pubDate": "2026-12-31T13:30:45Z",
+          "summary": "Action-chunking visuomotor policies achieve high manipulation accuracy by predicting multi-step trajectories; however, executing full chunks open-loop delays visual feedback when contacts slip, objects shift, or external disturbances occur. Frequent closed-loop replanning restores responsiveness, yet existing VLA and world action models (WAMs) rely on heavy multi-billion or video-diffusion backbones, omit future prediction at test time, or denoise every chunk from scratch. We present L$^2$WAM (Looped Latent World Action Models), a compact 0.2B architecture (53-54M policy parameters; 0.46 GB p…",
+          "authors": "Jeong-Jung Kim, Dooyeol Koh, Changki Sung, Chang-Hyun Kim",
+          "arxiv_url": "https://arxiv.org/abs/2612.50474v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50474v1",
+          "project_url": ""
+        },
+        {
+          "title": "EdgeVPS: A Satellite-Image-Aided Edge Visual Positioning System for GNSS-Denied Flight",
+          "link": "https://arxiv.org/abs/2612.50437v1",
+          "pubDate": "2026-12-31T13:07:52Z",
+          "summary": "Navigating without global navigation satellite system (GNSS) updates is challenging during takeoff and landing. At low altitudes, downward-facing cameras cover little ground. Tilting a fisheye camera forward extends coverage but increases viewpoint mismatch with satellite imagery. EdgeVPS renders satellite views from the estimated camera pose, selecting tiles by image scale and camera footprint. Our dense-to-sparse distillation method transfers MINIMA-RoMa predictions to LightGlue through quality-weighted soft assignments, preserving sparse inference onboard. A verified homography assigns map…",
+          "authors": "Chunyu Li, Haolong Wang, Chao Chen, Junhui Liu, Jiaqi Jiang, Jiayuan Shan, Jianan Wang, Ziyang Meng",
+          "arxiv_url": "https://arxiv.org/abs/2612.50437v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50437v1",
+          "project_url": ""
+        },
+        {
+          "title": "Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen",
+          "link": "https://arxiv.org/abs/2612.50264v1",
+          "pubDate": "2026-12-31T11:20:14Z",
+          "summary": "A time series foundation model may have seen the years used to evaluate it, yet the short window after its cutoff can give a misleading picture of long-run performance. We learn the model's behavior from its forecasts on that window and on historical contexts read backwards in time. Distill, then backtest trains a student on these answers, backtests it over decades and corrects the estimate by the score gap between model and student in the window. A bound for a fixed student relates evaluation error to imitation error and the student's capacity to fit the record, motivating two students, a ne…",
+          "authors": "Zhiyan Wang, Xinyi Xu",
+          "arxiv_url": "https://arxiv.org/abs/2612.50264v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50264v1",
+          "project_url": ""
+        },
+        {
+          "title": "KalmanAgent: Prediction and Update for Autonomous Dynamic Robotic Manipulation",
+          "link": "https://arxiv.org/abs/2612.50234v1",
+          "pubDate": "2026-12-31T10:53:42Z",
+          "summary": "General-purpose robotic agents face significant end-to-end latency when performing dynamic manipulation, spanning from target observation capture to gripper closure. Targets move continuously throughout perception, reasoning, and execution, so grasps planned from stale observations frequently fail. This creates a core decision challenge for the agent, which needs to judge both when to acquire additional observations and when to commit to interception. We introduce KalmanAgent, a training-free framework that adapts the prediction and update principle of Kalman filtering to a frozen general-pur…",
+          "authors": "Qijin Song, Weibang Bai",
+          "arxiv_url": "https://arxiv.org/abs/2612.50234v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50234v1",
+          "project_url": ""
+        },
+        {
+          "title": "Learn Beyond Shortcuts, Teach With Selectivity: Multi-Omics Privileged Learning for Multitask Precision Oncology in Breast Cancer",
+          "link": "https://arxiv.org/abs/2612.50210v1",
+          "pubDate": "2026-12-31T10:41:02Z",
+          "summary": "Precision oncology in breast cancer relies on molecular profiling, which is costly and slow, whereas pretreatment DCE-MRI is routine yet carries only indirect molecular signals. Learning using privileged information (LUPI) can use paired multi-omics during training to improve DCE-MRI-only prediction, yet prior methods implicitly equate teacher accuracy with teachability. A jointly trained multimodal teacher tends to take shortcuts through a few dominant features, and existing LUPI methods transfer its knowledge indiscriminately, including omics-exclusive signals unrecoverable from DCE-MRI, cr…",
+          "authors": "Yufeng Jiang, Mengfan Li, Ge Ren, Yuanpeng Zhang, Fan Zhang, Qingpei Lai, Yao Lu, Tian Li, Xuan Zheng, Yong Yin, Haonan Xiao, Shuai Mu, Xinzhi Teng, Jing Cai",
+          "arxiv_url": "https://arxiv.org/abs/2612.50210v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50210v1",
+          "project_url": ""
+        },
+        {
+          "title": "MAGE: Matrix-Weighted Attention Graph Energies for LLM Family Fingerprinting",
+          "link": "https://arxiv.org/abs/2612.50197v1",
+          "pubDate": "2026-12-31T10:25:44Z",
+          "summary": "Limited transparency in large language model (LLM) development motivates provenance analysis to distinguish independently developed models from derivatives. We introduce Matrix-weighted Attention Graph Energies (MAGE), a framework for extracting attention metrics that can be used as model fingerprints. MAGE represents self-attention as a matrix-weighted graph, with tokens as nodes and attention-weighted value-output projection matrices as edge weights. Inspired by this representation and the Laplacian quadratic energy form, we define three attention energy metrics. Each metric's layerwise pro…",
+          "authors": "Taekyun Lee, Chanyeong Jeong, Younho Jin, Hyo-Sung Ahn",
+          "arxiv_url": "https://arxiv.org/abs/2612.50197v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50197v1",
+          "project_url": "https://github.com/piberius0421/mage_llm_fingerprint"
+        },
+        {
+          "title": "Agentic Data Quality Control for Geospatial In-Situ Time Series",
+          "link": "https://arxiv.org/abs/2612.50152v1",
+          "pubDate": "2026-12-31T09:53:02Z",
+          "summary": "Global in-situ sensor networks provide essential observations for environmental modeling and forecasting, yet station records suffer from diverse quality defects requiring careful preprocessing. Here we introduce an unsupervised two-stage detect-and-classify pipeline for automated quality control in geospatial in-situ time series. First, modular and interpretable programmatic detectors flag candidate anomalies. Second, an ensemble of vision-language model agents inspects diagnostic plots and classifies candidates into sensor corruptions, physical extremes, or benign fluctuations in a zero-sho…",
+          "authors": "Patrick Ebel, Oleg Zlydenko, Amitay Sicherman, Justin Ginnetti, Frederik Kratzert, Grey Nearing, Gila Loike, Deborah Cohen, Shmulik Fronman, Reuven Sayag, Avinatan Hassidim, Yossi Matias, Martin Gauch",
+          "arxiv_url": "https://arxiv.org/abs/2612.50152v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50152v1",
+          "project_url": ""
+        },
+        {
+          "title": "From Sparse Physical Labels to Dense Latent Distance Geometry: Calibrating JEPA with Internal Relation Sources",
+          "link": "https://arxiv.org/abs/2612.50135v1",
+          "pubDate": "2026-12-31T09:41:41Z",
+          "summary": "Joint-embedding predictive architectures (JEPAs) avoid collapse via statistical regularization, yet non-collapsed latent spaces need not preserve physical distance geometry. We study post-hoc metric calibration for a frozen JEPA encoder with only 1%-5% labeled training frames. Direct pairwise supervision suffers a dimensional bottleneck: L anchors span at most an (L-1)-dimensional displacement subspace, leaving high-dimensional metric directions unconstrained. We propose internal relation source construction: train nonlinear relation teachers on labeled physical distances, generate dense pseu…",
+          "authors": "Long Wang",
+          "arxiv_url": "https://arxiv.org/abs/2612.50135v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50135v1",
+          "project_url": ""
+        },
+        {
+          "title": "Robust Utility Networks Registration with Powerline Segmentation on Noisy Point Clouds",
+          "link": "https://arxiv.org/abs/2612.50060v1",
+          "pubDate": "2026-12-31T08:39:16Z",
+          "summary": "Aerial LiDAR has become the standard sensor for surveying overhead utility networks, yet converting a survey into a structured per-conductor digital asset record remains largely manual and time consuming. We present an end-to-end framework that converts aerial LiDAR surveys - raw or pre-classified - into structured, per-pole and per-conductor digital utility asset records. Network topology is reconstructed in a single forward pass by a dual-head ResUNet-FPN over four rasterised DSM channels - two class-dependent and two class-agnostic - regularised by ClassificationChannelDropout, a semantica…",
+          "authors": "Anuja Saini, Rishabh Jain, Vishal Jain",
+          "arxiv_url": "https://arxiv.org/abs/2612.50060v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50060v1",
+          "project_url": ""
+        },
+        {
+          "title": "RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula",
+          "link": "https://arxiv.org/abs/2612.50057v1",
+          "pubDate": "2026-12-31T08:37:36Z",
+          "summary": "Improving the end-to-end task performance of robot-use agents requires scalable ways to learn from interactions. Simulation provides repeatable task execution and verifiable outcomes, so agents can expose weaknesses and learn from targeted experience. However, manual coordination across scene setup, data generation, training, and evaluation limits efficiency and scalability, while fixed training distributions fail to match evolving learning needs. We present RoboLesson, a closed-loop learning system that connects weakness diagnosis, on-demand practice supply, model updates, and independent re…",
+          "authors": "Rongkang Chen, Yuchen Kang, Ning Zhang, Yu Qiu, Chenhui Wang, Xiaoyu Yue, Lei Yi, Wenwei Zhang, Yixiao Ge",
+          "arxiv_url": "https://arxiv.org/abs/2612.50057v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50057v1",
+          "project_url": ""
+        },
+        {
+          "title": "E3G: Efficient 3D Scene Generation via Consistent Equal-Area Panoramic Synthesis",
+          "link": "https://arxiv.org/abs/2612.50051v1",
+          "pubDate": "2026-12-31T08:30:30Z",
+          "summary": "Realistic 3D environments with coherent spatial structure are central to immersive simulation and interactive exploration. Recent generative approaches leverage panoramic synthesis to provide broader scene coverage than perspective images, reducing ambiguities caused by limited fields of view. However, generating dense panoramic videos is computationally expensive, and cross-view consistency remains challenging. We present E3G, a framework for efficient, spatially consistent 3D scene generation. Given a partially observed scene and target camera poses, E3G directly synthesizes sparse panorama…",
+          "authors": "Zhaopei Han, Xiaoyu Zhang, Xiaojun Xiang, Shuolin Xu, Feng Zhou, Jingjiao You, Guofeng Zhang, Haomin Liu",
+          "arxiv_url": "https://arxiv.org/abs/2612.50051v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50051v1",
+          "project_url": ""
+        },
+        {
+          "title": "TTT-Scene: Persistent Scene Memory for Real-Time Interactive 4D Scene Generation",
+          "link": "https://arxiv.org/abs/2612.50049v1",
+          "pubDate": "2026-12-31T08:27:36Z",
+          "summary": "Real-time interactive exploration from a reference image or video requires persistent scene memory to preserve generated content as the camera moves away and returns. Existing memory mechanisms can still alter previously generated objects, layouts, and appearances upon revisiting, even when relevant historical observations remain accessible. We introduce TTT-Scene, a scene memory method that combines persistent test-time training (TTT) states with retrieval-based history attention to retain details of generated scenes and dynamic subjects. TTT continually accumulates scene information in fixe…",
+          "authors": "YiPeng Chen, Zhichao Ye, Xiaoyu Zhang, Donghui Shen, Chaoran Tian, Zhenzhou Fan, Guofeng Zhang, Haomin Liu",
+          "arxiv_url": "https://arxiv.org/abs/2612.50049v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.50049v1",
+          "project_url": ""
+        }
+      ]
     }
   }
 }
