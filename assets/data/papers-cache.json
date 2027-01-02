@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:58:32Z",
+  "generated_at": "2027-01-02T03:55:16Z",
   "feeds": {
     "Science Robotics": {
       "ok": true,
@@ -303,7 +303,7 @@
           "pubDate": "2026-12-02T00:00:00Z",
           "summary": "Autonomous underwater navigation remains a challenging problem due to limited sensing capabilities and the difficulty of constructing accurate maps in underwater environments. In this paper, we propose a Diffusion-based Underwater Visual Navigation policy via knowledge-transferred depth features, named DUViN, which enables vision-based end-to-end 4-DoF motion control for underwater vehicles in unknown environments. DUViN guides the vehicle to avoid obstacles and maintain a safe and perception-aware altitude relative to the terrain without relying on pre-built maps. To address the difficulty o…",
           "authors": "Jinghe Yang, Minh-Quan Le, Mingming Gong, Ye Pu",
-          "arxiv_url": "",
+          "arxiv_url": "https://arxiv.org/abs/2509.02983v2",
           "pdf_url": "https://arxiv.org/pdf/2509.02983",
           "project_url": "",
           "author_affiliations": {
@@ -885,7 +885,7 @@
           "pubDate": "2026-12-22T00:00:00Z",
           "summary": "We present a novel modular learning framework for legged reactive navigation in complex dynamic environments using LiDAR sensing. The system comprises four simulation-trained modules: three reinforcement-learning (RL) policies for locomotion, safety shielding, and navigation, and a Transformer-based exteroceptive estimator that processes raw LiDAR point clouds into a ray-based egocentric scene representation. This modular decomposition of complex legged motor-control tasks enables lightweight neural networks with simple architectures, trained using standard RL practices with targeted reward s…",
           "authors": "Qihao Yuan, Ziyu Cao, Ming Cao, Kailai Li",
-          "arxiv_url": "https://arxiv.org/abs/2512.09537v2",
+          "arxiv_url": "",
           "pdf_url": "https://arxiv.org/pdf/2512.09537",
           "project_url": "https://github.com/ASIG-X/REASAN",
           "author_affiliations": {
